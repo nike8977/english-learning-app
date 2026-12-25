@@ -12,7 +12,20 @@
       "meaning": "回家作業",
       "example": "I always finish my homework before watching TV.",
       "exampleZh": "我總是先寫完回家作業才看電視。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "home·work",
+      "phoneticUk": "/ˈhəʊm.wɜːk/",
+      "definitionEn": "School assignments that students complete at home after class.",
+      "collocations": [
+        "do homework",
+        "finish homework",
+        "hand in homework"
+      ],
+      "synonyms": [
+        "assignment",
+        "schoolwork"
+      ],
+      "etymology": "由 home（家）+ work（功課）組成的複合名詞，為不可數名詞，不能加 -s！"
     },
     {
       "id": "jun-002",
@@ -23,7 +36,19 @@
       "meaning": "圖書館",
       "example": "We study quietly in the school library.",
       "exampleZh": "我們在學校圖書館裡安靜地讀書。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "li·brar·y",
+      "phoneticUk": "/ˈlaɪ.brər.i/",
+      "definitionEn": "A building or room containing collections of books and media for reading or borrowing.",
+      "collocations": [
+        "public library",
+        "borrow from the library"
+      ],
+      "synonyms": [
+        "archive",
+        "reading room"
+      ],
+      "etymology": "源自拉丁文 liber（書本），注意別和法文近似字混淆成書店（bookstore）。"
     },
     {
       "id": "jun-003",
@@ -34,7 +59,20 @@
       "meaning": "考試",
       "example": "She reviewed her notes carefully for the math exam.",
       "exampleZh": "她為數學考試仔細複習了筆記。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "ex·am",
+      "phoneticUk": "/ɪɡˈzæm/",
+      "definitionEn": "An official test of a student's knowledge or skill in a particular subject.",
+      "collocations": [
+        "pass an exam",
+        "final exam",
+        "take an exam"
+      ],
+      "synonyms": [
+        "test",
+        "assessment"
+      ],
+      "etymology": "為 examination 的日常縮寫，搭配動詞常用 take（參加考試）與 pass（及格）。"
     },
     {
       "id": "jun-004",
@@ -45,7 +83,19 @@
       "meaning": "科目；主題",
       "example": "English is my favorite subject at school.",
       "exampleZh": "英文是我在學校最喜歡的科目。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "sub·ject",
+      "phoneticUk": "/ˈsʌb.dʒekt/",
+      "definitionEn": "An area of knowledge studied in school, or the main topic being discussed.",
+      "collocations": [
+        "favorite subject",
+        "change the subject"
+      ],
+      "synonyms": [
+        "topic",
+        "course"
+      ],
+      "etymology": "由 sub-（在…之下）+ ject（投擲）構成，原指被提出來討論的「主題、學科」。"
     },
     {
       "id": "jun-005",
@@ -56,7 +106,19 @@
       "meaning": "科學；自然科",
       "example": "We did an exciting experiment in science class.",
       "exampleZh": "我們在自然課做了一個令人興奮的實驗。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "sci·ence",
+      "phoneticUk": "/ˈsaɪ.əns/",
+      "definitionEn": "The systematic study of the natural and physical world through observation and experiment.",
+      "collocations": [
+        "science fair",
+        "natural science"
+      ],
+      "synonyms": [
+        "research",
+        "natural philosophy"
+      ],
+      "etymology": "源自拉丁文 scientia（知識），字根 sci- 代表「知道」（同 conscience 良知）。"
     },
     {
       "id": "jun-006",
@@ -67,7 +129,19 @@
       "meaning": "歷史",
       "example": "Our history teacher tells great stories about the past.",
       "exampleZh": "我們的歷史老師很會講述過去的精彩故事。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "his·to·ry",
+      "phoneticUk": "/ˈhɪs.tər.i/",
+      "definitionEn": "The study of past events, particularly in human societies and civilizations.",
+      "collocations": [
+        "world history",
+        "make history"
+      ],
+      "synonyms": [
+        "past",
+        "chronicle"
+      ],
+      "etymology": "源自希臘文 historia（探究所得的紀錄），與 story（故事）其實是同源字！"
     },
     {
       "id": "jun-007",
@@ -78,7 +152,22 @@
       "meaning": "練習",
       "example": "You should practice speaking English every day.",
       "exampleZh": "你應該每天練習說英文。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "prac·tice",
+      "phoneticUk": "/ˈpræk.tɪs/",
+      "definitionEn": "To do an activity repeatedly in order to improve your skill at it.",
+      "collocations": [
+        "practice every day",
+        "practice speaking"
+      ],
+      "synonyms": [
+        "rehearse",
+        "train"
+      ],
+      "antonyms": [
+        "neglect"
+      ],
+      "etymology": "源自希臘文 praktikos（付諸行動的）；英式拼法動詞常寫作 practise，美式則統一用 practice。"
     },
     {
       "id": "jun-008",
@@ -89,7 +178,19 @@
       "meaning": "討論",
       "example": "Let us discuss our group project after class.",
       "exampleZh": "我們下課後一起討論分組報告吧。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "dis·cuss",
+      "phoneticUk": "/dɪˈskʌs/",
+      "definitionEn": "To talk about a topic with others in order to share ideas or reach a decision.",
+      "collocations": [
+        "discuss a plan",
+        "discuss with classmates"
+      ],
+      "synonyms": [
+        "debate",
+        "talk over"
+      ],
+      "etymology": "及物動詞，後面直接接討論主題，切記不可說 discuss about something！"
     },
     {
       "id": "jun-009",
@@ -100,7 +201,22 @@
       "meaning": "邀請",
       "example": "I want to invite all my friends to the party.",
       "exampleZh": "我想邀請我所有的朋友來參加派對。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "in·vite",
+      "phoneticUk": "/ɪnˈvaɪt/",
+      "definitionEn": "To ask someone politely to come to an event, meal, or gathering.",
+      "collocations": [
+        "invite friends over",
+        "invite someone to dinner"
+      ],
+      "synonyms": [
+        "ask",
+        "welcome"
+      ],
+      "antonyms": [
+        "exclude"
+      ],
+      "etymology": "源自拉丁文 invitare（盛情款待），名詞形式為 invitation（邀請函）。"
     },
     {
       "id": "jun-010",
@@ -111,7 +227,23 @@
       "meaning": "有禮貌的",
       "example": "It is polite to say thank you when someone helps you.",
       "exampleZh": "當別人幫你時說聲謝謝是有禮貌的行為。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "po·lite",
+      "phoneticUk": "/pəˈlaɪt/",
+      "definitionEn": "Behaving in a respectful and considerate way toward other people.",
+      "collocations": [
+        "be polite to elders",
+        "polite request"
+      ],
+      "synonyms": [
+        "courteous",
+        "respectful"
+      ],
+      "antonyms": [
+        "rude",
+        "impolite"
+      ],
+      "etymology": "源自拉丁文 politus（打磨光滑的），引申為言行舉止圓融得體、有禮貌。"
     },
     {
       "id": "jun-011",
@@ -122,7 +254,19 @@
       "meaning": "票；車票",
       "example": "Please keep your train ticket until you exit.",
       "exampleZh": "請保留你的火車票直到出站。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "tick·et",
+      "phoneticUk": "/ˈtɪk.ɪt/",
+      "definitionEn": "A printed or digital pass that gives you the right to travel or enter an event.",
+      "collocations": [
+        "book a ticket",
+        "round-trip ticket"
+      ],
+      "synonyms": [
+        "pass",
+        "voucher"
+      ],
+      "etymology": "源自古法文 etiquet（貼在牆上的小紙條），與 etiquette（禮儀規範）同源！"
     },
     {
       "id": "jun-012",
@@ -133,7 +277,19 @@
       "meaning": "機場",
       "example": "We arrived at the airport two hours early.",
       "exampleZh": "我們提早兩小時抵達機場。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "air·port",
+      "phoneticUk": "/ˈeə.pɔːt/",
+      "definitionEn": "A large transport hub where aircraft take off and land for passengers.",
+      "collocations": [
+        "international airport",
+        "arrive at the airport"
+      ],
+      "synonyms": [
+        "airfield",
+        "terminal"
+      ],
+      "etymology": "由 air（航空）+ port（港口）組成，把機場比喻為「天空的港口」。"
     },
     {
       "id": "jun-013",
@@ -144,7 +300,19 @@
       "meaning": "地鐵；捷運",
       "example": "Taking the subway is fast and convenient.",
       "exampleZh": "搭捷運既快速又方便。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "sub·way",
+      "phoneticUk": "/ˈsʌb.weɪ/",
+      "definitionEn": "An underground electric railway system operating beneath a major city.",
+      "collocations": [
+        "take the subway",
+        "subway station"
+      ],
+      "synonyms": [
+        "metro",
+        "underground"
+      ],
+      "etymology": "由 sub-（在底下）+ way（道路）構成；注意在英國倫敦地鐵稱作 the Tube 或 Underground。"
     },
     {
       "id": "jun-014",
@@ -155,7 +323,19 @@
       "meaning": "行李",
       "example": "Make sure your luggage is not too heavy.",
       "exampleZh": "確認你的行李不會太重。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "lug·gage",
+      "phoneticUk": "/ˈlʌɡ.ɪdʒ/",
+      "definitionEn": "Bags and suitcases that a traveler carries on a journey.",
+      "collocations": [
+        "carry-on luggage",
+        "check in luggage"
+      ],
+      "synonyms": [
+        "baggage",
+        "suitcases"
+      ],
+      "etymology": "源自動詞 lug（費力拖拉），與 homework 一樣是不可數名詞，一件行李要說 a piece of luggage。"
     },
     {
       "id": "jun-015",
@@ -166,7 +346,19 @@
       "meaning": "餐廳",
       "example": "That Italian restaurant is famous for its pasta.",
       "exampleZh": "那家義式餐廳以義大利麵聞名。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "res·tau·rant",
+      "phoneticUk": "/ˈres.trɒnt/",
+      "definitionEn": "A place where meals are prepared and served to paying customers.",
+      "collocations": [
+        "seafood restaurant",
+        "book a restaurant"
+      ],
+      "synonyms": [
+        "diner",
+        "eatery"
+      ],
+      "etymology": "源自法文 restaurer（恢復元氣），最初指販售讓人恢復體力的濃湯店！"
     },
     {
       "id": "jun-016",
@@ -177,7 +369,23 @@
       "meaning": "美味的",
       "example": "The homemade mango ice cream tastes delicious.",
       "exampleZh": "自製的芒果冰淇淋吃起來非常美味。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "de·li·cious",
+      "phoneticUk": "/dɪˈlɪʃ.əs/",
+      "definitionEn": "Having a very pleasant taste or smell that makes food enjoyable.",
+      "collocations": [
+        "delicious meal",
+        "smell delicious"
+      ],
+      "synonyms": [
+        "tasty",
+        "yummy"
+      ],
+      "antonyms": [
+        "awful",
+        "tasteless"
+      ],
+      "etymology": "與 delight（喜悅）同源，形容食物美味到令人心生愉悅。"
     },
     {
       "id": "jun-017",
@@ -188,7 +396,19 @@
       "meaning": "紀念品",
       "example": "I bought a wooden keychain as a souvenir.",
       "exampleZh": "我買了一個木頭鑰匙圈當作紀念品。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "sou·ve·nir",
+      "phoneticUk": "/ˌsuː.vəˈnɪər/",
+      "definitionEn": "An object kept as a reminder of a special place, trip, or event.",
+      "collocations": [
+        "buy a souvenir",
+        "souvenir shop"
+      ],
+      "synonyms": [
+        "keepsake",
+        "memento"
+      ],
+      "etymology": "直接借自法文動詞 souvenir（想起、記得），買回家讓你「想起那趟旅程」的紀念品。"
     },
     {
       "id": "jun-018",
@@ -199,7 +419,19 @@
       "meaning": "地圖",
       "example": "Let us check the map to find the nearest bus stop.",
       "exampleZh": "我們來看看地圖找最近的公車站。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "map",
+      "phoneticUk": "/mæp/",
+      "definitionEn": "A visual drawing or digital chart showing roads, cities, and geographic features.",
+      "collocations": [
+        "read a map",
+        "city map"
+      ],
+      "synonyms": [
+        "chart",
+        "atlas"
+      ],
+      "etymology": "源自拉丁文 mappa（餐巾布），因為古代許多世界地圖都是繪製在布料上的！"
     },
     {
       "id": "jun-019",
@@ -210,7 +442,19 @@
       "meaning": "博物館",
       "example": "Our class visited the art museum last Friday.",
       "exampleZh": "我們班上週五參觀了美術館。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "mu·se·um",
+      "phoneticUk": "/mjuːˈziː.əm/",
+      "definitionEn": "A building where historical, scientific, or artistic objects are exhibited.",
+      "collocations": [
+        "science museum",
+        "visit a museum"
+      ],
+      "synonyms": [
+        "gallery",
+        "exhibition hall"
+      ],
+      "etymology": "源自希臘神話掌管藝術與科學的九位繆思女神（Muses）之神殿 Mouseion。"
     },
     {
       "id": "jun-020",
@@ -221,7 +465,23 @@
       "meaning": "擁擠的",
       "example": "The night market gets very crowded on weekends.",
       "exampleZh": "夜市在週末總是變得非常擁擠。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "crowd·ed",
+      "phoneticUk": "/ˈkraʊ.dɪd/",
+      "definitionEn": "Filled with too many people or things, leaving very little space.",
+      "collocations": [
+        "crowded train",
+        "crowded night market"
+      ],
+      "synonyms": [
+        "packed",
+        "jammed"
+      ],
+      "antonyms": [
+        "empty",
+        "spacious"
+      ],
+      "etymology": "由名詞 crowd（人群）加上 -ed 形成形容詞，常搭配 be crowded with（擠滿了…）。"
     },
     {
       "id": "jun-021",
@@ -232,7 +492,23 @@
       "meaning": "興奮的",
       "example": "Everyone felt excited about the summer camp.",
       "exampleZh": "每個人都對夏令營感到很興奮。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "ex·cit·ed",
+      "phoneticUk": "/ɪkˈsaɪ.tɪd/",
+      "definitionEn": "Feeling very happy, enthusiastic, and eager about something.",
+      "collocations": [
+        "excited about the trip",
+        "feel excited"
+      ],
+      "synonyms": [
+        "thrilled",
+        "eager"
+      ],
+      "antonyms": [
+        "bored",
+        "calm"
+      ],
+      "etymology": "修飾「人的感受」用過去分詞 excited；修飾「令人興奮的事物」則用 exciting。"
     },
     {
       "id": "jun-022",
@@ -243,7 +519,23 @@
       "meaning": "緊張的",
       "example": "Take a deep breath when you feel nervous on stage.",
       "exampleZh": "在台上覺得緊張時，先深呼吸一下。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "ner·vous",
+      "phoneticUk": "/ˈnɜː.vəs/",
+      "definitionEn": "Feeling worried, anxious, or slightly afraid before an important event.",
+      "collocations": [
+        "feel nervous before a speech",
+        "nervous smile"
+      ],
+      "synonyms": [
+        "anxious",
+        "uneasy"
+      ],
+      "antonyms": [
+        "calm",
+        "confident"
+      ],
+      "etymology": "源自 nerve（神經），形容上台或考前「神經緊繃」的緊張感。"
     },
     {
       "id": "jun-023",
@@ -254,7 +546,23 @@
       "meaning": "健康的",
       "example": "Eating vegetables every day keeps your body healthy.",
       "exampleZh": "每天吃蔬菜能讓你的身體保持健康。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "health·y",
+      "phoneticUk": "/ˈhel.θi/",
+      "definitionEn": "In good physical or mental condition, or beneficial to your well-being.",
+      "collocations": [
+        "healthy diet",
+        "stay healthy"
+      ],
+      "synonyms": [
+        "fit",
+        "wholesome"
+      ],
+      "antonyms": [
+        "unhealthy",
+        "sick"
+      ],
+      "etymology": "由名詞 health（健康）+ -y 構成，且 health 與動詞 heal（療癒）同源。"
     },
     {
       "id": "jun-024",
@@ -265,7 +573,19 @@
       "meaning": "藥；藥物",
       "example": "Remember to take your medicine after meals.",
       "exampleZh": "記得飯後要按時吃藥。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "med·i·cine",
+      "phoneticUk": "/ˈmed.ɪ.sən/",
+      "definitionEn": "A substance taken to treat illness, or the science of healing disease.",
+      "collocations": [
+        "take medicine",
+        "study medicine"
+      ],
+      "synonyms": [
+        "medication",
+        "remedy"
+      ],
+      "etymology": "吃藥在英文必須搭配動詞 take medicine，切勿直譯成 eat medicine！"
     },
     {
       "id": "jun-025",
@@ -276,7 +596,19 @@
       "meaning": "習慣",
       "example": "Reading before sleep is a great daily habit.",
       "exampleZh": "睡前閱讀是一個很棒的日常習慣。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "hab·it",
+      "phoneticUk": "/ˈhæb.ɪt/",
+      "definitionEn": "A regular behavior that you do almost automatically and find hard to stop.",
+      "collocations": [
+        "good habit",
+        "develop a habit"
+      ],
+      "synonyms": [
+        "routine",
+        "custom"
+      ],
+      "etymology": "源自拉丁文 habere（持有、保持），長期保持的行為模式就成了「習慣」。"
     },
     {
       "id": "jun-026",
@@ -287,7 +619,19 @@
       "meaning": "智慧型手機",
       "example": "Do not look at your smartphone while crossing the street.",
       "exampleZh": "過馬路時不要盯著智慧型手機看。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "smart·phone",
+      "phoneticUk": "/ˈsmɑːt.fəʊn/",
+      "definitionEn": "A mobile phone that performs many of the functions of a computer.",
+      "collocations": [
+        "use a smartphone",
+        "smartphone app"
+      ],
+      "synonyms": [
+        "mobile phone",
+        "cellphone"
+      ],
+      "etymology": "由 smart（智慧的）+ phone（電話）組成的現代核心科技複合字。"
     },
     {
       "id": "jun-027",
@@ -298,7 +642,19 @@
       "meaning": "網際網路",
       "example": "We can learn many new skills on the internet.",
       "exampleZh": "我們可以在網際網路上學到許多新技能。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "in·ter·net",
+      "phoneticUk": "/ˈɪn.tə.net/",
+      "definitionEn": "The global computer network connecting billions of devices for communication.",
+      "collocations": [
+        "surf the internet",
+        "internet connection"
+      ],
+      "synonyms": [
+        "web",
+        "cyberspace"
+      ],
+      "etymology": "由 inter-（跨、互相）+ net（網路）縮合而成，意為「跨國互連的大網路」。"
     },
     {
       "id": "jun-028",
@@ -309,7 +665,19 @@
       "meaning": "訊息；留言",
       "example": "Please send me a message when you get home.",
       "exampleZh": "你回到家時請傳個訊息給我。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "mes·sage",
+      "phoneticUk": "/ˈmes.ɪdʒ/",
+      "definitionEn": "A written, spoken, or digital piece of information sent to someone.",
+      "collocations": [
+        "leave a message",
+        "text message"
+      ],
+      "synonyms": [
+        "note",
+        "memo"
+      ],
+      "etymology": "源自拉丁文 mittere（發送，同 mission），指發送給對方的訊號或留言。"
     },
     {
       "id": "jun-029",
@@ -320,7 +688,23 @@
       "meaning": "回收再利用",
       "example": "We should recycle plastic bottles and paper.",
       "exampleZh": "我們應該回收塑膠瓶和紙張。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "re·cy·cle",
+      "phoneticUk": "/ˌriːˈsaɪ.kəl/",
+      "definitionEn": "To process used materials such as paper or plastic so they can be used again.",
+      "collocations": [
+        "recycle plastic bottles",
+        "recycle paper"
+      ],
+      "synonyms": [
+        "reuse",
+        "reprocess"
+      ],
+      "antonyms": [
+        "waste",
+        "discard"
+      ],
+      "etymology": "由字首 re-（再次）+ cycle（循環）構成，讓資源重新進入使用循環。"
     },
     {
       "id": "jun-030",
@@ -331,7 +715,23 @@
       "meaning": "保護",
       "example": "Planting trees helps protect our earth.",
       "exampleZh": "種樹有助於保護我們的地球。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "pro·tect",
+      "phoneticUk": "/prəˈtekt/",
+      "definitionEn": "To keep someone or something safe from harm, injury, or damage.",
+      "collocations": [
+        "protect wildlife",
+        "protect from the sun"
+      ],
+      "synonyms": [
+        "defend",
+        "safeguard"
+      ],
+      "antonyms": [
+        "harm",
+        "endanger"
+      ],
+      "etymology": "由 pro-（在前面）+ tect（遮蓋）組成，像在前方撐起防護罩般保護；常搭 protect A from B。"
     },
     {
       "id": "jun-031",
@@ -342,7 +742,19 @@
       "meaning": "價格",
       "example": "Let us check the price tag before buying.",
       "exampleZh": "購買前我們先看一下價格標籤。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "price",
+      "phoneticUk": "/praɪs/",
+      "definitionEn": "The amount of money required to buy a particular product or service.",
+      "collocations": [
+        "reasonable price",
+        "half price"
+      ],
+      "synonyms": [
+        "cost",
+        "charge"
+      ],
+      "etymology": "注意價格高低在英文要說 high / low price，不可說 expensive / cheap price！"
     },
     {
       "id": "jun-032",
@@ -353,7 +765,22 @@
       "meaning": "折扣",
       "example": "Students get a ten percent discount here.",
       "exampleZh": "學生在這裡享有九折優惠。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "dis·count",
+      "phoneticUk": "/ˈdɪs.kaʊnt/",
+      "definitionEn": "A reduction subtracted from the usual price of an item.",
+      "collocations": [
+        "ten percent discount",
+        "at a discount"
+      ],
+      "synonyms": [
+        "markdown",
+        "reduction"
+      ],
+      "antonyms": [
+        "surcharge"
+      ],
+      "etymology": "由 dis-（扣掉）+ count（計算）構成，結帳時把金額「往下扣算」即為折扣。"
     },
     {
       "id": "jun-033",
@@ -364,7 +791,19 @@
       "meaning": "皮夾；錢包",
       "example": "Keep your wallet safe inside your front pocket.",
       "exampleZh": "把你的皮夾妥善放在前面的口袋裡。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "wal·let",
+      "phoneticUk": "/ˈwɒl.ɪt/",
+      "definitionEn": "A small flat folding case used for carrying paper money and bank cards.",
+      "collocations": [
+        "leather wallet",
+        "digital wallet"
+      ],
+      "synonyms": [
+        "billfold",
+        "pocketbook"
+      ],
+      "etymology": "原指中世紀旅人隨身背的乾糧行囊袋，現代專指放鈔票與卡片的隨身皮夾。"
     },
     {
       "id": "jun-034",
@@ -375,7 +814,19 @@
       "meaning": "收據；發票",
       "example": "Please keep the receipt in case you exchange it.",
       "exampleZh": "請保留發票，以防需要退換貨。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "re·ceipt",
+      "phoneticUk": "/rɪˈsiːt/",
+      "definitionEn": "A printed or digital slip proving that money or goods have been received.",
+      "collocations": [
+        "keep the receipt",
+        "ask for a receipt"
+      ],
+      "synonyms": [
+        "proof of purchase",
+        "voucher"
+      ],
+      "etymology": "與 receive（收到）同源，特別注意拼字裡的字母 p 不發音（/rɪˈsiːt/）！"
     },
     {
       "id": "jun-035",
@@ -386,7 +837,23 @@
       "meaning": "顧客",
       "example": "The shop greets every customer with a smile.",
       "exampleZh": "這家店總是微笑迎接每一位顧客。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "cus·tom·er",
+      "phoneticUk": "/ˈkʌs.tə.mər/",
+      "definitionEn": "A person or organization that buys goods or services from a store or business.",
+      "collocations": [
+        "regular customer",
+        "customer service"
+      ],
+      "synonyms": [
+        "shopper",
+        "buyer"
+      ],
+      "antonyms": [
+        "seller",
+        "merchant"
+      ],
+      "etymology": "源自 custom（習慣光顧），原本指「經常上門消費的熟客」。"
     },
     {
       "id": "jun-036",
@@ -397,7 +864,19 @@
       "meaning": "店員",
       "example": "Ask the clerk if they have a larger size.",
       "exampleZh": "問問店員這件有沒有大一點的尺寸。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "clerk",
+      "phoneticUk": "/klɑːk/",
+      "definitionEn": "A worker who assists shoppers in a store or handles records in an office.",
+      "collocations": [
+        "store clerk",
+        "desk clerk"
+      ],
+      "synonyms": [
+        "shop assistant",
+        "cashier"
+      ],
+      "etymology": "美式發音為 /klɝk/，英式發音則唸作 /klɑːk/，是英美發音差異最經典的代表字之一！"
     },
     {
       "id": "jun-037",
@@ -408,7 +887,23 @@
       "meaning": "便宜的",
       "example": "Bananas are fresh and cheap this season.",
       "exampleZh": "這個季節的香蕉新鮮又便宜。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "cheap",
+      "phoneticUk": "/tʃiːp/",
+      "definitionEn": "Low in price and costing very little money.",
+      "collocations": [
+        "cheap flight",
+        "cheap and cheerful"
+      ],
+      "synonyms": [
+        "inexpensive",
+        "affordable"
+      ],
+      "antonyms": [
+        "expensive",
+        "costly"
+      ],
+      "etymology": "源自古英文 ceap（買賣交易），原片語 good cheap 指「划算的好買賣」。"
     },
     {
       "id": "jun-038",
@@ -419,7 +914,23 @@
       "meaning": "昂貴的",
       "example": "That leather backpack is too expensive for me.",
       "exampleZh": "那個真皮背包對我來說太昂貴了。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "ex·pen·sive",
+      "phoneticUk": "/ɪkˈspen.sɪv/",
+      "definitionEn": "Costing a lot of money.",
+      "collocations": [
+        "expensive watch",
+        "too expensive"
+      ],
+      "synonyms": [
+        "costly",
+        "pricey"
+      ],
+      "antonyms": [
+        "cheap",
+        "affordable"
+      ],
+      "etymology": "源自動詞 expend（花費支出），需要付出龐大支出的東西就是「昂貴的」。"
     },
     {
       "id": "jun-039",
@@ -430,7 +941,23 @@
       "meaning": "存錢；節省",
       "example": "I save part of my allowance every week.",
       "exampleZh": "我每週都會存下一部分零用錢。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "save",
+      "phoneticUk": "/seɪv/",
+      "definitionEn": "To keep money for future use, or to prevent time and resources from being wasted.",
+      "collocations": [
+        "save money",
+        "save energy"
+      ],
+      "synonyms": [
+        "conserve",
+        "set aside"
+      ],
+      "antonyms": [
+        "spend",
+        "waste"
+      ],
+      "etymology": "兼具「拯救、存錢、節省、存檔」四大核心生活用法的高頻動詞。"
     },
     {
       "id": "jun-040",
@@ -441,7 +968,23 @@
       "meaning": "花費",
       "example": "Do not spend all your money on snacks.",
       "exampleZh": "不要把你所有的錢都花在零食上。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "spend",
+      "phoneticUk": "/spend/",
+      "definitionEn": "To pay money for goods, or to pass time doing an activity.",
+      "collocations": [
+        "spend time reading",
+        "spend money on books"
+      ],
+      "synonyms": [
+        "pay out",
+        "invest"
+      ],
+      "antonyms": [
+        "save",
+        "earn"
+      ],
+      "etymology": "必背句型：人作主詞搭配 spend + 時間／金錢 + V-ing 或 on + 名詞（過去式為 spent）。"
     },
     {
       "id": "jun-041",
@@ -452,7 +995,19 @@
       "meaning": "嗜好；興趣",
       "example": "Collecting stamps is my grandfather's hobby.",
       "exampleZh": "集郵是我爺爺的嗜好。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "hob·by",
+      "phoneticUk": "/ˈhɒb.i/",
+      "definitionEn": "An activity that you enjoy doing regularly in your free time.",
+      "collocations": [
+        "outdoor hobby",
+        "pick up a hobby"
+      ],
+      "synonyms": [
+        "pastime",
+        "interest"
+      ],
+      "etymology": "源自 hobbyhorse（兒童騎著玩的玩具木馬），引申為下班放學後純為樂趣的休閒嗜好。"
     },
     {
       "id": "jun-042",
@@ -463,7 +1018,18 @@
       "meaning": "吉他",
       "example": "Jason joined the club to learn the guitar.",
       "exampleZh": "傑森加入社團學習彈吉他。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "gui·tar",
+      "phoneticUk": "/ɡɪˈtɑːr/",
+      "definitionEn": "A stringed musical instrument played by strumming or plucking with fingers.",
+      "collocations": [
+        "play the guitar",
+        "acoustic guitar"
+      ],
+      "synonyms": [
+        "instrument"
+      ],
+      "etymology": "源自希臘文 kithara（古希臘七弦琴），演奏樂器記得要加定冠詞 play the guitar！"
     },
     {
       "id": "jun-043",
@@ -474,7 +1040,19 @@
       "meaning": "鋼琴",
       "example": "She plays the piano smoothly during recitals.",
       "exampleZh": "她在演奏會上流暢地彈奏鋼琴。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "pi·an·o",
+      "phoneticUk": "/piˈæn.əʊ/",
+      "definitionEn": "A large keyboard musical instrument that produces sound by striking strings with hammers.",
+      "collocations": [
+        "play the piano",
+        "piano lesson"
+      ],
+      "synonyms": [
+        "grand piano",
+        "keyboard"
+      ],
+      "etymology": "源自義大利文 pianoforte 的縮寫，原意是「既能彈出輕柔（piano）又能彈出強音（forte）的樂器」！"
     },
     {
       "id": "jun-044",
@@ -485,7 +1063,19 @@
       "meaning": "音樂會；演唱會",
       "example": "Thousands of fans enjoyed the outdoor concert.",
       "exampleZh": "數千名粉絲欣賞了這場戶外演唱會。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "con·cert",
+      "phoneticUk": "/ˈkɒn.sət/",
+      "definitionEn": "A live public musical performance given by singers or an orchestra.",
+      "collocations": [
+        "live concert",
+        "go to a concert"
+      ],
+      "synonyms": [
+        "show",
+        "recital"
+      ],
+      "etymology": "源自義大利文 concerto（和諧協奏），多人合奏演出即為音樂會。"
     },
     {
       "id": "jun-045",
@@ -496,7 +1086,19 @@
       "meaning": "團隊；隊伍",
       "example": "Our basketball team practices every afternoon.",
       "exampleZh": "我們的籃球隊每天下午都會練習。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "team",
+      "phoneticUk": "/tiːm/",
+      "definitionEn": "A group of people working or playing together toward a shared goal.",
+      "collocations": [
+        "basketball team",
+        "work as a team"
+      ],
+      "synonyms": [
+        "squad",
+        "crew"
+      ],
+      "etymology": "源自古英文 team（並排拉車的一組牲口），象徵齊心協力往同一方向前進的團隊。"
     },
     {
       "id": "jun-046",
@@ -507,7 +1109,19 @@
       "meaning": "教練",
       "example": "The coach gave us helpful tips before the game.",
       "exampleZh": "教練在比賽前給了我們很有用的建議。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "coach",
+      "phoneticUk": "/kəʊtʃ/",
+      "definitionEn": "A person who trains athletes or guides learners to improve performance.",
+      "collocations": [
+        "head coach",
+        "basketball coach"
+      ],
+      "synonyms": [
+        "trainer",
+        "instructor"
+      ],
+      "etymology": "原指匈牙利 Kocs 小鎮製造的四輪馬車，後比喻「像馬車一樣把學生載往目標的導師／教練」！"
     },
     {
       "id": "jun-047",
@@ -518,7 +1132,19 @@
       "meaning": "獎盃",
       "example": "The class proudly displayed the golden trophy.",
       "exampleZh": "全班自豪地展示那座金色獎盃。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "tro·phy",
+      "phoneticUk": "/ˈtrəʊ.fi/",
+      "definitionEn": "A decorative cup or prize awarded for winning a competition.",
+      "collocations": [
+        "win a trophy",
+        "championship trophy"
+      ],
+      "synonyms": [
+        "prize",
+        "cup"
+      ],
+      "etymology": "源自希臘文 tropaion（擊退敵軍立下的勝利紀念碑），現指比賽奪冠的獎盃。"
     },
     {
       "id": "jun-048",
@@ -529,7 +1155,19 @@
       "meaning": "體育場",
       "example": "The city built a modern stadium for the games.",
       "exampleZh": "這座城市為賽事興建了一座現代化體育場。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "sta·di·um",
+      "phoneticUk": "/ˈsteɪ.di.əm/",
+      "definitionEn": "A large sports arena surrounded by tiers of seats for spectators.",
+      "collocations": [
+        "baseball stadium",
+        "packed stadium"
+      ],
+      "synonyms": [
+        "arena",
+        "ballpark"
+      ],
+      "etymology": "源自古希臘奧運短跑賽道的長度單位 stadion（約 180 公尺），後指舉辦賽事的體育場。"
     },
     {
       "id": "jun-049",
@@ -540,7 +1178,22 @@
       "meaning": "冠軍",
       "example": "Hard training turned her into a swimming champion.",
       "exampleZh": "刻苦的訓練讓她成為游泳冠軍。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "cham·pi·on",
+      "phoneticUk": "/ˈtʃæm.pi.ən/",
+      "definitionEn": "A person or team that has defeated all rivals to win first place.",
+      "collocations": [
+        "world champion",
+        "defending champion"
+      ],
+      "synonyms": [
+        "winner",
+        "victor"
+      ],
+      "antonyms": [
+        "loser"
+      ],
+      "etymology": "源自拉丁文 campus（戰場、競技場），指在競技場上戰到最後的優勝冠軍。"
     },
     {
       "id": "jun-050",
@@ -551,7 +1204,23 @@
       "meaning": "歡呼；加油",
       "example": "Parents cheer loudly from the stands.",
       "exampleZh": "家長們在看台上大聲歡呼加油。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "cheer",
+      "phoneticUk": "/tʃɪər/",
+      "definitionEn": "To shout loudly in encouragement, joy, or support.",
+      "collocations": [
+        "cheer for the team",
+        "cheer someone up"
+      ],
+      "synonyms": [
+        "applaud",
+        "encourage"
+      ],
+      "antonyms": [
+        "boo",
+        "discourage"
+      ],
+      "etymology": "常搭配 cheer for（為…加油）以及 cheer up（打起精神、振作起來）。"
     },
     {
       "id": "jun-051",
@@ -562,7 +1231,22 @@
       "meaning": "島嶼",
       "example": "Taiwan is a beautiful island with high mountains.",
       "exampleZh": "台灣是一座擁有高山的美麗島嶼。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "is·land",
+      "phoneticUk": "/ˈaɪ.lənd/",
+      "definitionEn": "A piece of land completely surrounded by water.",
+      "collocations": [
+        "tropical island",
+        "on an island"
+      ],
+      "synonyms": [
+        "isle",
+        "atoll"
+      ],
+      "antonyms": [
+        "mainland"
+      ],
+      "etymology": "特別注意第一個字母 s 完全不發音（/ˈaɪ.lənd/），別誤讀成 is-land！"
     },
     {
       "id": "jun-052",
@@ -573,7 +1257,19 @@
       "meaning": "海灘",
       "example": "We built sandcastles along the sunny beach.",
       "exampleZh": "我們在陽光普照的海灘上堆沙堡。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "beach",
+      "phoneticUk": "/biːtʃ/",
+      "definitionEn": "A sandy or pebbly shore beside the ocean or a lake.",
+      "collocations": [
+        "sandy beach",
+        "walk along the beach"
+      ],
+      "synonyms": [
+        "shore",
+        "coast"
+      ],
+      "etymology": "原指海浪沖刷出的圓鵝卵石灘，現代泛指陽光沙灘與海岸休閒區。"
     },
     {
       "id": "jun-053",
@@ -584,7 +1280,19 @@
       "meaning": "森林",
       "example": "Many wild birds live deep in the green forest.",
       "exampleZh": "許多野生鳥類棲息在翠綠的森林深處。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "for·est",
+      "phoneticUk": "/ˈfɒr.ɪst/",
+      "definitionEn": "A large area of land thickly covered with trees and wildlife.",
+      "collocations": [
+        "rain forest",
+        "forest trail"
+      ],
+      "synonyms": [
+        "woods",
+        "woodland"
+      ],
+      "etymology": "源自拉丁文 foris（門外、城牆外的廣大林地），與 foreign（外國的）同源！"
     },
     {
       "id": "jun-054",
@@ -595,7 +1303,22 @@
       "meaning": "沙漠",
       "example": "It rarely rains in the hot dry desert.",
       "exampleZh": "炎熱乾燥的沙漠很少下雨。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "des·ert",
+      "phoneticUk": "/ˈdez.ət/",
+      "definitionEn": "A dry, barren region that receives very little rainfall.",
+      "collocations": [
+        "cross the desert",
+        "Sahara Desert"
+      ],
+      "synonyms": [
+        "wasteland",
+        "arid land"
+      ],
+      "antonyms": [
+        "oasis"
+      ],
+      "etymology": "重音在第一音節 /ˈdez.ət/ 是「沙漠」；點心甜點則是雙 s 且重音在後的 dessert /dɪˈzɜːt/！"
     },
     {
       "id": "jun-055",
@@ -606,7 +1329,23 @@
       "meaning": "山谷",
       "example": "A winding stream runs through the quiet valley.",
       "exampleZh": "一條蜿蜒的小溪流過寧靜的山谷。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "val·ley",
+      "phoneticUk": "/ˈvæl.i/",
+      "definitionEn": "An area of low land situated between hills or mountains, often with a river.",
+      "collocations": [
+        "river valley",
+        "green valley"
+      ],
+      "synonyms": [
+        "dale",
+        "gorge"
+      ],
+      "antonyms": [
+        "peak",
+        "summit"
+      ],
+      "etymology": "源自拉丁文 vallis（山谷），美國科技重鎮「矽谷」英文正是 Silicon Valley。"
     },
     {
       "id": "jun-056",
@@ -617,7 +1356,19 @@
       "meaning": "海洋",
       "example": "Blue whales are the largest animals in the ocean.",
       "exampleZh": "藍鯨是海洋中體型最大的動物。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "o·cean",
+      "phoneticUk": "/ˈəʊ.ʃən/",
+      "definitionEn": "The vast body of salt water that covers more than seventy percent of Earth.",
+      "collocations": [
+        "Pacific Ocean",
+        "ocean currents"
+      ],
+      "synonyms": [
+        "sea",
+        "deep"
+      ],
+      "etymology": "源自古希臘神話環繞大地的大洋神 Okeanos。"
     },
     {
       "id": "jun-057",
@@ -628,7 +1379,19 @@
       "meaning": "颱風",
       "example": "Schools close when a strong typhoon approaches.",
       "exampleZh": "強烈颱風來襲時學校會停課。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "ty·phoon",
+      "phoneticUk": "/taɪˈfuːn/",
+      "definitionEn": "A powerful tropical cyclone occurring in the western Pacific region.",
+      "collocations": [
+        "typhoon warning",
+        "typhoon day"
+      ],
+      "synonyms": [
+        "cyclone",
+        "hurricane"
+      ],
+      "etymology": "由希臘風暴巨人 Typhon 與粵語／華語「大風（tai fung）」在航海時代相互影響融合而成！"
     },
     {
       "id": "jun-058",
@@ -639,7 +1402,19 @@
       "meaning": "地震",
       "example": "Stay calm and take cover during an earthquake.",
       "exampleZh": "地震發生時請保持冷靜並就地掩護。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "earth·quake",
+      "phoneticUk": "/ˈɜːθ.kweɪk/",
+      "definitionEn": "A sudden shaking of Earth's surface caused by movements in its crust.",
+      "collocations": [
+        "strong earthquake",
+        "earthquake drill"
+      ],
+      "synonyms": [
+        "tremor",
+        "quake"
+      ],
+      "etymology": "由 earth（大地）+ quake（劇烈顫抖）組成的直覺複合字。"
     },
     {
       "id": "jun-059",
@@ -650,7 +1425,19 @@
       "meaning": "天氣預報",
       "example": "Check the weather forecast before planning a hike.",
       "exampleZh": "計畫爬山前先看一下天氣預報。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "fore·cast",
+      "phoneticUk": "/ˈfɔː.kɑːst/",
+      "definitionEn": "A scientific prediction of future events, especially upcoming weather.",
+      "collocations": [
+        "weather forecast",
+        "economic forecast"
+      ],
+      "synonyms": [
+        "prediction",
+        "outlook"
+      ],
+      "etymology": "由字首 fore-（預先、在前，同 forehead）+ cast（投擲、推算）構成，即「預先推算」。"
     },
     {
       "id": "jun-060",
@@ -661,7 +1448,19 @@
       "meaning": "溫度；氣溫",
       "example": "The temperature drops quickly after sunset.",
       "exampleZh": "日落後氣溫下降得很快。",
-      "cefr": "B1"
+      "cefr": "B1",
+      "syllables": "tem·per·a·ture",
+      "phoneticUk": "/ˈtem.prə.tʃər/",
+      "definitionEn": "The measured degree of heat or cold in the air, an object, or a body.",
+      "collocations": [
+        "room temperature",
+        "take one's temperature"
+      ],
+      "synonyms": [
+        "climate",
+        "heat level"
+      ],
+      "etymology": "日常發音常省略中間弱母音唸成三個音節 /ˈtem.prə.tʃər/，發燒量體溫說 take one's temperature。"
     },
     {
       "id": "jun-061",

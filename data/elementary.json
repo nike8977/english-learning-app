@@ -12,7 +12,20 @@
       "meaning": "鉛筆",
       "example": "I write my name with a pencil.",
       "exampleZh": "我用鉛筆寫我的名字。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "pen·cil",
+      "phoneticUk": "/ˈpen.səl/",
+      "definitionEn": "A wooden stick with dark lead inside, used for writing and drawing.",
+      "collocations": [
+        "sharpen a pencil",
+        "pencil case",
+        "colored pencil"
+      ],
+      "synonyms": [
+        "crayon",
+        "sketcher"
+      ],
+      "etymology": "源自拉丁語 penicillus（小尾巴），最初指畫家用的細毛筆，後來才指石墨木桿鉛筆。"
     },
     {
       "id": "elem-002",
@@ -23,7 +36,20 @@
       "meaning": "書本",
       "example": "This picture book is very fun to read.",
       "exampleZh": "這本圖畫書讀起來非常有趣。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "book",
+      "phoneticUk": "/bʊk/",
+      "definitionEn": "A set of printed pages fastened together inside a cover for reading.",
+      "collocations": [
+        "picture book",
+        "read a book",
+        "comic book"
+      ],
+      "synonyms": [
+        "volume",
+        "story"
+      ],
+      "etymology": "源自古英語 bōc，與山毛櫸（beech）同源，因為古代日耳曼人曾在山毛櫸木板上刻字記事。"
     },
     {
       "id": "elem-003",
@@ -34,7 +60,24 @@
       "meaning": "老師",
       "example": "Our English teacher is very kind.",
       "exampleZh": "我們的英文老師非常親切。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "teach·er",
+      "phoneticUk": "/ˈtiː.tʃə/",
+      "definitionEn": "A person whose job is to help students learn in a school or class.",
+      "collocations": [
+        "English teacher",
+        "ask the teacher",
+        "homeroom teacher"
+      ],
+      "synonyms": [
+        "instructor",
+        "educator"
+      ],
+      "antonyms": [
+        "student",
+        "pupil"
+      ],
+      "etymology": "由動詞 teach（教導，原意為「指引方向」）加上代表人物的字尾 -er 組合而成。"
     },
     {
       "id": "elem-004",
@@ -45,7 +88,20 @@
       "meaning": "書桌",
       "example": "Please put your bag under the desk.",
       "exampleZh": "請把你的書包放在書桌下面。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "desk",
+      "phoneticUk": "/desk/",
+      "definitionEn": "A piece of furniture like a table where you sit to read, write, or study.",
+      "collocations": [
+        "school desk",
+        "at my desk",
+        "clean the desk"
+      ],
+      "synonyms": [
+        "worktable",
+        "table"
+      ],
+      "etymology": "源自拉丁語 discus（圓盤、桌面），與圓盤 disc 同源，後來專指讀書寫字用的書桌。"
     },
     {
       "id": "elem-005",
@@ -56,7 +112,20 @@
       "meaning": "尺",
       "example": "Can I borrow your ruler to draw a line?",
       "exampleZh": "我可以借你的尺畫一條線嗎？",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "rul·er",
+      "phoneticUk": "/ˈruː.lə/",
+      "definitionEn": "A flat straight strip of plastic, wood, or metal used to measure length or draw straight lines.",
+      "collocations": [
+        "plastic ruler",
+        "use a ruler",
+        "straight ruler"
+      ],
+      "synonyms": [
+        "straightedge",
+        "measure"
+      ],
+      "etymology": "來自 rule（畫直線、規範）加上 -er，因此 ruler 既能指「尺」，也能指制定規則的「統治者」。"
     },
     {
       "id": "elem-006",
@@ -67,7 +136,19 @@
       "meaning": "橡皮擦",
       "example": "Use an eraser when you make a mistake.",
       "exampleZh": "當你寫錯時，用橡皮擦擦掉。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "e·ras·er",
+      "phoneticUk": "/ɪˈreɪ.zə/",
+      "definitionEn": "A small piece of soft rubber used to rub out pencil marks.",
+      "collocations": [
+        "rubber eraser",
+        "pencil eraser",
+        "borrow an eraser"
+      ],
+      "synonyms": [
+        "rubber"
+      ],
+      "etymology": "來自動詞 erase（擦除，源自拉丁語「刮掉字跡」）加 -er；順帶一提，英國人日常也常稱它為 rubber。"
     },
     {
       "id": "elem-007",
@@ -78,7 +159,20 @@
       "meaning": "學校",
       "example": "I walk to school with my sister every day.",
       "exampleZh": "我每天和姊姊一起走路去學校。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "school",
+      "phoneticUk": "/skuːl/",
+      "definitionEn": "A place where children go to be taught by teachers and learn together.",
+      "collocations": [
+        "go to school",
+        "after school",
+        "elementary school"
+      ],
+      "synonyms": [
+        "academy",
+        "institute"
+      ],
+      "etymology": "源自古希臘語 skholē，原本竟是「閒暇時光」的意思，因為古希臘人認為有空閒才能靜心求知討論！"
     },
     {
       "id": "elem-008",
@@ -89,7 +183,20 @@
       "meaning": "閱讀",
       "example": "We read a short story after lunch.",
       "exampleZh": "我們午餐後會閱讀一篇短篇故事。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "read",
+      "phoneticUk": "/riːd/",
+      "definitionEn": "To look at written words and understand what they mean.",
+      "collocations": [
+        "read a story",
+        "read aloud",
+        "love to read"
+      ],
+      "synonyms": [
+        "peruse",
+        "study"
+      ],
+      "etymology": "源自古英語 rǣdan，原意是「解讀謎語或符號」，閱讀其實就是解開文字祕密的過程。"
     },
     {
       "id": "elem-009",
@@ -100,7 +207,23 @@
       "meaning": "寫",
       "example": "Please write the new word in your notebook.",
       "exampleZh": "請把這個新單字寫在你的筆記本裡。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "write",
+      "phoneticUk": "/raɪt/",
+      "definitionEn": "To form letters, words, or numbers on paper or a surface using a pen or pencil.",
+      "collocations": [
+        "write a letter",
+        "write down",
+        "write neatly"
+      ],
+      "synonyms": [
+        "compose",
+        "record"
+      ],
+      "antonyms": [
+        "erase"
+      ],
+      "etymology": "源自古英語 wrītan（在木石上刻畫線條），開頭的 w 不發音，但保留了古老拼寫的歷史痕跡。"
     },
     {
       "id": "elem-010",
@@ -111,7 +234,24 @@
       "meaning": "朋友",
       "example": "Tom is my best friend in class.",
       "exampleZh": "湯姆是我班上最好的朋友。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "friend",
+      "phoneticUk": "/frend/",
+      "definitionEn": "A person you know well, like spending time with, and trust.",
+      "collocations": [
+        "best friend",
+        "make friends",
+        "good friend"
+      ],
+      "synonyms": [
+        "pal",
+        "buddy"
+      ],
+      "antonyms": [
+        "enemy",
+        "stranger"
+      ],
+      "etymology": "源自古英語 frēond，字根原意為「關愛、珍惜的人」，也可拆成 fri + end 記住「朋友相伴到最後」。"
     },
     {
       "id": "elem-011",
@@ -122,7 +262,19 @@
       "meaning": "蘋果",
       "example": "She eats a red apple every morning.",
       "exampleZh": "她每天早上吃一顆紅蘋果。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "ap·ple",
+      "phoneticUk": "/ˈæp.əl/",
+      "definitionEn": "A round crisp fruit with red, green, or yellow skin and sweet white flesh.",
+      "collocations": [
+        "red apple",
+        "apple pie",
+        "apple juice"
+      ],
+      "synonyms": [
+        "pome"
+      ],
+      "etymology": "源自古英語 æppel，在古代英語裡曾泛指所有圓形果實，後來才專指香脆的蘋果。"
     },
     {
       "id": "elem-012",
@@ -133,7 +285,20 @@
       "meaning": "麵包",
       "example": "My dad buys fresh bread from the bakery.",
       "exampleZh": "我爸爸從麵包店買新鮮的麵包。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "bread",
+      "phoneticUk": "/bred/",
+      "definitionEn": "A common food made by mixing flour and water and baking the dough.",
+      "collocations": [
+        "fresh bread",
+        "slice of bread",
+        "bake bread"
+      ],
+      "synonyms": [
+        "loaf",
+        "toast"
+      ],
+      "etymology": "源自古英語 brēad，與 brew（發酵釀造）同源，因為製作鬆軟麵包需要酵母發酵。"
     },
     {
       "id": "elem-013",
@@ -144,7 +309,19 @@
       "meaning": "牛奶",
       "example": "I drink a warm glass of milk before bed.",
       "exampleZh": "我睡前會喝一杯溫牛奶。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "milk",
+      "phoneticUk": "/mɪlk/",
+      "definitionEn": "The white nutritious liquid produced by cows and other mammals.",
+      "collocations": [
+        "fresh milk",
+        "glass of milk",
+        "warm milk"
+      ],
+      "synonyms": [
+        "dairy"
+      ],
+      "etymology": "源自古英語 meoluc，與動詞「擠奶」同源，是人類歷史上最古老的營養飲品之一。"
     },
     {
       "id": "elem-014",
@@ -155,7 +332,20 @@
       "meaning": "水",
       "example": "Remember to drink plenty of water today.",
       "exampleZh": "今天記得要多喝水。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "wa·ter",
+      "phoneticUk": "/ˈwɔː.tə/",
+      "definitionEn": "The clear liquid without color or taste that falls as rain and fills rivers and seas.",
+      "collocations": [
+        "drink water",
+        "clean water",
+        "glass of water"
+      ],
+      "synonyms": [
+        "liquid",
+        "aqua"
+      ],
+      "etymology": "源自古英語 wæter，與 wet（潮溼的）來自同一個古老字根。"
     },
     {
       "id": "elem-015",
@@ -166,7 +356,19 @@
       "meaning": "早餐",
       "example": "We have eggs and toast for breakfast.",
       "exampleZh": "我們早餐吃雞蛋和吐司。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "break·fast",
+      "phoneticUk": "/ˈbrek.fəst/",
+      "definitionEn": "The first meal of the day, eaten in the morning.",
+      "collocations": [
+        "eat breakfast",
+        "make breakfast",
+        "healthy breakfast"
+      ],
+      "synonyms": [
+        "morning meal"
+      ],
+      "etymology": "由 break（打破）+ fast（禁食）組合而成，睡了一整晚沒吃東西，早上吃的第一餐就是「打破禁食」！"
     },
     {
       "id": "elem-016",
@@ -177,7 +379,19 @@
       "meaning": "香蕉",
       "example": "A yellow banana is a sweet snack.",
       "exampleZh": "黃色的香蕉是很甜的點心。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "ba·nan·a",
+      "phoneticUk": "/bəˈnɑː.nə/",
+      "definitionEn": "A long curved tropical fruit with soft sweet flesh inside a yellow peel.",
+      "collocations": [
+        "ripe banana",
+        "peel a banana",
+        "banana milk"
+      ],
+      "synonyms": [
+        "plantain"
+      ],
+      "etymology": "經由葡萄牙語借自西非沃洛夫語 banaana，拼寫裡三個 a 交替排列，節奏感十足超好記。"
     },
     {
       "id": "elem-017",
@@ -188,7 +402,24 @@
       "meaning": "快樂的",
       "example": "The children feel happy at the park.",
       "exampleZh": "孩子們在公園裡感到很快樂。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "hap·py",
+      "phoneticUk": "/ˈhæp.i/",
+      "definitionEn": "Feeling or showing pleasure, joy, and contentment.",
+      "collocations": [
+        "feel happy",
+        "happy smile",
+        "happy birthday"
+      ],
+      "synonyms": [
+        "glad",
+        "joyful"
+      ],
+      "antonyms": [
+        "sad",
+        "unhappy"
+      ],
+      "etymology": "源自古北歐語 happ（好運氣、好機會），與 happen 同源，原本指「幸運順遂」，後來代表快樂。"
     },
     {
       "id": "elem-018",
@@ -199,7 +430,23 @@
       "meaning": "睡覺",
       "example": "I go to sleep at nine o'clock.",
       "exampleZh": "我九點鐘去睡覺。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "sleep",
+      "phoneticUk": "/sliːp/",
+      "definitionEn": "To rest your body and mind with your eyes closed, usually at night.",
+      "collocations": [
+        "go to sleep",
+        "sleep well",
+        "fall asleep"
+      ],
+      "synonyms": [
+        "slumber",
+        "doze"
+      ],
+      "antonyms": [
+        "wake"
+      ],
+      "etymology": "源自古英語 slǣpan，原意帶有「全身放鬆下來」的意象，正是進入夢鄉時的狀態。"
     },
     {
       "id": "elem-019",
@@ -210,7 +457,24 @@
       "meaning": "清洗",
       "example": "Please wash your hands before dinner.",
       "exampleZh": "晚餐前請先洗手。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "wash",
+      "phoneticUk": "/wɒʃ/",
+      "definitionEn": "To clean something or part of your body using water and often soap.",
+      "collocations": [
+        "wash hands",
+        "wash dishes",
+        "wash clothes"
+      ],
+      "synonyms": [
+        "clean",
+        "rinse"
+      ],
+      "antonyms": [
+        "soil",
+        "dirty"
+      ],
+      "etymology": "源自古英語 wæscan，字尾 /ʃ/ 的發音就像打開水龍頭沖水搓洗的嘩啦聲。"
     },
     {
       "id": "elem-020",
@@ -221,7 +485,20 @@
       "meaning": "家庭；家人",
       "example": "I love spending Sunday with my family.",
       "exampleZh": "我喜歡和家人一起度過星期天。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "fam·i·ly",
+      "phoneticUk": "/ˈfæm.əl.i/",
+      "definitionEn": "A group of people related to each other, especially parents and their children.",
+      "collocations": [
+        "whole family",
+        "family trip",
+        "family dinner"
+      ],
+      "synonyms": [
+        "household",
+        "relatives"
+      ],
+      "etymology": "源自拉丁語 familia（同住一個屋簷下的家眷），許多台灣同學也喜歡用 Father And Mother I Love You 來趣味記憶。"
     },
     {
       "id": "elem-021",
@@ -232,7 +509,20 @@
       "meaning": "兔子",
       "example": "The white rabbit likes to eat carrots.",
       "exampleZh": "這隻白兔子喜歡吃紅蘿蔔。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "rab·bit",
+      "phoneticUk": "/ˈræb.ɪt/",
+      "definitionEn": "A small furry animal with long ears and strong back legs for hopping.",
+      "collocations": [
+        "white rabbit",
+        "pet rabbit",
+        "rabbit hole"
+      ],
+      "synonyms": [
+        "bunny",
+        "hare"
+      ],
+      "etymology": "借自中古荷蘭語與法語方言，原本專指「幼兔」，成年兔叫 coney，後來統一稱作 rabbit。"
     },
     {
       "id": "elem-022",
@@ -243,7 +533,19 @@
       "meaning": "大象",
       "example": "An elephant has a very long nose.",
       "exampleZh": "大象有一條非常長的鼻子。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "el·e·phant",
+      "phoneticUk": "/ˈel.ɪ.fənt/",
+      "definitionEn": "A huge gray animal with large ears, ivory tusks, and a long flexible trunk.",
+      "collocations": [
+        "baby elephant",
+        "wild elephant",
+        "elephant trunk"
+      ],
+      "synonyms": [
+        "pachyderm"
+      ],
+      "etymology": "源自古希臘語 elephas（象牙、大象），注意中間的 ph 發 /f/ 的聲音。"
     },
     {
       "id": "elem-023",
@@ -254,7 +556,20 @@
       "meaning": "鳥",
       "example": "A little bird is singing in the tree.",
       "exampleZh": "一隻小鳥正在樹上唱歌。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "bird",
+      "phoneticUk": "/bɜːd/",
+      "definitionEn": "A feathered animal with two wings and a beak that can usually fly.",
+      "collocations": [
+        "little bird",
+        "singing bird",
+        "bird nest"
+      ],
+      "synonyms": [
+        "fowl",
+        "songbird"
+      ],
+      "etymology": "源自古英語 bridd（剛孵出的雛鳥），隨著歷史演變字母 r 與 i 位置對調，成為所有鳥類的總稱。"
     },
     {
       "id": "elem-024",
@@ -265,7 +580,19 @@
       "meaning": "魚",
       "example": "Look at the orange fish swimming in the pond.",
       "exampleZh": "看那條在池塘裡游泳的橘色魚。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "fish",
+      "phoneticUk": "/fɪʃ/",
+      "definitionEn": "A creature without legs that lives and breathes in water and swims with fins.",
+      "collocations": [
+        "fresh fish",
+        "swim like a fish",
+        "tropical fish"
+      ],
+      "synonyms": [
+        "seafood"
+      ],
+      "etymology": "源自古英語 fisc，特別留意數一條魚或好幾條同種類的魚時，單複數同形都是 fish。"
     },
     {
       "id": "elem-025",
@@ -276,7 +603,20 @@
       "meaning": "貓",
       "example": "The sleepy cat sits near the window.",
       "exampleZh": "那隻愛睏的貓坐在窗戶旁邊。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "cat",
+      "phoneticUk": "/kæt/",
+      "definitionEn": "A small furry animal with whiskers and claws, widely kept as a household pet.",
+      "collocations": [
+        "pet cat",
+        "black cat",
+        "stray cat"
+      ],
+      "synonyms": [
+        "kitty",
+        "feline"
+      ],
+      "etymology": "源自晚期拉丁語 cattus，自古羅馬時代起人們養貓捕鼠，這個稱呼也傳遍整個歐洲。"
     },
     {
       "id": "elem-026",
@@ -287,7 +627,24 @@
       "meaning": "晴朗的",
       "example": "It is a bright and sunny afternoon.",
       "exampleZh": "這是一個明亮又晴朗的下午。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "sun·ny",
+      "phoneticUk": "/ˈsʌn.i/",
+      "definitionEn": "Bright and warm with plenty of sunlight and very few clouds.",
+      "collocations": [
+        "sunny day",
+        "sunny weather",
+        "sunny afternoon"
+      ],
+      "synonyms": [
+        "bright",
+        "clear"
+      ],
+      "antonyms": [
+        "cloudy",
+        "gloomy"
+      ],
+      "etymology": "由 sun（太陽）重複字尾子音 n 再加上形容詞字尾 -y，代表陽光普照的好天氣。"
     },
     {
       "id": "elem-027",
@@ -298,7 +655,20 @@
       "meaning": "雨",
       "example": "Take an umbrella because the rain is heavy.",
       "exampleZh": "帶把傘吧，因為雨下得很大。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "rain",
+      "phoneticUk": "/reɪn/",
+      "definitionEn": "Drops of water that fall from clouds in the sky.",
+      "collocations": [
+        "heavy rain",
+        "light rain",
+        "in the rain"
+      ],
+      "synonyms": [
+        "shower",
+        "rainfall"
+      ],
+      "etymology": "源自古英語 regn，在後面加上 bow（弓）就變成雨後天邊美麗的彩虹 rainbow。"
     },
     {
       "id": "elem-028",
@@ -309,7 +679,20 @@
       "meaning": "花朵",
       "example": "A pink flower blooms in our garden.",
       "exampleZh": "一朵粉紅色的花在我們花園裡盛開。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "flow·er",
+      "phoneticUk": "/ˈflaʊ.ə/",
+      "definitionEn": "The colorful part of a plant that produces seeds and often smells sweet.",
+      "collocations": [
+        "wild flower",
+        "fresh flowers",
+        "flower garden"
+      ],
+      "synonyms": [
+        "blossom",
+        "bloom"
+      ],
+      "etymology": "源自拉丁語 flōs（花朵），有趣的是麵粉 flour 與它同源，因為細白麵粉曾被視為穀物中最精華的「花」。"
     },
     {
       "id": "elem-029",
@@ -320,7 +703,20 @@
       "meaning": "樹",
       "example": "We rest under the tall green tree.",
       "exampleZh": "我們在高大的綠樹下休息。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "tree",
+      "phoneticUk": "/triː/",
+      "definitionEn": "A tall plant with a thick wooden trunk, branches, and leaves.",
+      "collocations": [
+        "tall tree",
+        "climb a tree",
+        "apple tree"
+      ],
+      "synonyms": [
+        "timber",
+        "sapling"
+      ],
+      "etymology": "源自古英語 trēow，竟與 true（忠實可靠的）同源，因為大樹像忠誠夥伴一樣堅實穩固！"
     },
     {
       "id": "elem-030",
@@ -331,7 +727,20 @@
       "meaning": "河流",
       "example": "The clear river flows down the mountain.",
       "exampleZh": "清澈的河流從山上流下來。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "riv·er",
+      "phoneticUk": "/ˈrɪv.ə/",
+      "definitionEn": "A large natural stream of fresh water flowing across the land toward the sea.",
+      "collocations": [
+        "long river",
+        "cross the river",
+        "river bank"
+      ],
+      "synonyms": [
+        "stream",
+        "waterway"
+      ],
+      "etymology": "源自拉丁語 riparia（河岸地帶），經古法語進入英語後用來指蜿蜒流動的河川。"
     },
     {
       "id": "elem-031",
@@ -342,7 +751,23 @@
       "meaning": "頭",
       "example": "Wear a helmet to keep your head safe.",
       "exampleZh": "戴上安全帽保護你的頭安全。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "head",
+      "phoneticUk": "/hed/",
+      "definitionEn": "The top part of the body that contains the brain, eyes, ears, nose, and mouth.",
+      "collocations": [
+        "nod your head",
+        "shake your head",
+        "from head to toe"
+      ],
+      "synonyms": [
+        "skull",
+        "crown"
+      ],
+      "antonyms": [
+        "foot"
+      ],
+      "etymology": "源自古英語 hēafod，除了身體的頭部，也常用來稱呼團隊的領導人（如校長 headmaster）。"
     },
     {
       "id": "elem-032",
@@ -353,7 +778,20 @@
       "meaning": "手",
       "example": "Raise your hand if you know the answer.",
       "exampleZh": "如果你知道答案，請舉起你的手。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "hand",
+      "phoneticUk": "/hænd/",
+      "definitionEn": "The part of the body at the end of the arm, with a thumb and four fingers.",
+      "collocations": [
+        "raise your hand",
+        "shake hands",
+        "hold hands"
+      ],
+      "synonyms": [
+        "palm",
+        "grasp"
+      ],
+      "etymology": "源自古英語 hand，除了雙手之外，時鐘上的指針也叫做 clock hand，give a hand 則是幫忙。"
     },
     {
       "id": "elem-033",
@@ -364,7 +802,20 @@
       "meaning": "眼睛",
       "example": "Close one eye and look at the chart.",
       "exampleZh": "閉上一隻眼睛看這張視力表。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "eye",
+      "phoneticUk": "/aɪ/",
+      "definitionEn": "One of the two organs on your face that you use to see.",
+      "collocations": [
+        "close your eyes",
+        "bright eyes",
+        "eye contact"
+      ],
+      "synonyms": [
+        "peeper",
+        "optic"
+      ],
+      "etymology": "源自古英語 ēage，拼寫非常對稱：前後兩個 e 就像兩隻眼睛，中間的 y 就像鼻樑！"
     },
     {
       "id": "elem-034",
@@ -375,7 +826,20 @@
       "meaning": "嘴巴",
       "example": "Open your mouth and say ah.",
       "exampleZh": "張開你的嘴巴說「啊」。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "mouth",
+      "phoneticUk": "/maʊθ/",
+      "definitionEn": "The opening in the lower part of the face used for eating, speaking, and breathing.",
+      "collocations": [
+        "open your mouth",
+        "cover your mouth",
+        "full mouth"
+      ],
+      "synonyms": [
+        "lips",
+        "jaws"
+      ],
+      "etymology": "源自古英語 mūth，除了人的嘴巴，河流匯入大海的「河口」也叫做 river mouth。"
     },
     {
       "id": "elem-035",
@@ -386,7 +850,20 @@
       "meaning": "襯衫；上衣",
       "example": "He wears a clean white shirt today.",
       "exampleZh": "他今天穿了一件乾淨的白襯衫。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "shirt",
+      "phoneticUk": "/ʃɜːt/",
+      "definitionEn": "A piece of clothing worn on the upper body, often with sleeves, a collar, and buttons.",
+      "collocations": [
+        "white shirt",
+        "clean shirt",
+        "cotton shirt"
+      ],
+      "synonyms": [
+        "top",
+        "blouse"
+      ],
+      "etymology": "源自古英語 scyrte（短上衣），與 short（短的）及 skirt（裙子）在遠古時期其實是同一家人。"
     },
     {
       "id": "elem-036",
@@ -397,7 +874,20 @@
       "meaning": "外套",
       "example": "Put on your jacket because it is cold.",
       "exampleZh": "穿上你的外套，因為天氣很冷。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "jack·et",
+      "phoneticUk": "/ˈdʒæk.ɪt/",
+      "definitionEn": "A short coat with sleeves worn as an outer layer to keep warm.",
+      "collocations": [
+        "winter jacket",
+        "put on a jacket",
+        "denim jacket"
+      ],
+      "synonyms": [
+        "coat",
+        "blazer"
+      ],
+      "etymology": "源自古法語 jaquet，與常見男子名 Jack 有關，原本指法國農民穿的輕便短外套。"
     },
     {
       "id": "elem-037",
@@ -408,7 +898,20 @@
       "meaning": "帽子",
       "example": "My sister bought a yellow hat for summer.",
       "exampleZh": "我姊姊買了一頂黃色帽子迎接夏天。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "hat",
+      "phoneticUk": "/hæt/",
+      "definitionEn": "A covering worn on the head, often with a brim all around it, for shade or warmth.",
+      "collocations": [
+        "straw hat",
+        "sun hat",
+        "wear a hat"
+      ],
+      "synonyms": [
+        "cap",
+        "bonnet"
+      ],
+      "etymology": "源自古英語 hæt，通常指「有一圈帽簷」的帽子（如草帽），只有前方帽舌的棒球帽則叫 cap。"
     },
     {
       "id": "elem-038",
@@ -419,7 +922,20 @@
       "meaning": "鞋子",
       "example": "My left shoe is wet from the rain.",
       "exampleZh": "我的左腳鞋子被雨淋濕了。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "shoe",
+      "phoneticUk": "/ʃuː/",
+      "definitionEn": "An outer covering for the foot, usually made of leather, cloth, or rubber.",
+      "collocations": [
+        "pair of shoes",
+        "running shoes",
+        "tie your shoes"
+      ],
+      "synonyms": [
+        "footwear",
+        "sneaker"
+      ],
+      "etymology": "源自古英語 scōh，日常穿鞋都是一雙，因此最常以複數形式 a pair of shoes 出現。"
     },
     {
       "id": "elem-039",
@@ -430,7 +946,24 @@
       "meaning": "微笑",
       "example": "We always smile when we take a photo.",
       "exampleZh": "我們拍照的時候總是會微笑。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "smile",
+      "phoneticUk": "/smaɪl/",
+      "definitionEn": "To curve the corners of your mouth upward because you are happy or friendly.",
+      "collocations": [
+        "smile brightly",
+        "smile at me",
+        "warm smile"
+      ],
+      "synonyms": [
+        "grin",
+        "beam"
+      ],
+      "antonyms": [
+        "frown",
+        "scowl"
+      ],
+      "etymology": "源自北歐語系，描繪嘴角微微上揚卻不出聲的友善表情（出聲大笑則是 laugh）。"
     },
     {
       "id": "elem-040",
@@ -441,7 +974,24 @@
       "meaning": "強壯的",
       "example": "Daily exercise helps you grow strong.",
       "exampleZh": "每天運動可以幫助你變得強壯。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "strong",
+      "phoneticUk": "/strɒŋ/",
+      "definitionEn": "Having great physical power, health, or force.",
+      "collocations": [
+        "grow strong",
+        "strong wind",
+        "strong body"
+      ],
+      "synonyms": [
+        "powerful",
+        "sturdy"
+      ],
+      "antonyms": [
+        "weak",
+        "feeble"
+      ],
+      "etymology": "源自古英語 strang，其名詞形式就是 strength（力量），用來形容身體健壯或風勢強勁。"
     },
     {
       "id": "elem-041",
@@ -452,7 +1002,20 @@
       "meaning": "房子",
       "example": "Our house has a small front yard.",
       "exampleZh": "我們的房子有一個小小的庭院。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "house",
+      "phoneticUk": "/haʊs/",
+      "definitionEn": "A building made for people, usually one family, to live in.",
+      "collocations": [
+        "build a house",
+        "clean the house",
+        "new house"
+      ],
+      "synonyms": [
+        "home",
+        "dwelling"
+      ],
+      "etymology": "源自古英語 hūs，偏重「房屋這棟建築物」本身，而充滿家人溫暖情感的「家」則多用 home。"
     },
     {
       "id": "elem-042",
@@ -463,7 +1026,20 @@
       "meaning": "房間",
       "example": "Please keep your room neat and tidy.",
       "exampleZh": "請保持你的房間乾淨整齊。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "room",
+      "phoneticUk": "/ruːm/",
+      "definitionEn": "A separate space inside a building enclosed by walls, a floor, and a ceiling.",
+      "collocations": [
+        "living room",
+        "tidy room",
+        "hotel room"
+      ],
+      "synonyms": [
+        "chamber",
+        "space"
+      ],
+      "etymology": "源自古英語 rūm（寬敞的空間），當不可數名詞時到現在仍保留「空間、空位」的意思。"
     },
     {
       "id": "elem-043",
@@ -474,7 +1050,20 @@
       "meaning": "床",
       "example": "I make my bed right after I wake up.",
       "exampleZh": "我一醒來就會整理我的床鋪。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "bed",
+      "phoneticUk": "/bed/",
+      "definitionEn": "A piece of furniture with a mattress and pillows for sleeping or resting on.",
+      "collocations": [
+        "go to bed",
+        "make the bed",
+        "soft bed"
+      ],
+      "synonyms": [
+        "cot",
+        "bunk"
+      ],
+      "etymology": "源自古英語 bedd，視覺記憶小撇步：小寫 bed 看起來就像一張左右有床頭板與床尾板的床！"
     },
     {
       "id": "elem-044",
@@ -485,7 +1074,20 @@
       "meaning": "椅子",
       "example": "Please sit on this wooden chair.",
       "exampleZh": "請坐這張木頭椅子。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "chair",
+      "phoneticUk": "/tʃeə/",
+      "definitionEn": "A piece of furniture with a seat, four legs, and a back for one person to sit on.",
+      "collocations": [
+        "wooden chair",
+        "sit on a chair",
+        "pull up a chair"
+      ],
+      "synonyms": [
+        "seat",
+        "armchair"
+      ],
+      "etymology": "源自古希臘語 kathedra（高背座椅），經法語演變為 chair，專指有靠背的單人椅。"
     },
     {
       "id": "elem-045",
@@ -496,7 +1098,20 @@
       "meaning": "時鐘",
       "example": "The wall clock shows it is eight o'clock.",
       "exampleZh": "牆上的時鐘顯示現在是八點鐘。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "clock",
+      "phoneticUk": "/klɒk/",
+      "definitionEn": "An instrument on a wall, table, or screen that measures and shows the time.",
+      "collocations": [
+        "wall clock",
+        "alarm clock",
+        "eight o'clock"
+      ],
+      "synonyms": [
+        "timepiece",
+        "timer"
+      ],
+      "etymology": "源自中古荷蘭語與拉丁語 clocca（鐘鈴），因為早期歐洲的機械鐘都是靠敲響大鐘來報時。"
     },
     {
       "id": "elem-046",
@@ -507,7 +1122,20 @@
       "meaning": "公車",
       "example": "We wait for the school bus at the corner.",
       "exampleZh": "我們在轉角等校車。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "bus",
+      "phoneticUk": "/bʌs/",
+      "definitionEn": "A large road vehicle that carries many passengers along a regular route.",
+      "collocations": [
+        "school bus",
+        "catch the bus",
+        "bus stop"
+      ],
+      "synonyms": [
+        "coach",
+        "shuttle"
+      ],
+      "etymology": "其實是拉丁語 omnibus（意思是「給所有人的」）擷取字尾縮短而來，因為公車是人人都能搭的大眾運輸！"
     },
     {
       "id": "elem-047",
@@ -518,7 +1146,20 @@
       "meaning": "腳踏車",
       "example": "Amy rides her blue bike in the park.",
       "exampleZh": "艾咪在公園裡騎她的藍色腳踏車。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "bike",
+      "phoneticUk": "/baɪk/",
+      "definitionEn": "A two-wheeled vehicle that you ride by pushing its pedals with your feet.",
+      "collocations": [
+        "ride a bike",
+        "mountain bike",
+        "bike lane"
+      ],
+      "synonyms": [
+        "bicycle",
+        "cycle"
+      ],
+      "etymology": "由十九世紀末的 bicycle（bi- 兩個 + cycle 輪子）口語簡化而來，輕巧又好唸。"
     },
     {
       "id": "elem-048",
@@ -529,7 +1170,20 @@
       "meaning": "火車",
       "example": "The fast train arrives at the station on time.",
       "exampleZh": "這班快車準時抵達車站。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "train",
+      "phoneticUk": "/treɪn/",
+      "definitionEn": "A line of connected railway cars pulled along tracks to carry passengers or goods.",
+      "collocations": [
+        "take the train",
+        "train station",
+        "express train"
+      ],
+      "synonyms": [
+        "express",
+        "locomotive"
+      ],
+      "etymology": "源自拉丁語 trahere（拖拉），原本指禮服後面長長拖曳的裙襬，鐵路出現後用來形容一節節拉著走的火車。"
     },
     {
       "id": "elem-049",
@@ -540,7 +1194,20 @@
       "meaning": "馬路；道路",
       "example": "Look both ways before you cross the road.",
       "exampleZh": "過馬路前要先左右看清楚。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "road",
+      "phoneticUk": "/rəʊd/",
+      "definitionEn": "A hard smooth path built for cars, buses, and bikes to travel from one place to another.",
+      "collocations": [
+        "cross the road",
+        "main road",
+        "country road"
+      ],
+      "synonyms": [
+        "street",
+        "highway"
+      ],
+      "etymology": "源自古英語 rād（騎馬出行的旅程），與動詞 ride（騎乘）同源，後來指供人車通行的馬路。"
     },
     {
       "id": "elem-050",
@@ -551,7 +1218,20 @@
       "meaning": "公園",
       "example": "Many families walk their dogs in the park.",
       "exampleZh": "許多家庭在公園裡遛狗。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "park",
+      "phoneticUk": "/pɑːk/",
+      "definitionEn": "A public green area with grass and trees in a town where people go to walk, play, and relax.",
+      "collocations": [
+        "city park",
+        "in the park",
+        "national park"
+      ],
+      "synonyms": [
+        "garden",
+        "green"
+      ],
+      "etymology": "源自古法語 parc，最早指王公貴族圍起來養鹿的林地，現代則成為市民共享的休閒公園。"
     },
     {
       "id": "elem-051",
@@ -562,7 +1242,20 @@
       "meaning": "藍色的",
       "example": "The sky looks clear and blue today.",
       "exampleZh": "今天的天空看起來清澈又蔚藍。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "blue",
+      "phoneticUk": "/bluː/",
+      "definitionEn": "Having the color of a clear daytime sky or the deep sea.",
+      "collocations": [
+        "sky blue",
+        "dark blue",
+        "blue ocean"
+      ],
+      "synonyms": [
+        "azure",
+        "navy"
+      ],
+      "etymology": "借自古法語 bleu，象徵晴朗天空與海洋的顏色，在英語裡有時也用來比喻微微憂鬱的心情。"
     },
     {
       "id": "elem-052",
@@ -573,7 +1266,20 @@
       "meaning": "綠色的",
       "example": "Fresh green leaves grow in spring.",
       "exampleZh": "春天會長出新鮮的綠葉。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "green",
+      "phoneticUk": "/ɡriːn/",
+      "definitionEn": "Having the color of fresh grass and healthy tree leaves.",
+      "collocations": [
+        "green grass",
+        "bright green",
+        "green tea"
+      ],
+      "synonyms": [
+        "leafy",
+        "emerald"
+      ],
+      "etymology": "源自古英語 grēne，與動詞 grow（生長）與名詞 grass（青草）同源，充滿草木萌發的生機。"
     },
     {
       "id": "elem-053",
@@ -584,7 +1290,20 @@
       "meaning": "黃色的",
       "example": "I drew a big yellow sun on the paper.",
       "exampleZh": "我在紙上畫了一顆大大的黃色太陽。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "yel·low",
+      "phoneticUk": "/ˈjel.əʊ/",
+      "definitionEn": "Having the bright warm color of lemons, sunflowers, or egg yolks.",
+      "collocations": [
+        "bright yellow",
+        "yellow banana",
+        "yellow leaves"
+      ],
+      "synonyms": [
+        "golden",
+        "lemon"
+      ],
+      "etymology": "源自古英語 geolu，與 gold（黃金）在印歐語源上是近親，都帶有明亮金黃的色澤。"
     },
     {
       "id": "elem-054",
@@ -595,7 +1314,24 @@
       "meaning": "早上",
       "example": "The sun rises in the east every morning.",
       "exampleZh": "太陽每天早上從東方升起。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "morn·ing",
+      "phoneticUk": "/ˈmɔː.nɪŋ/",
+      "definitionEn": "The early part of the day from sunrise until noon.",
+      "collocations": [
+        "good morning",
+        "every morning",
+        "early morning"
+      ],
+      "synonyms": [
+        "forenoon",
+        "dawn"
+      ],
+      "antonyms": [
+        "evening",
+        "night"
+      ],
+      "etymology": "由古字 morn（黎明）演變而來，代表太陽升起、萬物甦醒的早晨時光。"
     },
     {
       "id": "elem-055",
@@ -606,7 +1342,24 @@
       "meaning": "夜晚",
       "example": "We can see bright stars at night.",
       "exampleZh": "我們在夜晚可以看到明亮的星星。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "night",
+      "phoneticUk": "/naɪt/",
+      "definitionEn": "The dark hours between sunset and sunrise when most people sleep.",
+      "collocations": [
+        "at night",
+        "good night",
+        "last night"
+      ],
+      "synonyms": [
+        "evening",
+        "nighttime"
+      ],
+      "antonyms": [
+        "day",
+        "morning"
+      ],
+      "etymology": "源自古英語 niht，中間的 gh 在古代曾發喉音，現代英語雖不發音但保留了傳統拼法。"
     },
     {
       "id": "elem-056",
@@ -617,7 +1370,20 @@
       "meaning": "今天",
       "example": "We have music class today.",
       "exampleZh": "我們今天有音樂課。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "to·day",
+      "phoneticUk": "/təˈdeɪ/",
+      "definitionEn": "This present day, between yesterday and tomorrow.",
+      "collocations": [
+        "starting today",
+        "weather today",
+        "busy today"
+      ],
+      "synonyms": [
+        "nowadays",
+        "this day"
+      ],
+      "etymology": "源自古英語 tō dæge（在「這一天」），與 tomorrow（向著清晨＝明天）採用相同的構詞邏輯。"
     },
     {
       "id": "elem-057",
@@ -628,7 +1394,20 @@
       "meaning": "跳躍",
       "example": "Frogs can jump very high.",
       "exampleZh": "青蛙可以跳得非常高。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "jump",
+      "phoneticUk": "/dʒʌmp/",
+      "definitionEn": "To push yourself off the ground into the air using your legs and feet.",
+      "collocations": [
+        "jump high",
+        "jump rope",
+        "jump up"
+      ],
+      "synonyms": [
+        "leap",
+        "hop"
+      ],
+      "etymology": "出現於十六世紀初，很可能是模仿雙腳用力蹬地彈起時的短促擬聲詞。"
     },
     {
       "id": "elem-058",
@@ -639,7 +1418,23 @@
       "meaning": "游泳",
       "example": "My brother learned to swim last summer.",
       "exampleZh": "我哥哥去年夏天學會了游泳。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "swim",
+      "phoneticUk": "/swɪm/",
+      "definitionEn": "To move through water by moving your arms, legs, or fins.",
+      "collocations": [
+        "learn to swim",
+        "go for a swim",
+        "swim across"
+      ],
+      "synonyms": [
+        "float",
+        "paddle"
+      ],
+      "antonyms": [
+        "sink"
+      ],
+      "etymology": "源自古英語 swimman，過去式是母音變化的 swam，自古就用來描繪人在水中划水前進。"
     },
     {
       "id": "elem-059",
@@ -650,7 +1445,20 @@
       "meaning": "唱歌",
       "example": "Let us sing a birthday song for Mom.",
       "exampleZh": "我們一起為媽媽唱一首生日快樂歌吧。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "sing",
+      "phoneticUk": "/sɪŋ/",
+      "definitionEn": "To make musical sounds and melodies with your voice.",
+      "collocations": [
+        "sing a song",
+        "sing together",
+        "sing loudly"
+      ],
+      "synonyms": [
+        "chant",
+        "hum"
+      ],
+      "etymology": "源自古英語 singan，與名詞 song（歌曲）同源，只差中間一個母音，正好成對一起記！"
     },
     {
       "id": "elem-060",
@@ -661,7 +1469,20 @@
       "meaning": "畫畫",
       "example": "I like to draw cute animals with crayons.",
       "exampleZh": "我喜歡用蠟筆畫可愛的動物。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "draw",
+      "phoneticUk": "/drɔː/",
+      "definitionEn": "To make a picture of something using a pencil, pen, or crayon.",
+      "collocations": [
+        "draw a picture",
+        "draw a line",
+        "learn to draw"
+      ],
+      "synonyms": [
+        "sketch",
+        "illustrate"
+      ],
+      "etymology": "源自古英語 dragan（拉動、牽引），因為畫畫其實就是握著筆在紙上「拉出一條條線條」。"
     },
     {
       "id": "elem-061",
@@ -672,7 +1493,22 @@
       "meaning": "春天",
       "example": "Colorful flowers bloom everywhere in spring.",
       "exampleZh": "春天時五彩繽紛的花朵處處盛開。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "spring",
+      "phoneticUk": "/sprɪŋ/",
+      "definitionEn": "The warm season between winter and summer when plants grow and flowers bloom.",
+      "collocations": [
+        "in spring",
+        "early spring",
+        "spring flowers"
+      ],
+      "synonyms": [
+        "springtime"
+      ],
+      "antonyms": [
+        "autumn"
+      ],
+      "etymology": "源自動詞 spring（跳躍、湧出），因為春天就是草木從泥土裡「冒出嫩芽」的季節（也有彈簧與泉水的意思）。"
     },
     {
       "id": "elem-062",
@@ -683,7 +1519,22 @@
       "meaning": "夏天",
       "example": "We eat cold watermelon in summer.",
       "exampleZh": "我們在夏天吃冰涼的西瓜。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "sum·mer",
+      "phoneticUk": "/ˈsʌm.ə/",
+      "definitionEn": "The warmest season of the year, coming between spring and autumn.",
+      "collocations": [
+        "hot summer",
+        "summer vacation",
+        "last summer"
+      ],
+      "synonyms": [
+        "summertime"
+      ],
+      "antonyms": [
+        "winter"
+      ],
+      "etymology": "源自古英語 sumor，是一年之中白晝最長、陽光最熱情的季節。"
     },
     {
       "id": "elem-063",
@@ -694,7 +1545,22 @@
       "meaning": "秋天",
       "example": "Cool breezes blow during autumn.",
       "exampleZh": "秋天時會吹起涼爽的微風。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "au·tumn",
+      "phoneticUk": "/ˈɔː.təm/",
+      "definitionEn": "The cool season between summer and winter when leaves change color and fall.",
+      "collocations": [
+        "in autumn",
+        "autumn leaves",
+        "cool autumn"
+      ],
+      "synonyms": [
+        "fall"
+      ],
+      "antonyms": [
+        "spring"
+      ],
+      "etymology": "源自拉丁語 autumnus（豐收時節），字尾的 n 不發音；美式英語也常稱秋天為 fall（落葉季）。"
     },
     {
       "id": "elem-064",
@@ -705,7 +1571,22 @@
       "meaning": "冬天",
       "example": "Wear a warm scarf in winter.",
       "exampleZh": "冬天時要戴上保暖的圍巾。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "win·ter",
+      "phoneticUk": "/ˈwɪn.tə/",
+      "definitionEn": "The coldest season of the year, coming between autumn and spring.",
+      "collocations": [
+        "cold winter",
+        "winter coat",
+        "in winter"
+      ],
+      "synonyms": [
+        "wintertime"
+      ],
+      "antonyms": [
+        "summer"
+      ],
+      "etymology": "源自古英語 winter，學者認為與 wet（潮溼多雨雪）或 white（白雪皚皚）的古老字根有關。"
     },
     {
       "id": "elem-065",
@@ -716,7 +1597,23 @@
       "meaning": "週末",
       "example": "My family visits Grandma every weekend.",
       "exampleZh": "我們家每個週末都會去探望奶奶。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "week·end",
+      "phoneticUk": "/ˌwiːkˈend/",
+      "definitionEn": "Saturday and Sunday, the days at the end of the week when many people rest.",
+      "collocations": [
+        "every weekend",
+        "this weekend",
+        "weekend trip"
+      ],
+      "synonyms": [
+        "time off",
+        "days off"
+      ],
+      "antonyms": [
+        "weekday"
+      ],
+      "etymology": "由 week（星期）+ end（結尾）直接合併的複合字，指一週工作與上學結束後的週休假期。"
     },
     {
       "id": "elem-066",
@@ -727,7 +1624,23 @@
       "meaning": "假日；節日",
       "example": "Lunar New Year is an important holiday.",
       "exampleZh": "農曆新年是一個重要的節日。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "hol·i·day",
+      "phoneticUk": "/ˈhɒl.ə.deɪ/",
+      "definitionEn": "A special day of celebration or rest when schools and offices are closed.",
+      "collocations": [
+        "national holiday",
+        "summer holiday",
+        "on holiday"
+      ],
+      "synonyms": [
+        "festival",
+        "vacation"
+      ],
+      "antonyms": [
+        "workday"
+      ],
+      "etymology": "源自古英語 hāligdæg，由 holy（神聖的）+ day（日子）合成，早期歐洲的假日多半是宗教慶典日。"
     },
     {
       "id": "elem-067",
@@ -738,7 +1651,20 @@
       "meaning": "生日",
       "example": "Happy birthday to my little sister!",
       "exampleZh": "祝我的小妹妹生日快樂！",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "birth·day",
+      "phoneticUk": "/ˈbɜːθ.deɪ/",
+      "definitionEn": "The day each year that marks the date on which a person was born.",
+      "collocations": [
+        "happy birthday",
+        "birthday cake",
+        "birthday party"
+      ],
+      "synonyms": [
+        "anniversary",
+        "natal day"
+      ],
+      "etymology": "由 birth（出生）+ day（日子）組合而成，紀念每個人來到世界上的那一天。"
     },
     {
       "id": "elem-068",
@@ -749,7 +1675,20 @@
       "meaning": "派對；聚會",
       "example": "We decorated the room for the party.",
       "exampleZh": "我們為了派對布置了房間。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "par·ty",
+      "phoneticUk": "/ˈpɑː.ti/",
+      "definitionEn": "A social gathering where invited people celebrate, talk, eat, and have fun together.",
+      "collocations": [
+        "birthday party",
+        "throw a party",
+        "join the party"
+      ],
+      "synonyms": [
+        "celebration",
+        "gathering"
+      ],
+      "etymology": "源自拉丁語 partire（劃分群體），原本指「一群人或團隊」，十八世紀起延伸出歡樂聚會與派對的意思。"
     },
     {
       "id": "elem-069",
@@ -760,7 +1699,20 @@
       "meaning": "禮物",
       "example": "Thank you for this thoughtful gift.",
       "exampleZh": "謝謝你送的這份貼心禮物。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "gift",
+      "phoneticUk": "/ɡɪft/",
+      "definitionEn": "Something special that you give to someone willingly without asking for payment.",
+      "collocations": [
+        "birthday gift",
+        "thoughtful gift",
+        "wrap a gift"
+      ],
+      "synonyms": [
+        "present",
+        "offering"
+      ],
+      "etymology": "與動詞 give（給予）同源，代表送給他人的心意禮物，也可以延伸指上天賜予的「天賦才華」。"
     },
     {
       "id": "elem-070",
@@ -771,7 +1723,20 @@
       "meaning": "蠟燭",
       "example": "Make a wish and blow out the candle.",
       "exampleZh": "許個願然後吹熄蠟燭。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "can·dle",
+      "phoneticUk": "/ˈkæn.dəl/",
+      "definitionEn": "A stick of wax with a string wick through the middle that burns to give light.",
+      "collocations": [
+        "light a candle",
+        "blow out the candle",
+        "birthday candle"
+      ],
+      "synonyms": [
+        "taper",
+        "wax light"
+      ],
+      "etymology": "源自拉丁語 candēla，字根 cand- 代表「潔白閃耀」（與糖果 candy 無關，反而與坦率 candid 同源喔）。"
     },
     {
       "id": "elem-071",
@@ -782,7 +1747,24 @@
       "meaning": "音樂",
       "example": "Listening to soft music helps me relax.",
       "exampleZh": "聽輕柔的音樂能幫助我放鬆。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "mu·sic",
+      "phoneticUk": "/ˈmjuː.zɪk/",
+      "definitionEn": "Pleasing patterns of vocal or instrumental sounds arranged with rhythm and melody.",
+      "collocations": [
+        "listen to music",
+        "soft music",
+        "music class"
+      ],
+      "synonyms": [
+        "melody",
+        "tunes"
+      ],
+      "antonyms": [
+        "silence",
+        "noise"
+      ],
+      "etymology": "源自古希臘神話掌管藝術與歌詠的「繆斯女神（Muses）」，所謂音樂就是繆斯女神的藝術。"
     },
     {
       "id": "elem-072",
@@ -793,7 +1775,20 @@
       "meaning": "電影",
       "example": "We watched a funny cartoon movie.",
       "exampleZh": "我們看了一部有趣的卡通電影。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "mov·ie",
+      "phoneticUk": "/ˈmuː.vi/",
+      "definitionEn": "A story recorded as moving pictures to be watched in a cinema or on a screen.",
+      "collocations": [
+        "watch a movie",
+        "cartoon movie",
+        "movie theater"
+      ],
+      "synonyms": [
+        "film",
+        "motion picture"
+      ],
+      "etymology": "二十世紀初由美國人從 moving picture（會動的畫面）暱稱縮短而來；英國人也常稱電影為 film。"
     },
     {
       "id": "elem-073",
@@ -804,7 +1799,20 @@
       "meaning": "運動",
       "example": "Swimming is my favorite summer sport.",
       "exampleZh": "游泳是我最喜歡的夏季運動。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "sport",
+      "phoneticUk": "/spɔːt/",
+      "definitionEn": "A physical game or activity with rules done for exercise, skill, and enjoyment.",
+      "collocations": [
+        "team sport",
+        "summer sport",
+        "play sports"
+      ],
+      "synonyms": [
+        "athletics",
+        "game"
+      ],
+      "etymology": "由古字 disport（原意為「把注意力從繁重工作中移開去消遣放鬆」）省略字首演變而來。"
     },
     {
       "id": "elem-074",
@@ -815,7 +1823,19 @@
       "meaning": "足球",
       "example": "The boys play soccer after school.",
       "exampleZh": "男孩們放學後會踢足球。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "soc·cer",
+      "phoneticUk": "/ˈsɒk.ə/",
+      "definitionEn": "A team game played by kicking a round ball into the opposing team's goal.",
+      "collocations": [
+        "play soccer",
+        "soccer ball",
+        "soccer game"
+      ],
+      "synonyms": [
+        "football"
+      ],
+      "etymology": "十九世紀英國牛津大學生將 Association Football（英式足球協會規則）取中間的 soc 加上口語字尾 -er 創造的詞！"
     },
     {
       "id": "elem-075",
@@ -826,7 +1846,19 @@
       "meaning": "網球",
       "example": "My uncle teaches me how to play tennis.",
       "exampleZh": "我叔叔教我怎麼打網球。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "ten·nis",
+      "phoneticUk": "/ˈten.ɪs/",
+      "definitionEn": "A sport in which two or four players use rackets to hit a small ball back and forth over a net.",
+      "collocations": [
+        "play tennis",
+        "tennis ball",
+        "tennis court"
+      ],
+      "synonyms": [
+        "lawn tennis"
+      ],
+      "etymology": "源自中世紀法國球員發球時大喊的法語 tenez!（意為「接招囉、拿著！」），英國觀眾聽久了就變成球類名稱。"
     },
     {
       "id": "elem-076",
@@ -837,7 +1869,20 @@
       "meaning": "跳舞",
       "example": "They love to dance to cheerful songs.",
       "exampleZh": "他們喜歡跟著歡快的歌曲跳舞。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "dance",
+      "phoneticUk": "/dɑːns/",
+      "definitionEn": "To move your body and feet in rhythm, usually following music.",
+      "collocations": [
+        "love to dance",
+        "dance together",
+        "dance to music"
+      ],
+      "synonyms": [
+        "boogie",
+        "sway"
+      ],
+      "etymology": "借自古法語 danser，描繪隨著音樂節拍輕快擺動身體的律動。"
     },
     {
       "id": "elem-077",
@@ -848,7 +1893,20 @@
       "meaning": "廚房",
       "example": "Something smells great in the kitchen.",
       "exampleZh": "廚房裡飄出好香的味道。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "kitch·en",
+      "phoneticUk": "/ˈkɪtʃ.ən/",
+      "definitionEn": "A room in a home or restaurant where food is prepared and cooked.",
+      "collocations": [
+        "in the kitchen",
+        "clean the kitchen",
+        "kitchen table"
+      ],
+      "synonyms": [
+        "cookhouse",
+        "galley"
+      ],
+      "etymology": "源自拉丁語 coquīna（烹飪的地方），與動詞 cook（煮飯）其實來自同一個拉丁家族。"
     },
     {
       "id": "elem-078",
@@ -859,7 +1917,20 @@
       "meaning": "花園",
       "example": "Grandpa waters the plants in the garden.",
       "exampleZh": "爺爺在花園裡幫植物澆水。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "gar·den",
+      "phoneticUk": "/ˈɡɑː.dən/",
+      "definitionEn": "A piece of land next to a house where flowers, grass, vegetables, or trees are grown.",
+      "collocations": [
+        "flower garden",
+        "in the garden",
+        "water the garden"
+      ],
+      "synonyms": [
+        "yard",
+        "orchard"
+      ],
+      "etymology": "源自古北歐法語 gardin，原意為「用籬笆圍起來的園地」，與 yard（院子）在語源上是雙胞胎。"
     },
     {
       "id": "elem-079",
@@ -870,7 +1941,20 @@
       "meaning": "市場",
       "example": "We buy fresh fruit at the morning market.",
       "exampleZh": "我們在早市買新鮮的水果。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "mar·ket",
+      "phoneticUk": "/ˈmɑː.kɪt/",
+      "definitionEn": "An open area or building where people gather to buy and sell fresh food and goods.",
+      "collocations": [
+        "morning market",
+        "night market",
+        "fresh market"
+      ],
+      "synonyms": [
+        "bazaar",
+        "marketplace"
+      ],
+      "etymology": "源自拉丁語 mercātus（交易、市集），台灣人最熟悉的「夜市」英文正是 night market！"
     },
     {
       "id": "elem-080",
@@ -881,7 +1965,20 @@
       "meaning": "醫院",
       "example": "Doctors and nurses work at the hospital.",
       "exampleZh": "醫生和護理師在醫院工作。",
-      "cefr": "A2"
+      "cefr": "A2",
+      "syllables": "hos·pi·tal",
+      "phoneticUk": "/ˈhɒs.pɪ.təl/",
+      "definitionEn": "A large medical building where sick or injured people receive care from doctors and nurses.",
+      "collocations": [
+        "at the hospital",
+        "go to the hospital",
+        "city hospital"
+      ],
+      "synonyms": [
+        "clinic",
+        "infirmary"
+      ],
+      "etymology": "源自拉丁語 hospitālis（接待客人的驛站），與 hotel（飯店）及 hospitality（好客）同源，後來專指照顧病患的醫院。"
     },
     {
       "id": "elem-081",

@@ -1,10 +1,10 @@
 /**
- * 輕量級 SM-2 間隔重複（Spaced Repetition System）演算法模組
+ * 輕量級 SM-2 遺忘曲線演算法模組
  * 評分等級：
- *   1 = 忘了（Again）-> 10 分鐘後重測，重置連續次數
- *   3 = 困難（Hard） -> 較短間隔複習
- *   4 = 良好（Good） -> 標準記憶曲線拉長間隔
- *   5 = 超簡單（Easy）-> 加速拉長間隔
+ *   1 = 忘了（Again）-> 10 分鐘後（並於同輪隔 3~4 張即時重測）
+ *   3 = 困難（Hard） -> 新卡 6 小時後當日重練；熟卡縮短成長倍率
+ *   4 = 良好（Good） -> 標準記憶曲線（1 天 -> 4 天 -> 依難易度拉長）
+ *   5 = 超簡單（Easy）-> 加速拉長間隔（4 天 -> 7 天 -> 加速拉長）
  */
 
 export const SRS_QUALITY = {
@@ -15,7 +15,8 @@ export const SRS_QUALITY = {
 };
 
 const MINUTE_MS = 60 * 1000;
-const DAY_MS = 24 * 60 * 60 * 1000;
+const HOUR_MS = 60 * MINUTE_MS;
+const DAY_MS = 24 * HOUR_MS;
 
 function createDefaultSrsCard() {
   return {
@@ -45,27 +46,35 @@ export function computeNextSrsState(prevCard, quality, nowMs = Date.now()) {
     easeFactor = Math.max(1.3, Number((easeFactor - 0.2).toFixed(2)));
     dueAt = nowMs + 10 * MINUTE_MS;
   } else {
-    // SM-2 ease factor update
     const delta = 0.1 - (5 - q) * (0.08 + (5 - q) * 0.02);
     easeFactor = Math.max(1.3, Number((easeFactor + delta).toFixed(2)));
 
     if (reps === 0) {
-      if (q === SRS_QUALITY.HARD) intervalDays = 1;
-      else if (q === SRS_QUALITY.GOOD) intervalDays = 1;
-      else intervalDays = 4;
+      if (q === SRS_QUALITY.HARD) {
+        // 新卡選「困難」：安排 6 小時後當日再複習，與「忘了（10 分鐘）」及「良好（1 天）」拉開明顯差距
+        intervalDays = 0;
+        dueAt = nowMs + 6 * HOUR_MS;
+      } else if (q === SRS_QUALITY.GOOD) {
+        intervalDays = 1;
+        dueAt = nowMs + 1 * DAY_MS;
+      } else {
+        intervalDays = 4;
+        dueAt = nowMs + 4 * DAY_MS;
+      }
     } else if (reps === 1) {
       if (q === SRS_QUALITY.HARD) intervalDays = 2;
       else if (q === SRS_QUALITY.GOOD) intervalDays = 4;
       else intervalDays = 7;
+      dueAt = nowMs + intervalDays * DAY_MS;
     } else {
+      const baseDays = Math.max(1, intervalDays);
       const multiplier =
         q === SRS_QUALITY.HARD ? 1.2 : q === SRS_QUALITY.EASY ? easeFactor * 1.3 : easeFactor;
-      intervalDays = Math.max(intervalDays + 1, Math.round(intervalDays * multiplier));
+      intervalDays = Math.min(365, Math.max(baseDays + 1, Math.round(baseDays * multiplier)));
+      dueAt = nowMs + intervalDays * DAY_MS;
     }
 
     reps += 1;
-    intervalDays = Math.min(365, intervalDays);
-    dueAt = nowMs + intervalDays * DAY_MS;
   }
 
   return {
@@ -86,8 +95,11 @@ export function isSrsCardDue(card, nowMs = Date.now()) {
 function formatIntervalLabel(nextState, nowMs = Date.now()) {
   if (!nextState) return '今天';
   if ((nextState.intervalDays || 0) <= 0) {
-    const mins = Math.max(1, Math.round((nextState.dueAt - nowMs) / MINUTE_MS));
-    return `${mins} 分鐘後`;
+    const diffMs = Math.max(MINUTE_MS, nextState.dueAt - nowMs);
+    if (diffMs >= HOUR_MS) {
+      return `${Math.round(diffMs / HOUR_MS)} 小時後`;
+    }
+    return `${Math.max(1, Math.round(diffMs / MINUTE_MS))} 分鐘後`;
   }
   if (nextState.intervalDays < 30) {
     return `${nextState.intervalDays} 天後`;

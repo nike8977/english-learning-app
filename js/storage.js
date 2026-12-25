@@ -371,8 +371,10 @@ export function getDueSrsEntries(allEntries, nowMs = Date.now()) {
 }
 
 /* =========================================================
-   每日目標與連續學習天數（Daily Goal & Streak）
+   每日目標、每週保底凍結與近 7 日打卡統計
    ========================================================= */
+const WEEKDAY_LABELS = ['日', '一', '二', '三', '四', '五', '六'];
+
 function formatLocalDateKey(date = new Date()) {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, '0');
@@ -387,28 +389,67 @@ export function getActivityStats() {
     : 10;
   const dailyLog = isPlainObject(raw.dailyLog) ? raw.dailyLog : {};
 
+  const activeKeysSorted = Object.keys(dailyLog)
+    .filter((k) => (Number(dailyLog[k]) || 0) > 0)
+    .sort();
+  const earliestActiveKey = activeKeysSorted[0] || null;
+
   const today = new Date();
   const todayKey = formatLocalDateKey(today);
   const todayCount = Math.max(0, Number(dailyLog[todayKey]) || 0);
 
-  // 計算連續學習天數（若今天還沒練但昨天有練，仍保留連續紀錄供今日續接）
+  // 計算連續學習天數（支援每 7 天最多 1 次「保底凍結」：若漏練 1 天且之前已有打卡紀錄，自動保住連續天數）
   let streak = 0;
+  const frozenKeys = new Set();
+  let daysSinceLastFreeze = 999;
+
   const cursor = new Date(today.getFullYear(), today.getMonth(), today.getDate());
   if (todayCount === 0) {
     cursor.setDate(cursor.getDate() - 1);
   }
-  for (let i = 0; i < 3650; i += 1) {
+
+  for (let step = 0; step < 3650; step += 1) {
     const key = formatLocalDateKey(cursor);
-    if ((Number(dailyLog[key]) || 0) > 0) {
+    if (!earliestActiveKey || key < earliestActiveKey) {
+      break;
+    }
+    const cnt = Number(dailyLog[key]) || 0;
+    if (cnt > 0) {
       streak += 1;
+      daysSinceLastFreeze += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    } else if (daysSinceLastFreeze >= 7 && key > earliestActiveKey) {
+      // 啟動每週 1 次保底凍結：不中斷連續紀錄，但凍結日本身不灌水天數
+      frozenKeys.add(key);
+      daysSinceLastFreeze = 0;
       cursor.setDate(cursor.getDate() - 1);
     } else {
       break;
     }
   }
 
+  // 近 7 天打卡點點圖（由 6 天前到今天）
+  const last7Days = [];
+  let freezeUsedInLast7Days = false;
+  for (let offset = 6; offset >= 0; offset -= 1) {
+    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() - offset);
+    const key = formatLocalDateKey(d);
+    const count = Math.max(0, Number(dailyLog[key]) || 0);
+    const frozen = frozenKeys.has(key);
+    if (frozen) freezeUsedInLast7Days = true;
+    last7Days.push({
+      dateKey: key,
+      dayLabel: offset === 0 ? '今' : WEEKDAY_LABELS[d.getDay()],
+      isToday: offset === 0,
+      count,
+      active: count > 0,
+      goalMet: count >= dailyGoal,
+      frozen,
+    });
+  }
+
   const bestStreak = Math.max(streak, Number(raw.bestStreak) || 0);
-  const activeDays = Object.values(dailyLog).filter((n) => (Number(n) || 0) > 0).length;
+  const activeDays = activeKeysSorted.length;
 
   return {
     todayKey,
@@ -418,6 +459,9 @@ export function getActivityStats() {
     streak,
     bestStreak,
     activeDays,
+    last7Days,
+    freezeUsedInLast7Days,
+    freezeAvailable: !freezeUsedInLast7Days,
   };
 }
 
@@ -527,6 +571,37 @@ export function addCustomWords(rawItems) {
 export function deleteCustomWord(wordId) {
   const next = getCustomWords().filter((w) => w.id !== wordId);
   writeJSON(KEYS.CUSTOM_WORDS, next);
+
+  // 同步清理該自訂單字在進度、錯題、智慧複習排程、收藏與最近查詢的關聯紀錄，避免殘留孤兒資料
+  const progressAll = readJSON(KEYS.PROGRESS, {});
+  if (isPlainObject(progressAll.custom) && progressAll.custom[wordId]) {
+    delete progressAll.custom[wordId];
+    writeJSON(KEYS.PROGRESS, progressAll);
+  }
+
+  const mistakesAll = readJSON(KEYS.MISTAKES, {});
+  if (isPlainObject(mistakesAll.custom) && mistakesAll.custom[wordId]) {
+    delete mistakesAll.custom[wordId];
+    writeJSON(KEYS.MISTAKES, mistakesAll);
+  }
+
+  const srsAll = readJSON(KEYS.SRS, {});
+  const srsKey = `custom::${wordId}`;
+  if (srsAll[srsKey]) {
+    delete srsAll[srsKey];
+    writeJSON(KEYS.SRS, srsAll);
+  }
+
+  const savedFiltered = getSavedWords().filter(
+    (item) => !(item.levelId === 'custom' && item.wordId === wordId)
+  );
+  writeJSON(KEYS.SAVED, savedFiltered);
+
+  const recentFiltered = getRecentLookups().filter(
+    (item) => !(item.levelId === 'custom' && item.wordId === wordId)
+  );
+  writeJSON(KEYS.RECENT, recentFiltered);
+
   return next;
 }
 

@@ -15,11 +15,12 @@ import {
   escapeHtml,
   getCefrBadgeHtml,
   renderShadowingResultHtml,
+  renderUnsupportedShadowingHintHtml,
 } from '../utils.js';
 
 export function mountSrsView(
   container,
-  { allEntries, onBackHome, onOpenLevels, onShowToast }
+  { allEntries, onBackHome, onOpenLevels, onQueueChanged, onShowToast }
 ) {
   const localState = {
     queue: getDueSrsEntries(allEntries),
@@ -59,15 +60,17 @@ export function mountSrsView(
 
     localState.queue.shift();
     if (quality <= SRS_QUALITY.AGAIN) {
-      // 忘了：本輪尾端再出現一次強化記憶
-      localState.queue.push({ ...item, srsCard: nextCard });
+      // 對標 Anki 學習步驟：同一輪隔 3~4 張即再次跳出重測，避免未複習完就離開而忘光
+      const insertAt = Math.min(localState.queue.length, 4);
+      localState.queue.splice(insertAt, 0, { ...item, srsCard: nextCard });
       localState.requeuedCount += 1;
-      onShowToast(`「${item.word.word}」已排入本輪尾端再次強化！`);
+      onShowToast(`「${item.word.word}」將在幾題後再次出現，趁熱強化記憶！`);
     } else {
       localState.reviewedCount += 1;
     }
 
     localState.revealed = false;
+    onQueueChanged?.();
     render();
   }
 
@@ -121,7 +124,7 @@ export function mountSrsView(
         <div class="subpage-header">
           <div class="subpage-header__title-group">
             <button type="button" id="btn-srs-home" class="pill-btn pill-btn--ghost">← 回首頁</button>
-            <h1 class="subpage-title">📅 今日間隔重複複習（SRS）</h1>
+            <h1 class="subpage-title">📅 今日智慧複習</h1>
           </div>
         </div>
 
@@ -131,8 +134,8 @@ export function mountSrsView(
           <p class="summary-card__desc">
             ${
               hasDoneAny
-                ? `本次共完成 ${localState.reviewedCount} 個單字的記憶曲線複習，系統已為每個字排定下一次最佳複習日！`
-                : '當你在單字卡標記熟練度、做測驗或挑戰館答題後，系統會依照 SM-2 遺忘曲線自動安排每日待複習單字。'
+                ? `本次共完成 ${localState.reviewedCount} 個單字的遺忘曲線複習，系統已為每個字排定下一次最佳複習時間！`
+                : '當你在單字卡標記熟練度、做測驗或挑戰館答題後，系統會依照遺忘曲線自動安排每日待複習單字。'
             }
           </p>
           <div class="summary-actions">
@@ -150,12 +153,15 @@ export function mountSrsView(
     const intervals = previewSrsIntervals(srsCard);
     const totalSession = localState.reviewedCount + remaining;
     const pct = totalSession > 0 ? Math.round((localState.reviewedCount / totalSession) * 100) : 0;
+    const revealLabel = localState.blindListening
+      ? '👀 揭曉單字與釋義'
+      : '👀 顯示中文釋義與例句';
 
     container.innerHTML = `
       <div class="subpage-header">
         <div class="subpage-header__title-group">
           <button type="button" id="btn-srs-home" class="pill-btn pill-btn--ghost">← 回首頁</button>
-          <h1 class="subpage-title">📅 今日待複習（SRS）</h1>
+          <h1 class="subpage-title">📅 今日智慧複習</h1>
         </div>
         <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
           <button
@@ -189,7 +195,7 @@ export function mountSrsView(
 
           ${
             localState.blindListening && !localState.revealed
-              ? `<div class="quiz-listen-title">🎧 純聽力回憶模式：先聽發音，在腦中回想拼字與意思</div>`
+              ? `<div class="quiz-listen-title">🎧 純聽力回憶模式：先聽發音，在腦中回想拼字與中文意思</div>`
               : `
                 <div class="quiz-prompt__word">${escapeHtml(word.word)}</div>
                 <div class="quiz-prompt__phonetic">${escapeHtml(word.phonetic)}</div>
@@ -210,7 +216,7 @@ export function mountSrsView(
           !localState.revealed
             ? `
               <button type="button" id="btn-srs-reveal" class="btn btn--primary" style="width:100%;">
-                👀 顯示中文釋義與例句（空白鍵）
+                <span>${revealLabel}</span><span class="kbd-hint">（空白鍵）</span>
               </button>
             `
             : `
@@ -248,25 +254,25 @@ export function mountSrsView(
                       </div>
                       ${renderShadowingResultHtml(localState.shadowResult)}
                     `
-                    : ''
+                    : renderUnsupportedShadowingHintHtml()
                 }
 
-                <div class="srs-grade-label">你對這個字的記憶程度？（系統將自動安排下次複習日）</div>
-                <div class="srs-grade-grid" role="group" aria-label="SRS 記憶程度評分">
+                <div class="srs-grade-label">剛才回想得順暢嗎？（系統將依此安排下次複習時間）</div>
+                <div class="srs-grade-grid" role="group" aria-label="記憶程度評分">
                   <button type="button" class="srs-grade-btn srs-grade-btn--again" data-srs-grade="${SRS_QUALITY.AGAIN}">
-                    <strong>1. 忘了</strong>
-                    <span>${escapeHtml(intervals.again)}</span>
+                    <strong><span class="kbd-hint">1. </span>忘了</strong>
+                    <span>本輪重練・${escapeHtml(intervals.again)}</span>
                   </button>
                   <button type="button" class="srs-grade-btn srs-grade-btn--hard" data-srs-grade="${SRS_QUALITY.HARD}">
-                    <strong>2. 困難</strong>
+                    <strong><span class="kbd-hint">2. </span>有點卡</strong>
                     <span>${escapeHtml(intervals.hard)}</span>
                   </button>
                   <button type="button" class="srs-grade-btn srs-grade-btn--good" data-srs-grade="${SRS_QUALITY.GOOD}">
-                    <strong>3. 良好</strong>
+                    <strong><span class="kbd-hint">3. </span>記得</strong>
                     <span>${escapeHtml(intervals.good)}</span>
                   </button>
                   <button type="button" class="srs-grade-btn srs-grade-btn--easy" data-srs-grade="${SRS_QUALITY.EASY}">
-                    <strong>4. 超簡單</strong>
+                    <strong><span class="kbd-hint">4. </span>超熟</strong>
                     <span>${escapeHtml(intervals.easy)}</span>
                   </button>
                 </div>

@@ -12,7 +12,19 @@
       "meaning": "環境",
       "example": "Everyone has a responsibility to care for the environment.",
       "exampleZh": "每個人都有責任愛護環境。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "en·vi·ron·ment",
+      "phoneticUk": "/ɪnˈvaɪ.rən.mənt/",
+      "definitionEn": "The natural world around us, or the conditions in which a person lives and works.",
+      "collocations": [
+        "protect the environment",
+        "working environment"
+      ],
+      "synonyms": [
+        "surroundings",
+        "ecosystem"
+      ],
+      "etymology": "源自古法文 environ（環繞四周），特別注意拼寫中 n 前面有個不發音的 r（envi-ron-ment）！"
     },
     {
       "id": "sen-002",
@@ -23,7 +35,21 @@
       "meaning": "汙染",
       "example": "Public transit helps reduce air pollution in big cities.",
       "exampleZh": "大眾運輸有助於減少大城市的空氣汙染。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "pol·lu·tion",
+      "phoneticUk": "/pəˈluː.ʃən/",
+      "definitionEn": "Harmful substances introduced into the air, water, or soil.",
+      "collocations": [
+        "air pollution",
+        "reduce pollution"
+      ],
+      "synonyms": [
+        "contamination"
+      ],
+      "antonyms": [
+        "purification"
+      ],
+      "etymology": "源自拉丁文 polluere（弄髒、玷汙），為不可數名詞，常見搭配為 air / water / noise pollution。"
     },
     {
       "id": "sen-003",
@@ -34,7 +60,23 @@
       "meaning": "可再生的",
       "example": "Solar and wind power are clean renewable energy sources.",
       "exampleZh": "太陽能與風力是乾淨的可再生能源。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "re·new·a·ble",
+      "phoneticUk": "/rɪˈnjuː.ə.bəl/",
+      "definitionEn": "Capable of being naturally replenished and not depleted when used.",
+      "collocations": [
+        "renewable energy",
+        "renewable resources"
+      ],
+      "synonyms": [
+        "sustainable",
+        "replenishable"
+      ],
+      "antonyms": [
+        "nonrenewable",
+        "finite"
+      ],
+      "etymology": "由 re-（重新）+ new（新的）+ -able（能夠…的）拆解，太陽能與風能皆屬 renewable energy。"
     },
     {
       "id": "sen-004",
@@ -45,7 +87,19 @@
       "meaning": "志工",
       "example": "She works as a volunteer at the local animal shelter.",
       "exampleZh": "她在當地的動物收容所擔任志工。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "vol·un·teer",
+      "phoneticUk": "/ˌvɒl.ənˈtɪər/",
+      "definitionEn": "A person who freely offers to take part in a task or service without pay.",
+      "collocations": [
+        "community volunteer",
+        "volunteer to help"
+      ],
+      "synonyms": [
+        "helper",
+        "contributor"
+      ],
+      "etymology": "字根 volunt- 源自拉丁文 voluntas（自由意願），出於自願付出的人就是「志工」。"
     },
     {
       "id": "sen-005",
@@ -56,7 +110,19 @@
       "meaning": "社區；社群",
       "example": "The library serves as a welcoming center for our community.",
       "exampleZh": "這座圖書館是我們社區友善的交流中心。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "com·mu·ni·ty",
+      "phoneticUk": "/kəˈmjuː.nə.ti/",
+      "definitionEn": "A group of people living in the same locality or sharing common interests.",
+      "collocations": [
+        "local community",
+        "sense of community"
+      ],
+      "synonyms": [
+        "neighborhood",
+        "society"
+      ],
+      "etymology": "與 common（共同的）、communicate（溝通）同字根，指彼此共享資源與連結的共同體。"
     },
     {
       "id": "sen-006",
@@ -67,7 +133,23 @@
       "meaning": "平等",
       "example": "Education plays a key role in promoting social equality.",
       "exampleZh": "教育在促進社會平等方面扮演關鍵角色。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "e·qual·i·ty",
+      "phoneticUk": "/iˈkwɒl.ə.ti/",
+      "definitionEn": "The fair state in which everyone enjoys the same rights, status, and opportunities.",
+      "collocations": [
+        "gender equality",
+        "racial equality"
+      ],
+      "synonyms": [
+        "fairness",
+        "parity"
+      ],
+      "antonyms": [
+        "inequality",
+        "injustice"
+      ],
+      "etymology": "由 equal（平等的）+ 名詞字尾 -ity 構成，議論文寫作高頻核心字。"
     },
     {
       "id": "sen-007",
@@ -78,7 +160,22 @@
       "meaning": "多元性；多樣性",
       "example": "Cultural diversity makes a city vibrant and inspiring.",
       "exampleZh": "文化多元性讓一座城市充滿活力與啟發。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "di·ver·si·ty",
+      "phoneticUk": "/daɪˈvɜː.sə.ti/",
+      "definitionEn": "A wide range of different people, species, ideas, or cultures coexisting together.",
+      "collocations": [
+        "cultural diversity",
+        "biological diversity"
+      ],
+      "synonyms": [
+        "variety",
+        "multiplicity"
+      ],
+      "antonyms": [
+        "uniformity"
+      ],
+      "etymology": "由 di-（分開不同方向）+ vers（轉向）構成，百花齊放的不同面貌即為「多元性」。"
     },
     {
       "id": "sen-008",
@@ -89,7 +186,19 @@
       "meaning": "政策；方針",
       "example": "The school introduced a new policy on phone use.",
       "exampleZh": "學校針對手機使用推出了一項新政策。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "pol·i·cy",
+      "phoneticUk": "/ˈpɒl.ə.si/",
+      "definitionEn": "An official plan or set of rules adopted by a government, school, or company.",
+      "collocations": [
+        "public policy",
+        "foreign policy"
+      ],
+      "synonyms": [
+        "guideline",
+        "strategy"
+      ],
+      "etymology": "源自希臘文 polis（城邦），原指治理城邦的制度方針；注意別和 police（警察）看錯！"
     },
     {
       "id": "sen-009",
@@ -100,7 +209,19 @@
       "meaning": "經濟",
       "example": "Small businesses are vital to the local economy.",
       "exampleZh": "小型企業對地方經濟至關重要。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "e·con·o·my",
+      "phoneticUk": "/iˈkɒn.ə.mi/",
+      "definitionEn": "The system of trade, industry, and money management within a country or region.",
+      "collocations": [
+        "global economy",
+        "boost the economy"
+      ],
+      "synonyms": [
+        "market system",
+        "commerce"
+      ],
+      "etymology": "源自希臘文 oikonomia（家務收支管理），後擴展為整個國家的「經濟體系」。"
     },
     {
       "id": "sen-010",
@@ -111,7 +232,23 @@
       "meaning": "全球的",
       "example": "Climate change is a major global issue today.",
       "exampleZh": "氣候變遷是當今重大的全球議題。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "glob·al",
+      "phoneticUk": "/ˈɡləʊ.bəl/",
+      "definitionEn": "Relating to or affecting the entire world.",
+      "collocations": [
+        "global warming",
+        "global market"
+      ],
+      "synonyms": [
+        "worldwide",
+        "international"
+      ],
+      "antonyms": [
+        "local",
+        "domestic"
+      ],
+      "etymology": "由名詞 globe（地球儀、球體）+ -al 形成形容詞，指涵蓋全世界的。"
     },
     {
       "id": "sen-011",
@@ -122,7 +259,22 @@
       "meaning": "分析",
       "example": "Students learn to analyze data before drawing conclusions.",
       "exampleZh": "學生學習在下結論前先分析資料。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "an·a·lyze",
+      "phoneticUk": "/ˈæn.əl.aɪz/",
+      "definitionEn": "To examine data or a problem methodically in detail in order to understand it.",
+      "collocations": [
+        "analyze data",
+        "analyze the causes"
+      ],
+      "synonyms": [
+        "examine",
+        "evaluate"
+      ],
+      "antonyms": [
+        "ignore"
+      ],
+      "etymology": "源自希臘文 analyein（把繩結逐一解開），把複雜問題拆解看清脈絡就是「分析」（英式亦拼作 analyse）。"
     },
     {
       "id": "sen-012",
@@ -133,7 +285,22 @@
       "meaning": "證據",
       "example": "Support your argument with clear and reliable evidence.",
       "exampleZh": "請用清楚且可靠的證據支持你的論點。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "ev·i·dence",
+      "phoneticUk": "/ˈev.ɪ.dəns/",
+      "definitionEn": "Facts, data, or physical signs that help prove whether a belief is true.",
+      "collocations": [
+        "scientific evidence",
+        "gather evidence"
+      ],
+      "synonyms": [
+        "proof",
+        "confirmation"
+      ],
+      "antonyms": [
+        "conjecture"
+      ],
+      "etymology": "字根 vid- 代表「看見」（同 video），能讓人親眼見證事實的根據即「證據」（不可數名詞）。"
     },
     {
       "id": "sen-013",
@@ -144,7 +311,19 @@
       "meaning": "觀點；視角",
       "example": "Traveling abroad gave him a fresh perspective on life.",
       "exampleZh": "出國旅行給了他看待人生的全新視角。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "per·spec·tive",
+      "phoneticUk": "/pəˈspek.tɪv/",
+      "definitionEn": "A particular attitude or way of viewing a situation.",
+      "collocations": [
+        "from a different perspective",
+        "broaden one's perspective"
+      ],
+      "synonyms": [
+        "viewpoint",
+        "outlook"
+      ],
+      "etymology": "由 per-（穿透）+ spec（看，同 spectacles 眼鏡）組成，意為「看事情的視角與觀點」。"
     },
     {
       "id": "sen-014",
@@ -155,7 +334,23 @@
       "meaning": "有創意的",
       "example": "Our team found a creative solution to the design problem.",
       "exampleZh": "我們團隊為這個設計問題找到了有創意的解法。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "cre·a·tive",
+      "phoneticUk": "/kriˈeɪ.tɪv/",
+      "definitionEn": "Involving imagination and original ideas to produce something new.",
+      "collocations": [
+        "creative thinking",
+        "creative solution"
+      ],
+      "synonyms": [
+        "imaginative",
+        "innovative"
+      ],
+      "antonyms": [
+        "unimaginative",
+        "conventional"
+      ],
+      "etymology": "由動詞 create（創造）+ -ive 構成，強調跳脫框架的原創思考力。"
     },
     {
       "id": "sen-015",
@@ -166,7 +361,19 @@
       "meaning": "挑戰",
       "example": "Learning a foreign language is a rewarding challenge.",
       "exampleZh": "學習外語是一項很有收穫的挑戰。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "chal·lenge",
+      "phoneticUk": "/ˈtʃæl.ɪndʒ/",
+      "definitionEn": "A demanding task or situation that tests someone's ability and determination.",
+      "collocations": [
+        "overcome a challenge",
+        "face a challenge"
+      ],
+      "synonyms": [
+        "test",
+        "obstacle"
+      ],
+      "etymology": "兼具名詞「挑戰」與動詞「向…挑戰、質疑」，作文常用 face / overcome challenges。"
     },
     {
       "id": "sen-016",
@@ -177,7 +384,19 @@
       "meaning": "策略",
       "example": "A good study strategy saves time and improves memory.",
       "exampleZh": "好的讀書策略能節省時間並提升記憶力。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "strat·e·gy",
+      "phoneticUk": "/ˈstræt.ə.dʒi/",
+      "definitionEn": "A carefully designed long-term plan for achieving a major goal.",
+      "collocations": [
+        "learning strategy",
+        "marketing strategy"
+      ],
+      "synonyms": [
+        "plan",
+        "tactic"
+      ],
+      "etymology": "源自希臘文 strategos（將軍），原指「將軍統籌全局的兵法謀略」。"
     },
     {
       "id": "sen-017",
@@ -188,7 +407,23 @@
       "meaning": "達成；實現",
       "example": "With steady effort, you can achieve your long-term goals.",
       "exampleZh": "只要持續努力，你就能實現長期目標。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "a·chieve",
+      "phoneticUk": "/əˈtʃiːv/",
+      "definitionEn": "To successfully reach a desired goal or result through sustained effort.",
+      "collocations": [
+        "achieve a goal",
+        "achieve success"
+      ],
+      "synonyms": [
+        "accomplish",
+        "attain"
+      ],
+      "antonyms": [
+        "fail",
+        "abandon"
+      ],
+      "etymology": "源自古法文 a chief（走到終點頂端），經努力抵達目標即「達成」；名詞為 achievement。"
     },
     {
       "id": "sen-018",
@@ -199,7 +434,23 @@
       "meaning": "激勵；促使",
       "example": "Encouraging words can motivate teammates during tough matches.",
       "exampleZh": "鼓勵的話語能在艱難的比賽中激勵隊友。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "mo·ti·vate",
+      "phoneticUk": "/ˈməʊ.tɪ.veɪt/",
+      "definitionEn": "To inspire someone with enthusiasm, interest, or a reason to work hard.",
+      "collocations": [
+        "motivate students",
+        "highly motivated"
+      ],
+      "synonyms": [
+        "inspire",
+        "encourage"
+      ],
+      "antonyms": [
+        "discourage",
+        "demotivate"
+      ],
+      "etymology": "與 move（移動）、motive（動機）同源，給人內心「往前行動的力量」就是激勵。"
     },
     {
       "id": "sen-019",
@@ -210,7 +461,23 @@
       "meaning": "自律；紀律",
       "example": "Daily practice requires patience and self discipline.",
       "exampleZh": "每天練習需要耐心與自律。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "dis·ci·pline",
+      "phoneticUk": "/ˈdɪs.ə.plɪn/",
+      "definitionEn": "The practice of training oneself to obey rules and maintain steady habits.",
+      "collocations": [
+        "self-discipline",
+        "academic discipline"
+      ],
+      "synonyms": [
+        "self-control",
+        "order"
+      ],
+      "antonyms": [
+        "chaos",
+        "indulgence"
+      ],
+      "etymology": "源自拉丁文 discipulus（門徒、學生），指求學過程中鍛鍊出的「自律」，也可指「學科領域」。"
     },
     {
       "id": "sen-020",
@@ -221,7 +488,19 @@
       "meaning": "潛力；潛能",
       "example": "Every learner has the potential to grow and shine.",
       "exampleZh": "每位學習者都有成長與發光的潛力。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "po·ten·tial",
+      "phoneticUk": "/pəˈten.ʃəl/",
+      "definitionEn": "Latent qualities or abilities that may be developed and lead to future success.",
+      "collocations": [
+        "reach one's full potential",
+        "unlock potential"
+      ],
+      "synonyms": [
+        "capability",
+        "promise"
+      ],
+      "etymology": "字根 potent- 意為「強大力量」，指尚未完全釋放、蘊藏在內的「潛能」。"
     },
     {
       "id": "sen-021",
@@ -232,7 +511,22 @@
       "meaning": "創新",
       "example": "Medical innovation has greatly improved human health.",
       "exampleZh": "醫療創新大幅改善了人類的健康。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "in·no·va·tion",
+      "phoneticUk": "/ˌɪn.əˈveɪ.ʃən/",
+      "definitionEn": "A new method, idea, or product that improves how things are done.",
+      "collocations": [
+        "technological innovation",
+        "drive innovation"
+      ],
+      "synonyms": [
+        "breakthrough",
+        "invention"
+      ],
+      "antonyms": [
+        "stagnation"
+      ],
+      "etymology": "字根 nov- 代表「新」（同 novel 新穎的），把新點子帶進制度或產品裡即「創新」。"
     },
     {
       "id": "sen-022",
@@ -243,7 +537,23 @@
       "meaning": "人工的；人造的",
       "example": "Artificial intelligence is changing how people work.",
       "exampleZh": "人工智慧正在改變人們的工作方式。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "ar·ti·fi·cial",
+      "phoneticUk": "/ˌɑː.tɪˈfɪʃ.əl/",
+      "definitionEn": "Made or produced by human skill rather than occurring naturally.",
+      "collocations": [
+        "artificial intelligence",
+        "artificial light"
+      ],
+      "synonyms": [
+        "synthetic",
+        "man-made"
+      ],
+      "antonyms": [
+        "natural",
+        "genuine"
+      ],
+      "etymology": "由拉丁文 ars（技藝）+ facere（製造）構成，即「人工製造的」；AI 正是 Artificial Intelligence。"
     },
     {
       "id": "sen-023",
@@ -254,7 +564,22 @@
       "meaning": "隱私",
       "example": "Always review app settings to guard your online privacy.",
       "exampleZh": "務必檢查應用程式設定以保護你的網路隱私。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "pri·va·cy",
+      "phoneticUk": "/ˈprɪv.ə.si/",
+      "definitionEn": "The right to keep one's personal life and data free from public intrusion.",
+      "collocations": [
+        "protect user privacy",
+        "invasion of privacy"
+      ],
+      "synonyms": [
+        "confidentiality",
+        "solitude"
+      ],
+      "antonyms": [
+        "publicity"
+      ],
+      "etymology": "注意英式常唸 /ˈprɪv.ə.si/，美式常唸 /ˈpraɪ.və.si/，兩種發音在國際職場都很常見！"
     },
     {
       "id": "sen-024",
@@ -265,7 +590,19 @@
       "meaning": "演算法",
       "example": "A recommendation algorithm predicts videos you might enjoy.",
       "exampleZh": "推薦演算法會預測你可能喜歡的影片。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "al·go·rithm",
+      "phoneticUk": "/ˈæl.ɡə.rɪð.əm/",
+      "definitionEn": "A step-by-step set of rules used by a computer to solve problems or rank content.",
+      "collocations": [
+        "search algorithm",
+        "recommendation algorithm"
+      ],
+      "synonyms": [
+        "procedure",
+        "formula"
+      ],
+      "etymology": "源自九世紀波斯數學家花拉子米（al-Khwarizmi）的拉丁化名字，是現代代數與演算法的奠基者！"
     },
     {
       "id": "sen-025",
@@ -276,7 +613,22 @@
       "meaning": "數位的",
       "example": "Many newspapers now publish both print and digital editions.",
       "exampleZh": "許多報社現在同時發行紙本與數位版。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "dig·i·tal",
+      "phoneticUk": "/ˈdɪdʒ.ɪ.təl/",
+      "definitionEn": "Involving electronic technology that stores and processes data as numbers.",
+      "collocations": [
+        "digital age",
+        "digital literacy"
+      ],
+      "synonyms": [
+        "electronic",
+        "computerized"
+      ],
+      "antonyms": [
+        "analog"
+      ],
+      "etymology": "源自拉丁文 digitus（手指），因為人類最早用十根手指計數，digit 遂成為「數字、數位」！"
     },
     {
       "id": "sen-026",
@@ -287,7 +639,22 @@
       "meaning": "傳統",
       "example": "Eating mooncakes together is a cherished family tradition.",
       "exampleZh": "一起吃月餅是我們珍視的家庭傳統。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "tra·di·tion",
+      "phoneticUk": "/trəˈdɪʃ.ən/",
+      "definitionEn": "A custom or belief passed down from generation to generation.",
+      "collocations": [
+        "cultural tradition",
+        "follow tradition"
+      ],
+      "synonyms": [
+        "custom",
+        "heritage"
+      ],
+      "antonyms": [
+        "innovation"
+      ],
+      "etymology": "由 trans-（跨越）+ dare（交付）組成，一代交棒給下一代的習俗就是「傳統」。"
     },
     {
       "id": "sen-027",
@@ -298,7 +665,19 @@
       "meaning": "文化遺產；傳承",
       "example": "Old temples are an important part of our cultural heritage.",
       "exampleZh": "古老的寺廟是我們文化遺產的重要部分。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "her·it·age",
+      "phoneticUk": "/ˈher.ɪ.tɪdʒ/",
+      "definitionEn": "Valued cultural traditions, historic buildings, and natural sites inherited from the past.",
+      "collocations": [
+        "World Heritage Site",
+        "cultural heritage"
+      ],
+      "synonyms": [
+        "legacy",
+        "inheritance"
+      ],
+      "etymology": "與 inherit（繼承）、heir（繼承人）同源，指整個社會共同繼承的文化資產。"
     },
     {
       "id": "sen-028",
@@ -309,7 +688,19 @@
       "meaning": "影響力",
       "example": "Good mentors have a lasting influence on young students.",
       "exampleZh": "好的導師對年輕學生有深遠的影響力。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "in·flu·ence",
+      "phoneticUk": "/ˈɪn.flu.əns/",
+      "definitionEn": "The capacity to have a strong effect on someone's character, choices, or behavior.",
+      "collocations": [
+        "positive influence",
+        "have an influence on"
+      ],
+      "synonyms": [
+        "impact",
+        "sway"
+      ],
+      "etymology": "字根 flu- 意為「流動」（同 fluent 流利），像水流無形滲入並改變他人即「影響力」。"
     },
     {
       "id": "sen-029",
@@ -320,7 +711,19 @@
       "meaning": "適應；調整",
       "example": "Animals adapt to seasonal changes in different ways.",
       "exampleZh": "動物以不同方式適應季節變化。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "a·dapt",
+      "phoneticUk": "/əˈdæpt/",
+      "definitionEn": "To adjust thoughtfully to new conditions, environments, or challenges.",
+      "collocations": [
+        "adapt to change",
+        "adapt quickly"
+      ],
+      "synonyms": [
+        "adjust",
+        "acclimatize"
+      ],
+      "etymology": "常考易混字：adapt（a-dapt 適應／改編，常搭 to）vs. adopt（a-dopt 採納／領養）！"
     },
     {
       "id": "sen-030",
@@ -331,7 +734,23 @@
       "meaning": "有效率的",
       "example": "Clear notes make exam review much more efficient.",
       "exampleZh": "清晰的筆記能讓考前複習更有效率。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "ef·fi·cient",
+      "phoneticUk": "/ɪˈfɪʃ.ənt/",
+      "definitionEn": "Working in a well-organized way that achieves maximum productivity with minimum wasted effort.",
+      "collocations": [
+        "fuel-efficient",
+        "efficient workflow"
+      ],
+      "synonyms": [
+        "productive",
+        "streamlined"
+      ],
+      "antonyms": [
+        "inefficient",
+        "wasteful"
+      ],
+      "etymology": "注意區分：effective 是「有效果的（能達成目標）」，efficient 則是「高效率的（省時省力）」！"
     },
     {
       "id": "sen-031",
@@ -342,7 +761,19 @@
       "meaning": "媒體",
       "example": "Social media connects people across distant countries.",
       "exampleZh": "社群媒體連結了身處遙遠國度的人們。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "me·di·a",
+      "phoneticUk": "/ˈmiː.di.ə/",
+      "definitionEn": "The main channels of mass communication, such as news websites, television, and newspapers.",
+      "collocations": [
+        "social media",
+        "mass media"
+      ],
+      "synonyms": [
+        "press",
+        "broadcasting"
+      ],
+      "etymology": "為 medium（媒介）的拉丁文複數形，在現代新聞與社群媒體（social media）語境中極為高頻。"
     },
     {
       "id": "sen-032",
@@ -353,7 +784,19 @@
       "meaning": "記者；新聞工作者",
       "example": "A responsible journalist checks every fact twice.",
       "exampleZh": "負責任的記者對每個事實都會查證兩次。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "jour·nal·ist",
+      "phoneticUk": "/ˈdʒɜː.nə.lɪst/",
+      "definitionEn": "A professional who investigates, writes, and reports news stories for the public.",
+      "collocations": [
+        "investigative journalist",
+        "veteran journalist"
+      ],
+      "synonyms": [
+        "reporter",
+        "correspondent"
+      ],
+      "etymology": "源自法文 jour（一天），journal 原指「每日紀錄（日報）」，撰寫每日新聞的人即記者。"
     },
     {
       "id": "sen-033",
@@ -364,7 +807,22 @@
       "meaning": "謠言；傳聞",
       "example": "Never share an unverified rumor online.",
       "exampleZh": "千萬不要在網路上轉傳未經證實的謠言。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "ru·mor",
+      "phoneticUk": "/ˈruː.mər/",
+      "definitionEn": "A currently circulating story or report of uncertain or unverified truth.",
+      "collocations": [
+        "spread a rumor",
+        "false rumor"
+      ],
+      "synonyms": [
+        "gossip",
+        "hearsay"
+      ],
+      "antonyms": [
+        "fact"
+      ],
+      "etymology": "英式拼法常寫作 rumour，美式為 rumor；常用片語 rumor has it that...（據傳聞說…）。"
     },
     {
       "id": "sen-034",
@@ -375,7 +833,23 @@
       "meaning": "偏見；偏差",
       "example": "Reading multiple sources helps you spot media bias.",
       "exampleZh": "閱讀多元消息來源能幫你察覺媒體偏見。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "bi·as",
+      "phoneticUk": "/ˈbaɪ.əs/",
+      "definitionEn": "An unfair preference for or prejudice against a person, group, or viewpoint.",
+      "collocations": [
+        "confirmation bias",
+        "media bias"
+      ],
+      "synonyms": [
+        "prejudice",
+        "partiality"
+      ],
+      "antonyms": [
+        "neutrality",
+        "fairness"
+      ],
+      "etymology": "原指草地滾球比賽中球體重心偏移造成的「斜線滾動」，引申為思考或報導上的偏頗與偏見。"
     },
     {
       "id": "sen-035",
@@ -386,7 +860,22 @@
       "meaning": "查證；核實",
       "example": "Take a minute to verify shocking headlines first.",
       "exampleZh": "看到聳動標題時先花一分鐘查證真偽。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "ver·i·fy",
+      "phoneticUk": "/ˈver.ɪ.faɪ/",
+      "definitionEn": "To check carefully and make sure that a statement or piece of data is accurate.",
+      "collocations": [
+        "verify the source",
+        "verify facts"
+      ],
+      "synonyms": [
+        "confirm",
+        "validate"
+      ],
+      "antonyms": [
+        "disprove"
+      ],
+      "etymology": "字根 ver- 源自拉丁文 verus（真實）+ -ify（使確認），媒體識讀必備的核心動詞。"
     },
     {
       "id": "sen-036",
@@ -397,7 +886,23 @@
       "meaning": "同理心",
       "example": "Listening without judgment builds deep empathy.",
       "exampleZh": "不帶批判地傾聽能培養深厚的同理心。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "em·pa·thy",
+      "phoneticUk": "/ˈem.pə.θi/",
+      "definitionEn": "The ability to understand and share the feelings of another person from their point of view.",
+      "collocations": [
+        "show empathy",
+        "deep empathy"
+      ],
+      "synonyms": [
+        "compassion",
+        "understanding"
+      ],
+      "antonyms": [
+        "apathy",
+        "indifference"
+      ],
+      "etymology": "由希臘字首 em-（進入內部）+ pathos（情感）構成，走進他人內心感同身受即「同理心」（有別於同情 sympathy）。"
     },
     {
       "id": "sen-037",
@@ -408,7 +913,23 @@
       "meaning": "焦慮",
       "example": "Regular sleep and exercise can lower exam anxiety.",
       "exampleZh": "規律睡眠與運動能降低考前焦慮。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "anx·i·e·ty",
+      "phoneticUk": "/æŋˈzaɪ.ə.ti/",
+      "definitionEn": "A feeling of worry, nervousness, or unease about an uncertain outcome.",
+      "collocations": [
+        "test anxiety",
+        "relieve anxiety"
+      ],
+      "synonyms": [
+        "worry",
+        "unease"
+      ],
+      "antonyms": [
+        "calmness",
+        "peace"
+      ],
+      "etymology": "為形容詞 anxious（焦慮的）的名詞形，注意字母 x 在此發 /ɡz/ 的音（/æŋˈzaɪ.ə.ti/）。"
     },
     {
       "id": "sen-038",
@@ -419,7 +940,23 @@
       "meaning": "自信；信心",
       "example": "Thorough preparation gives you strong confidence.",
       "exampleZh": "充分的準備會帶給你強大的自信。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "con·fi·dence",
+      "phoneticUk": "/ˈkɒn.fɪ.dəns/",
+      "definitionEn": "A firm belief in one's own abilities, or trust in the reliability of someone else.",
+      "collocations": [
+        "build confidence",
+        "gain confidence"
+      ],
+      "synonyms": [
+        "self-assurance",
+        "trust"
+      ],
+      "antonyms": [
+        "doubt",
+        "insecurity"
+      ],
+      "etymology": "由 con-（完全）+ fid（信任，同 fidelity 忠誠）組成，完全相信自己能做到即「自信」。"
     },
     {
       "id": "sen-039",
@@ -430,7 +967,22 @@
       "meaning": "壓力",
       "example": "Short breaks help students manage daily stress.",
       "exampleZh": "短暫休息有助於學生調適日常壓力。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "stress",
+      "phoneticUk": "/stres/",
+      "definitionEn": "Mental or emotional strain resulting from demanding circumstances, or emphasis placed on a point.",
+      "collocations": [
+        "cope with stress",
+        "under stress"
+      ],
+      "synonyms": [
+        "pressure",
+        "tension"
+      ],
+      "antonyms": [
+        "relaxation"
+      ],
+      "etymology": "源自古法文 estrece（緊繃狹窄），除了指身心「壓力」，當動詞也常表示「強調（stress the importance）」。"
     },
     {
       "id": "sen-040",
@@ -441,7 +993,22 @@
       "meaning": "平衡",
       "example": "Finding a healthy balance between study and rest matters.",
       "exampleZh": "在讀書與休息之間找到健康平衡很重要。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "bal·ance",
+      "phoneticUk": "/ˈbæl.əns/",
+      "definitionEn": "An even distribution of weight or healthy harmony between different parts of life.",
+      "collocations": [
+        "work-life balance",
+        "keep one's balance"
+      ],
+      "synonyms": [
+        "equilibrium",
+        "harmony"
+      ],
+      "antonyms": [
+        "imbalance"
+      ],
+      "etymology": "源自拉丁文 bilanx（擁有兩個秤盤的天平），引申為生活、飲食或收支的平衡。"
     },
     {
       "id": "sen-041",
@@ -452,7 +1019,22 @@
       "meaning": "營養",
       "example": "Good nutrition supports brain growth in teenagers.",
       "exampleZh": "良好的營養能支持青少年的大腦發育。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "nu·tri·tion",
+      "phoneticUk": "/njuːˈtrɪʃ.ən/",
+      "definitionEn": "The process of obtaining the food and nutrients necessary for health and growth.",
+      "collocations": [
+        "balanced nutrition",
+        "nutrition label"
+      ],
+      "synonyms": [
+        "nourishment",
+        "diet"
+      ],
+      "antonyms": [
+        "malnutrition"
+      ],
+      "etymology": "源自拉丁文 nutrire（哺育滋養，與 nurse 同源），形容詞為 nutritious（營養豐富的）。"
     },
     {
       "id": "sen-042",
@@ -463,7 +1045,23 @@
       "meaning": "免疫的",
       "example": "Enough rest strengthens your immune system.",
       "exampleZh": "充足的休息能強化你的免疫系統。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "im·mune",
+      "phoneticUk": "/ɪˈmjuːn/",
+      "definitionEn": "Protected against a particular infection or unaffected by an outside influence.",
+      "collocations": [
+        "immune system",
+        "immune to a virus"
+      ],
+      "synonyms": [
+        "resistant",
+        "protected"
+      ],
+      "antonyms": [
+        "vulnerable",
+        "susceptible"
+      ],
+      "etymology": "原為古羅馬免除賦稅勞役的公民身分（im- 免除 + munis 義務），醫學借指免受病原侵害的「免疫」。"
     },
     {
       "id": "sen-043",
@@ -474,7 +1072,19 @@
       "meaning": "疫苗",
       "example": "The flu vaccine protects vulnerable groups each winter.",
       "exampleZh": "流感疫苗每年冬天都能保護高風險族群。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "vac·cine",
+      "phoneticUk": "/ˈvæk.siːn/",
+      "definitionEn": "A biological preparation that stimulates immunity against a specific infectious disease.",
+      "collocations": [
+        "develop a vaccine",
+        "flu vaccine"
+      ],
+      "synonyms": [
+        "immunization",
+        "inoculation"
+      ],
+      "etymology": "源自拉丁文 vacca（母牛）！因英國醫師琴納最早利用「牛痘」成功預防天花而得名。"
     },
     {
       "id": "sen-044",
@@ -485,7 +1095,19 @@
       "meaning": "症狀",
       "example": "A persistent cough can be an early symptom.",
       "exampleZh": "持續咳嗽可能是早期的症狀之一。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "symp·tom",
+      "phoneticUk": "/ˈsɪmp.təm/",
+      "definitionEn": "A physical or mental feature indicating the presence of an illness or underlying problem.",
+      "collocations": [
+        "mild symptom",
+        "show symptoms"
+      ],
+      "synonyms": [
+        "sign",
+        "indication"
+      ],
+      "etymology": "由希臘文 syn-（伴隨一起）+ piptein（發生）構成，指伴隨疾病同時出現的「症狀、徵兆」。"
     },
     {
       "id": "sen-045",
@@ -496,7 +1118,19 @@
       "meaning": "治療；療法",
       "example": "Physical therapy helped the athlete recover quickly.",
       "exampleZh": "物理治療幫助那位運動員迅速康復。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "ther·a·py",
+      "phoneticUk": "/ˈθer.ə.pi/",
+      "definitionEn": "Professional treatment intended to relieve or heal a physical or psychological disorder.",
+      "collocations": [
+        "physical therapy",
+        "speech therapy"
+      ],
+      "synonyms": [
+        "treatment",
+        "rehabilitation"
+      ],
+      "etymology": "源自希臘文 therapeia（照護與療癒），常見如 physical therapy（物理治療）。"
     },
     {
       "id": "sen-046",
@@ -507,7 +1141,18 @@
       "meaning": "基因組",
       "example": "Scientists mapped the human genome to study rare diseases.",
       "exampleZh": "科學家繪製人類基因組以研究罕見疾病。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "ge·nome",
+      "phoneticUk": "/ˈdʒiː.nəʊm/",
+      "definitionEn": "The complete set of genetic instructions present in a cell or organism.",
+      "collocations": [
+        "human genome",
+        "genome sequencing"
+      ],
+      "synonyms": [
+        "genetic code"
+      ],
+      "etymology": "由 gene（基因）與 chromosome（染色體）字尾融合而成的現代生物學核心詞彙。"
     },
     {
       "id": "sen-047",
@@ -518,7 +1163,19 @@
       "meaning": "重力；地心引力",
       "example": "Earth's gravity keeps the moon in orbit.",
       "exampleZh": "地球的重力讓月球維持在軌道上運行。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "grav·i·ty",
+      "phoneticUk": "/ˈɡræv.ə.ti/",
+      "definitionEn": "The natural force that attracts objects with mass toward Earth or toward each other.",
+      "collocations": [
+        "zero gravity",
+        "force of gravity"
+      ],
+      "synonyms": [
+        "gravitation",
+        "seriousness"
+      ],
+      "etymology": "源自拉丁文 gravis（沉重的），除了物理學的「重力」，在正式英文中也指事態的「嚴重性、莊重」。"
     },
     {
       "id": "sen-048",
@@ -529,7 +1186,19 @@
       "meaning": "衛星",
       "example": "A weather satellite tracks storms from space.",
       "exampleZh": "氣象衛星從太空追蹤風暴動向。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "sat·el·lite",
+      "phoneticUk": "/ˈsæt.əl.aɪt/",
+      "definitionEn": "An artificial body placed in orbit around Earth or a natural moon orbiting a planet.",
+      "collocations": [
+        "weather satellite",
+        "satellite image"
+      ],
+      "synonyms": [
+        "orbiter",
+        "moon"
+      ],
+      "etymology": "源自拉丁文 satelles（隨扈護衛），天文學家克卜勒借用來稱呼像護衛一樣環繞行星運轉的「衛星」！"
     },
     {
       "id": "sen-049",
@@ -540,7 +1209,18 @@
       "meaning": "望遠鏡",
       "example": "We observed Saturn's rings through a telescope.",
       "exampleZh": "我們透過望遠鏡觀測土星環。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "tel·e·scope",
+      "phoneticUk": "/ˈtel.ɪ.skəʊp/",
+      "definitionEn": "An optical instrument designed to make distant objects in space appear nearer.",
+      "collocations": [
+        "space telescope",
+        "look through a telescope"
+      ],
+      "synonyms": [
+        "spyglass"
+      ],
+      "etymology": "由希臘字根 tele-（遠距離，同 telephone）+ -scope（觀察儀器，同 microscope 顯微鏡）完美組合。"
     },
     {
       "id": "sen-050",
@@ -551,7 +1231,18 @@
       "meaning": "分子",
       "example": "A water molecule consists of hydrogen and oxygen.",
       "exampleZh": "一個水分子由氫和氧組成。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "mol·e·cule",
+      "phoneticUk": "/ˈmɒl.ɪ.kjuːl/",
+      "definitionEn": "A group of two or more atoms bonded together, representing the smallest unit of a compound.",
+      "collocations": [
+        "water molecule",
+        "organic molecule"
+      ],
+      "synonyms": [
+        "particle"
+      ],
+      "etymology": "源自拉丁文 moles（質量塊）加上指小字尾 -cule，意指「極微小的物質單位（分子）」。"
     },
     {
       "id": "sen-051",
@@ -562,7 +1253,19 @@
       "meaning": "履歷表",
       "example": "Highlight your key projects on a one-page resume.",
       "exampleZh": "在一頁式的履歷表上突顯你的核心專案。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "re·su·me",
+      "phoneticUk": "/ˈrez.juː.meɪ/",
+      "definitionEn": "A concise written summary of a person's education, skills, and work experience.",
+      "collocations": [
+        "submit a resume",
+        "update one's resume"
+      ],
+      "synonyms": [
+        "CV",
+        "curriculum vitae"
+      ],
+      "etymology": "借自法文 résumé（摘要總結），為動詞 resume /rɪˈzjuːm/（恢復繼續）的同形異音名詞！"
     },
     {
       "id": "sen-052",
@@ -573,7 +1276,19 @@
       "meaning": "面試；訪談",
       "example": "Prepare clear examples before your college interview.",
       "exampleZh": "在大學面試前先準備清楚的實例。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "in·ter·view",
+      "phoneticUk": "/ˈɪn.tə.vjuː/",
+      "definitionEn": "A formal meeting in which an applicant is asked questions to assess suitability, or a media Q&A.",
+      "collocations": [
+        "job interview",
+        "attend an interview"
+      ],
+      "synonyms": [
+        "consultation",
+        "audition"
+      ],
+      "etymology": "由 inter-（互相）+ view（會面觀察）構成，雙方當面交流評估即「面試／訪談」。"
     },
     {
       "id": "sen-053",
@@ -584,7 +1299,19 @@
       "meaning": "實習",
       "example": "A summer internship offers valuable workplace insight.",
       "exampleZh": "暑期實習能提供寶貴的職場見解。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "in·tern·ship",
+      "phoneticUk": "/ˈɪn.tɜːn.ʃɪp/",
+      "definitionEn": "A supervised period of practical work experience offered to students or trainees.",
+      "collocations": [
+        "summer internship",
+        "apply for an internship"
+      ],
+      "synonyms": [
+        "apprenticeship",
+        "placement"
+      ],
+      "etymology": "由 intern（實習生）+ 表身分狀態的字尾 -ship 構成，大學與求職履歷必備詞彙。"
     },
     {
       "id": "sen-054",
@@ -595,7 +1322,19 @@
       "meaning": "領導力",
       "example": "True leadership means empowering everyone on the team.",
       "exampleZh": "真正的領導力意味著賦能團隊裡的每個人。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "lead·er·ship",
+      "phoneticUk": "/ˈliː.də.ʃɪp/",
+      "definitionEn": "The ability or action of guiding, inspiring, and directing a team or organization.",
+      "collocations": [
+        "strong leadership",
+        "leadership skills"
+      ],
+      "synonyms": [
+        "guidance",
+        "direction"
+      ],
+      "etymology": "由 leader（領導者）+ -ship（能力特質）組成，指帶領團隊前進的領導統御力。"
     },
     {
       "id": "sen-055",
@@ -606,7 +1345,19 @@
       "meaning": "團隊合作",
       "example": "Complex projects succeed through smooth teamwork.",
       "exampleZh": "複雜的專案仰賴順暢的團隊合作才能成功。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "team·work",
+      "phoneticUk": "/ˈtiːm.wɜːk/",
+      "definitionEn": "The combined cooperative effort of a group working effectively toward a common goal.",
+      "collocations": [
+        "effective teamwork",
+        "teamwork spirit"
+      ],
+      "synonyms": [
+        "cooperation",
+        "collaboration"
+      ],
+      "etymology": "由 team（團隊）+ work（協作）合成，為不可數名詞，強調彼此互補的團隊默契。"
     },
     {
       "id": "sen-056",
@@ -617,7 +1368,19 @@
       "meaning": "截止期限",
       "example": "Break big assignments into steps to beat the deadline.",
       "exampleZh": "把大作業拆成步驟就能在截止期限前完成。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "dead·line",
+      "phoneticUk": "/ˈded.laɪn/",
+      "definitionEn": "The latest time or date by which a task or project must be completed.",
+      "collocations": [
+        "meet a deadline",
+        "tight deadline"
+      ],
+      "synonyms": [
+        "time limit",
+        "due date"
+      ],
+      "etymology": "準時完成叫 meet the deadline，錯過期限則叫 miss the deadline，是職場與學業最高頻搭配！"
     },
     {
       "id": "sen-057",
@@ -628,7 +1391,19 @@
       "meaning": "預算",
       "example": "The student club planned the festival within budget.",
       "exampleZh": "學生社團在預算內規劃了這場園遊會。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "budg·et",
+      "phoneticUk": "/ˈbʌdʒ.ɪt/",
+      "definitionEn": "An estimate of income and expenditure for a set period of time.",
+      "collocations": [
+        "within budget",
+        "travel on a budget"
+      ],
+      "synonyms": [
+        "financial plan",
+        "allowance"
+      ],
+      "etymology": "源自古法文 bougette（裝錢幣的小皮袋），昔日英國財政大臣打開皮袋公布年度帳目，遂演變為「預算」！"
     },
     {
       "id": "sen-058",
@@ -639,7 +1414,19 @@
       "meaning": "新創公司",
       "example": "Two graduates founded a green tech startup.",
       "exampleZh": "兩位畢業生創立了一家綠色科技新創公司。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "start·up",
+      "phoneticUk": "/ˈstɑːt.ʌp/",
+      "definitionEn": "A newly established business venture aiming to grow rapidly with an innovative model.",
+      "collocations": [
+        "tech startup",
+        "found a startup"
+      ],
+      "synonyms": [
+        "new venture",
+        "fledgling enterprise"
+      ],
+      "etymology": "由動詞片語 start up（啟動開創）轉化成的現代商業名詞，專指高成長型「新創公司」。"
     },
     {
       "id": "sen-059",
@@ -650,7 +1437,19 @@
       "meaning": "慈善機構；公益",
       "example": "Proceeds from the concert went to a local charity.",
       "exampleZh": "這場音樂會的收入捐給了當地的慈善機構。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "char·i·ty",
+      "phoneticUk": "/ˈtʃær.ə.ti/",
+      "definitionEn": "An organization set up to provide help and raise money for those in need.",
+      "collocations": [
+        "donate to charity",
+        "charity event"
+      ],
+      "synonyms": [
+        "philanthropy",
+        "nonprofit"
+      ],
+      "etymology": "源自拉丁文 caritas（珍視與仁愛），既可指公益慈善機構，也可指樂善好施的精神。"
     },
     {
       "id": "sen-060",
@@ -661,7 +1460,19 @@
       "meaning": "公民素養；公民權",
       "example": "Digital citizenship starts with respectful online speech.",
       "exampleZh": "數位公民素養從尊重他人的網路言論開始。",
-      "cefr": "B2"
+      "cefr": "B2",
+      "syllables": "cit·i·zen·ship",
+      "phoneticUk": "/ˈsɪt.ɪ.zən.ʃɪp/",
+      "definitionEn": "The legal status of being a citizen, along with the duties and civic engagement it entails.",
+      "collocations": [
+        "digital citizenship",
+        "apply for citizenship"
+      ],
+      "synonyms": [
+        "nationality",
+        "civic duty"
+      ],
+      "etymology": "由 citizen（公民）+ -ship 構成，現代教育尤常討論 digital citizenship（數位公民素養）。"
     },
     {
       "id": "sen-061",

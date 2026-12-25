@@ -667,7 +667,7 @@
 .toast-region {
   position: fixed;
   left: 50%;
-  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  bottom: calc(4.6rem + env(safe-area-inset-bottom));
   transform: translateX(-50%);
   z-index: 60;
   display: flex;
@@ -675,6 +675,12 @@
   gap: 0.5rem;
   pointer-events: none;
   width: min(92vw, 440px);
+}
+
+@media (min-width: 820px) {
+  .toast-region {
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+  }
 }
 
 .toast {
@@ -2312,6 +2318,10 @@
   border: 1px solid var(--color-border);
 }
 
+.dict-tabs--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .dict-tab {
   min-height: 42px;
   padding: 0.45rem 0.75rem;
@@ -2725,4 +2735,213 @@
   border-radius: var(--radius-sm);
   background: var(--color-surface-tint);
   border: 1px solid var(--color-border);
+}
+
+/* 導覽待複習計數膠囊、PWA 前台更新橫幅、自訂確認彈窗與 7 日打卡點點圖 */
+.nav-count-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.pwa-update-banner {
+  position: fixed;
+  left: 50%;
+  top: 4.5rem;
+  transform: translateX(-50%);
+  z-index: 70;
+  width: min(94vw, 520px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-elevated);
+  border: 2px solid var(--color-primary);
+  box-shadow: var(--shadow-lg);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.pwa-update-banner__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.confirm-dialog-card {
+  width: min(100%, 440px);
+  background: var(--color-surface);
+  border: 2px solid var(--color-primary-border);
+  border-radius: var(--radius-lg);
+  padding: 1.3rem 1.35rem;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.confirm-dialog-card__title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.confirm-dialog-card__msg {
+  font-size: 0.93rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.confirm-dialog-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  margin-top: 0.25rem;
+}
+
+.shadowing-unsupported-hint {
+  width: 100%;
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--color-text-subtle);
+  background: var(--color-surface-tint);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.75rem;
+}
+
+@media (pointer: coarse) {
+  .kbd-hint {
+    display: none;
+  }
+}
+
+.week-dots-box {
+  background: var(--color-surface-tint);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 0.75rem;
+}
+
+.week-dots {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.week-dot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.22rem;
+}
+
+.week-dot__circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.92rem;
+  font-weight: 800;
+  border: 2px dashed var(--color-border-strong);
+  color: var(--color-text-subtle);
+  background: var(--color-surface);
+}
+
+.week-dot.is-active .week-dot__circle {
+  border-style: solid;
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  color: var(--color-accent-text);
+}
+
+.week-dot.is-goal .week-dot__circle {
+  border-style: solid;
+  border-color: var(--color-success);
+  background: var(--color-success-soft);
+  color: var(--color-success-text);
+}
+
+.week-dot.is-frozen .week-dot__circle {
+  border-style: solid;
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-text);
+}
+
+.week-dot.is-today .week-dot__day {
+  color: var(--color-primary-text);
+  font-weight: 800;
+}
+
+.week-dot__day {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.week-dot__cnt {
+  font-size: 0.7rem;
+  color: var(--color-text-subtle);
+}
+
+.mini-week-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.mini-day-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.16rem 0.5rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: var(--color-surface-tint);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-subtle);
+}
+
+.mini-day-dot em {
+  font-style: normal;
+  font-weight: 800;
+}
+
+.mini-day-dot.is-active {
+  border-color: rgba(245, 158, 11, 0.5);
+  color: var(--color-accent-text);
+}
+
+.mini-day-dot.is-goal {
+  border-color: rgba(34, 197, 94, 0.5);
+  background: var(--color-success-soft);
+  color: var(--color-success-text);
+}
+
+.mini-day-dot.is-frozen {
+  border-color: var(--color-primary-border);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-text);
+}
+
+.mini-day-dot.is-today {
+  box-shadow: 0 0 0 1px var(--color-primary-border);
 }

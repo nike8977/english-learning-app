@@ -133,3 +133,79 @@ export function renderShadowingResultHtml(result) {
     </div>
   `;
 }
+
+export function renderUnsupportedShadowingHintHtml() {
+  return '<p class="shadowing-unsupported-hint">🎤 此瀏覽器不支援語音辨識，改用 Chrome、Edge 或 Safari 即可練習口說跟讀。</p>';
+}
+
+let activeConfirmEl = null;
+let activeConfirmEsc = null;
+
+export function closeConfirmDialog() {
+  if (activeConfirmEl) {
+    activeConfirmEl.remove();
+    activeConfirmEl = null;
+  }
+  if (activeConfirmEsc) {
+    window.removeEventListener('keydown', activeConfirmEsc);
+    activeConfirmEsc = null;
+  }
+}
+
+export function openConfirmDialog({
+  title = '請確認操作',
+  message = '',
+  confirmLabel = '確定執行',
+  cancelLabel = '取消',
+  danger = false,
+  onConfirm,
+}) {
+  closeConfirmDialog();
+  const prevFocus = document.activeElement;
+
+  const backdrop = document.createElement('div');
+  backdrop.className = 'dict-modal-backdrop';
+  backdrop.setAttribute('role', 'alertdialog');
+  backdrop.setAttribute('aria-modal', 'true');
+  backdrop.setAttribute('aria-label', title);
+
+  backdrop.innerHTML = `
+    <div class="confirm-dialog-card">
+      <h3 class="confirm-dialog-card__title">${escapeHtml(title)}</h3>
+      <p class="confirm-dialog-card__msg">${escapeHtml(message)}</p>
+      <div class="confirm-dialog-card__actions">
+        <button type="button" id="btn-confirm-cancel" class="pill-btn pill-btn--ghost">
+          ${escapeHtml(cancelLabel)}
+        </button>
+        <button type="button" id="btn-confirm-ok" class="btn ${danger ? 'btn--danger-outline' : 'btn--primary'}">
+          ${escapeHtml(confirmLabel)}
+        </button>
+      </div>
+    </div>
+  `;
+
+  const restoreAndClose = () => {
+    closeConfirmDialog();
+    if (prevFocus && typeof prevFocus.focus === 'function' && prevFocus.isConnected) {
+      prevFocus.focus({ preventScroll: true });
+    }
+  };
+
+  backdrop.querySelector('#btn-confirm-cancel')?.addEventListener('click', restoreAndClose);
+  backdrop.querySelector('#btn-confirm-ok')?.addEventListener('click', () => {
+    restoreAndClose();
+    onConfirm?.();
+  });
+  backdrop.addEventListener('click', (e) => {
+    if (e.target === backdrop) restoreAndClose();
+  });
+
+  activeConfirmEsc = (e) => {
+    if (e.key === 'Escape') restoreAndClose();
+  };
+  window.addEventListener('keydown', activeConfirmEsc);
+
+  document.body.appendChild(backdrop);
+  activeConfirmEl = backdrop;
+  backdrop.querySelector('#btn-confirm-cancel')?.focus({ preventScroll: true });
+}

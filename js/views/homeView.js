@@ -83,18 +83,37 @@ export function renderHomeView(
     mistakes: '錯題複習',
   };
 
+  const miniDotsHtml = activity.last7Days
+    .map((day) => {
+      const cls = day.goalMet
+        ? 'is-goal'
+        : day.active
+          ? 'is-active'
+          : day.frozen
+            ? 'is-frozen'
+            : '';
+      const sym = day.goalMet ? '✓' : day.active ? '•' : day.frozen ? '🧊' : '·';
+      return `<span class="mini-day-dot ${cls} ${day.isToday ? 'is-today' : ''}" title="${escapeHtml(day.dateKey)}：${day.count} 字">${escapeHtml(day.dayLabel)}<em>${sym}</em></span>`;
+    })
+    .join('');
+
   const primaryGuideHtml = hasAnyProgress
     ? `
       <section class="start-guide-card" aria-label="今日學習儀表板與下一步引導">
         <div class="start-guide-card__top">
           <div class="streak-strip">
-            <span class="streak-pill ${activity.streak > 0 ? 'is-lit' : ''}">🔥 連續 ${activity.streak} 天</span>
+            <span class="streak-pill ${activity.streak > 0 ? 'is-lit' : ''}">🔥 連續學習 ${activity.streak} 天</span>
             <span class="streak-goal-text">
               今日目標：<strong>${activity.todayCount} / ${activity.dailyGoal} 字</strong>${activity.todayGoalMet ? ' ✅ 已達標' : ''}
             </span>
+            ${
+              activity.freezeUsedInLast7Days
+                ? '<span class="status-badge status-badge--info">🧊 保底凍結保護中</span>'
+                : ''
+            }
           </div>
           <button type="button" id="btn-home-manage" class="pill-btn pill-btn--ghost mistake-remove-btn">
-            ⚙️ 目標／備份／匯入詞庫
+            ⚙️ 學習設定與詞庫
           </button>
         </div>
 
@@ -102,17 +121,21 @@ export function renderHomeView(
           <div class="progress-fill" style="width:${goalPct}%;"></div>
         </div>
 
+        <div class="mini-week-row" aria-label="近 7 天打卡概覽">
+          ${miniDotsHtml}
+        </div>
+
         <div class="start-guide-actions">
           ${
             dueCount > 0
               ? `
                 <button type="button" id="btn-home-srs" class="btn btn--primary">
-                  📅 開始今日待複習（${dueCount} 字）→
+                  📅 開始今日智慧複習（${dueCount} 字）→
                 </button>
               `
               : `
                 <button type="button" id="btn-home-srs" class="btn btn--soft">
-                  📅 今日間隔複習（目前 0 字到期）
+                  📅 今日智慧複習（目前 0 字到期）
                 </button>
               `
           }
@@ -137,10 +160,10 @@ export function renderHomeView(
         <div class="start-guide-card__top">
           <div>
             <h2 class="start-guide-card__title">👋 第一次來？選一個最輕鬆的第一步</h2>
-            <p class="section-hint">設定每日 10 字微目標，搭配間隔重複曲線，每天 3 分鐘穩穩累積詞彙。</p>
+            <p class="section-hint">設定每日 10 字微目標，搭配遺忘曲線智慧排程，每天 3 分鐘穩穩記住單字。</p>
           </div>
           <button type="button" id="btn-home-manage" class="pill-btn pill-btn--ghost mistake-remove-btn">
-            ⚙️ 目標／匯入詞庫
+            ⚙️ 學習設定與詞庫
           </button>
         </div>
 
@@ -377,7 +400,7 @@ export function renderHomeView(
   });
 
   container.querySelector('#btn-home-srs')?.addEventListener('click', onOpenSrs);
-  container.querySelector('#btn-home-manage')?.addEventListener('click', onOpenManage);
+  container.querySelector('#btn-home-manage')?.addEventListener('click', () => onOpenManage('goal'));
   container.querySelector('#btn-quick-placement')?.addEventListener('click', onQuickPlacement);
   container.querySelector('#btn-starter-first')?.addEventListener('click', () => {
     onSelectLevel('starter');

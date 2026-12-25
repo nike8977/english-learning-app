@@ -9,6 +9,7 @@ import {
   escapeHtml,
   getCefrBadgeHtml,
   getStatusBadgeHtml,
+  openConfirmDialog,
 } from '../utils.js';
 
 const PAGE_SIZE = 24;
@@ -526,12 +527,18 @@ export function renderLevelHubView(
   });
 
   container.querySelector('#btn-reset-level')?.addEventListener('click', () => {
-    const confirmed = window.confirm(
-      `確定要清除「${levelMeta.name}」的所有已熟記／需加強與錯題紀錄嗎？此動作無法復原。`
-    );
-    if (confirmed) {
-      onResetLevel();
-    }
+    const latest = getLevelSummary(levelMeta.id, words.length, validWordIds);
+    const affectedProgress = latest.mastered + latest.review;
+    openConfirmDialog({
+      title: `確定要重設「${levelMeta.name}」學習進度？`,
+      message: `這將清除本級別目前已累積的 ${affectedProgress} 筆單字熟練度標記、${latest.mistakes} 筆待複習錯題與對應的智慧複習排程，此動作無法復原。`,
+      confirmLabel: '確定重設進度',
+      cancelLabel: '保留紀錄',
+      danger: true,
+      onConfirm: () => {
+        onResetLevel();
+      },
+    });
   });
 
   return {

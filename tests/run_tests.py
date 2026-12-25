@@ -129,7 +129,7 @@ class TestDataIntegrity(unittest.TestCase):
 
         self.assertEqual(total_words, 990)
         self.assertEqual(total_units, 99)
-        self.assertGreaterEqual(rich_entries, 671)
+        self.assertEqual(rich_entries, 990)
 
     def test_grammar_curriculum(self):
         grammar = json.loads((DATA_DIR / "grammar.json").read_text(encoding="utf-8"))
@@ -508,7 +508,42 @@ class TestCriticalRegressions(unittest.TestCase):
                     self.assertIn(f"'{rel}'", sw_text, f"Asset {rel} missing from sw.js PRECACHE_ASSETS")
 
         app_js = (JS_DIR / "app.js").read_text(encoding="utf-8")
-        self.assertIn("navigator.serviceWorker.register('./sw.js'", app_js)
+        self.assertIn(".register('./sw.js'", app_js)
+        self.assertIn("SKIP_WAITING", app_js)
+        self.assertIn("SKIP_WAITING", sw_text)
+
+    def test_hash_routing_bottom_nav_and_custom_confirm(self):
+        app_js = (JS_DIR / "app.js").read_text(encoding="utf-8")
+        self.assertIn("window.addEventListener('hashchange'", app_js)
+        self.assertIn("applyRouteFromHash", app_js)
+        self.assertIn('class="bottom-nav"', self.html if hasattr(self, "html") else INDEX_HTML.read_text(encoding="utf-8"))
+
+        for jf in sorted(JS_DIR.rglob("*.js")):
+            text = jf.read_text(encoding="utf-8")
+            self.assertNotIn("window.confirm(", text, f"Native confirm found in {jf.relative_to(ROOT)}")
+            self.assertNotIn("（SRS）", text, f"Jargon （SRS） found in {jf.relative_to(ROOT)}")
+            self.assertNotIn("（Streak）", text, f"Jargon （Streak） found in {jf.relative_to(ROOT)}")
+
+    def test_srs_intervals_lcs_shadowing_and_orphan_cleanup(self):
+        srs_js = (JS_DIR / "srs.js").read_text(encoding="utf-8")
+        self.assertIn("6 * HOUR_MS", srs_js)
+        srs_view = (JS_DIR / "views/srsView.js").read_text(encoding="utf-8")
+        self.assertIn("localState.queue.splice(", srs_view)
+        self.assertIn("揭曉單字與釋義", srs_view)
+
+        rec_js = (JS_DIR / "recognition.js").read_text(encoding="utf-8")
+        self.assertIn("CONTRACTION_MAP", rec_js)
+        self.assertIn("DIGIT_WORD_MAP", rec_js)
+        self.assertIn("matchedTargetIndices", rec_js)
+
+        for view_name in ("srsView.js", "flashcardView.js", "wordDetailModal.js"):
+            vtext = (JS_DIR / "views" / view_name).read_text(encoding="utf-8")
+            self.assertIn("renderUnsupportedShadowingHintHtml", vtext)
+
+        storage_js = (JS_DIR / "storage.js").read_text(encoding="utf-8")
+        self.assertIn("const srsKey = `custom::${wordId}`;", storage_js)
+        self.assertIn("freezeAvailable", storage_js)
+        self.assertIn("last7Days", storage_js)
 
     def test_srs_backup_shadowing_and_audio_resilience(self):
         self.assertTrue((JS_DIR / "srs.js").exists())

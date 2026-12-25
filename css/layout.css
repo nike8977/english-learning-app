@@ -67,8 +67,82 @@
 .top-bar__actions {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
-  flex-wrap: wrap;
+  gap: 0.4rem;
+  flex-wrap: nowrap;
+}
+
+.desktop-only-nav {
+  display: none !important;
+}
+
+/* 行動版底部五格 Tab 導覽列 */
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 45;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  background: var(--color-topbar);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid var(--color-border);
+  padding: 0.25rem max(0.35rem, env(safe-area-inset-left)) max(0.35rem, env(safe-area-inset-bottom)) max(0.35rem, env(safe-area-inset-right));
+}
+
+.bottom-nav__tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.12rem;
+  min-height: 50px;
+  padding: 0.25rem 0.2rem;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-muted);
+  font-weight: 700;
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.bottom-nav__tab.is-tab-active {
+  color: var(--color-primary-text);
+  background: var(--color-primary-soft);
+}
+
+.bottom-nav__icon-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom-nav__icon {
+  font-size: 1.22rem;
+  line-height: 1.1;
+}
+
+.bottom-nav__label {
+  font-size: 0.72rem;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.bottom-nav__badge {
+  position: absolute;
+  top: -5px;
+  right: -13px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* 主內容區 */
@@ -82,7 +156,7 @@
 
 .app-footer {
   text-align: center;
-  padding: 1rem 1rem max(1.25rem, env(safe-area-inset-bottom));
+  padding: 1rem 1rem calc(4.8rem + env(safe-area-inset-bottom));
   color: var(--color-text-subtle);
   font-size: 0.85rem;
   border-top: 1px solid var(--color-border);
@@ -210,6 +284,31 @@
   .word-preview-grid,
   .grammar-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 820px) {
+  .desktop-only-nav {
+    display: inline-flex !important;
+  }
+
+  .top-bar__actions {
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .bottom-nav {
+    display: none;
+  }
+
+  .app-footer {
+    padding: 1rem 1rem max(1.25rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 390px) {
+  .nav-btn-text {
+    display: none;
   }
 }
 

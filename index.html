@@ -30,21 +30,26 @@
         </button>
 
         <div class="top-bar__actions">
-          <button type="button" id="btn-nav-search" class="pill-btn pill-btn--ghost" aria-label="雙語詞典搜尋">
+          <button type="button" id="btn-nav-search" class="pill-btn pill-btn--ghost desktop-only-nav" aria-label="雙語詞典搜尋">
             <span aria-hidden="true">🔍</span>
             <span>詞典</span>
           </button>
-          <button type="button" id="btn-nav-games" class="pill-btn pill-btn--ghost" aria-label="文字挑戰館">
+          <button type="button" id="btn-nav-srs" class="pill-btn pill-btn--ghost desktop-only-nav" aria-label="今日智慧複習">
+            <span aria-hidden="true">📅</span>
+            <span>智慧複習</span>
+            <span id="nav-srs-badge" class="nav-count-pill hidden">0</span>
+          </button>
+          <button type="button" id="btn-nav-games" class="pill-btn pill-btn--ghost desktop-only-nav" aria-label="文字挑戰館">
             <span aria-hidden="true">🎮</span>
             <span>挑戰</span>
           </button>
-          <button type="button" id="btn-nav-grammar" class="pill-btn pill-btn--ghost" aria-label="文法教學">
+          <button type="button" id="btn-nav-grammar" class="pill-btn pill-btn--ghost desktop-only-nav" aria-label="文法教學">
             <span aria-hidden="true">📖</span>
             <span>文法</span>
           </button>
-          <button type="button" id="btn-nav-saved" class="pill-btn pill-btn--ghost" aria-label="我的收藏單字本">
+          <button type="button" id="btn-nav-saved" class="pill-btn pill-btn--ghost" aria-label="我的收藏單字本" title="我的收藏單字本">
             <span aria-hidden="true">🔖</span>
-            <span>收藏</span>
+            <span class="nav-btn-text">收藏</span>
           </button>
           <button
             type="button"
@@ -54,7 +59,7 @@
             title="切換正常或慢速朗讀"
           >
             <span class="pill-btn__icon" aria-hidden="true">🔊</span>
-            <span id="speech-rate-label">正常 1.0x</span>
+            <span id="speech-rate-label">1.0x</span>
           </button>
           <button
             type="button"
@@ -63,9 +68,9 @@
             aria-label="切換深色或淺色模式"
             title="切換深淺色主題"
           >
-            <span id="theme-toggle-label">🌙 深色</span>
+            <span id="theme-toggle-label">🌙</span>
           </button>
-          <button type="button" id="btn-back-home" class="pill-btn pill-btn--ghost hidden">
+          <button type="button" id="btn-back-home" class="pill-btn pill-btn--ghost desktop-only-nav hidden">
             ← 回首頁
           </button>
         </div>
@@ -81,14 +86,41 @@
 
     <footer class="app-footer">
       <div class="app-footer__inner">
-        <p>學習進度、SRS 複習排程與錯題本存於本機瀏覽器（清除快取或換裝置會重置，建議定期備份）</p>
+        <p>學習進度、智慧複習排程與錯題本存於本機瀏覽器（清除快取或換裝置會重置，建議定期備份）</p>
         <button type="button" id="btn-footer-backup" class="pill-btn pill-btn--ghost mistake-remove-btn">
           💾 備份／匯入學習紀錄
         </button>
       </div>
     </footer>
+
+    <nav class="bottom-nav" aria-label="行動版底部主導覽">
+      <button type="button" id="btn-tab-home" class="bottom-nav__tab is-tab-active" aria-label="首頁">
+        <span class="bottom-nav__icon" aria-hidden="true">🏠</span>
+        <span class="bottom-nav__label">首頁</span>
+      </button>
+      <button type="button" id="btn-tab-search" class="bottom-nav__tab" aria-label="雙語詞典">
+        <span class="bottom-nav__icon" aria-hidden="true">🔍</span>
+        <span class="bottom-nav__label">詞典</span>
+      </button>
+      <button type="button" id="btn-tab-srs" class="bottom-nav__tab" aria-label="智慧複習">
+        <span class="bottom-nav__icon-wrap">
+          <span class="bottom-nav__icon" aria-hidden="true">📅</span>
+          <span id="tab-srs-badge" class="bottom-nav__badge hidden">0</span>
+        </span>
+        <span class="bottom-nav__label">智慧複習</span>
+      </button>
+      <button type="button" id="btn-tab-games" class="bottom-nav__tab" aria-label="文字挑戰館">
+        <span class="bottom-nav__icon" aria-hidden="true">🎮</span>
+        <span class="bottom-nav__label">挑戰</span>
+      </button>
+      <button type="button" id="btn-tab-grammar" class="bottom-nav__tab" aria-label="文法教室">
+        <span class="bottom-nav__icon" aria-hidden="true">📖</span>
+        <span class="bottom-nav__label">文法</span>
+      </button>
+    </nav>
   </div>
 
+  <div id="pwa-update-banner" class="pwa-update-banner hidden" role="status" aria-live="polite"></div>
   <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
 
   <script type="module" src="./js/app.js"></script>

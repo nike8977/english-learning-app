@@ -16,6 +16,7 @@ import {
   getCefrBadgeHtml,
   getStatusBadgeHtml,
   renderShadowingResultHtml,
+  renderUnsupportedShadowingHintHtml,
   shuffleArray,
 } from '../utils.js';
 
@@ -370,6 +371,7 @@ export function mountFlashcardView(
                     }
                   </div>
                   ${renderShadowingResultHtml(localState.shadowResult)}
+                  ${!isSpeechRecognitionSupported() ? `<div data-no-flip>${renderUnsupportedShadowingHintHtml()}</div>` : ''}
 
                   ${
                     Array.isArray(currentWord.collocations) && currentWord.collocations.length > 0

@@ -12,7 +12,22 @@
       "meaning": "假說；假設",
       "example": "The researchers designed an experiment to test their hypothesis.",
       "exampleZh": "研究人員設計了一項實驗來檢驗他們的假說。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "hy·poth·e·sis",
+      "phoneticUk": "/haɪˈpɒθ.ə.sɪs/",
+      "definitionEn": "A proposed testable explanation made on limited evidence as a starting point for investigation.",
+      "collocations": [
+        "test a hypothesis",
+        "working hypothesis"
+      ],
+      "synonyms": [
+        "proposition",
+        "conjecture"
+      ],
+      "antonyms": [
+        "proof"
+      ],
+      "etymology": "由希臘文 hypo-（在底下）+ thesis（論點）組成，意為「在正式證明前先墊在底下的研究假說」（複數為 hypotheses）。"
     },
     {
       "id": "col-002",
@@ -23,7 +38,19 @@
       "meaning": "研究方法；方法論",
       "example": "Section two explains the survey methodology in detail.",
       "exampleZh": "第二節詳細說明了問卷調查的研究方法。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "meth·od·ol·o·gy",
+      "phoneticUk": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+      "definitionEn": "A structured system of methods and principles used in a particular discipline of research.",
+      "collocations": [
+        "research methodology",
+        "rigorous methodology"
+      ],
+      "synonyms": [
+        "approach",
+        "framework"
+      ],
+      "etymology": "由 method（方法）+ -ology（學問體系）構成，指論文中交代實驗與抽樣設計的「研究方法論」。"
     },
     {
       "id": "col-003",
@@ -34,7 +61,23 @@
       "meaning": "實證的；經驗的",
       "example": "Their claim is backed by strong empirical observations.",
       "exampleZh": "他們的主張有強而有力的實證觀察作為後盾。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "em·pir·i·cal",
+      "phoneticUk": "/ɪmˈpɪr.ɪ.kəl/",
+      "definitionEn": "Based on actual observation, measurement, and experiment rather than pure theory.",
+      "collocations": [
+        "empirical evidence",
+        "empirical research"
+      ],
+      "synonyms": [
+        "experimental",
+        "observational"
+      ],
+      "antonyms": [
+        "theoretical",
+        "speculative"
+      ],
+      "etymology": "源自希臘文 empeiria（親身經驗），學術寫作用來強調「有實測數據支撐的實證研究」。"
     },
     {
       "id": "col-004",
@@ -45,7 +88,19 @@
       "meaning": "典範；思維模式",
       "example": "Remote work created a new paradigm for modern offices.",
       "exampleZh": "遠距工作為現代辦公室建立了新的典範。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "par·a·digm",
+      "phoneticUk": "/ˈpær.ə.daɪm/",
+      "definitionEn": "A typical model or underlying conceptual framework shared by a scientific community.",
+      "collocations": [
+        "paradigm shift",
+        "dominant paradigm"
+      ],
+      "synonyms": [
+        "model",
+        "framework"
+      ],
+      "etymology": "源自希臘文 paradeigma（並列展示的範本），注意字尾 g 不發音（/ˈpær.ə.daɪm/）；paradigm shift 即「典範轉移」！"
     },
     {
       "id": "col-005",
@@ -56,7 +111,22 @@
       "meaning": "綜合；統整",
       "example": "Her paper offers a clear synthesis of recent climate studies.",
       "exampleZh": "她的論文對近期氣候研究提供了清晰的統整。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "syn·the·sis",
+      "phoneticUk": "/ˈsɪn.θə.sɪs/",
+      "definitionEn": "The combination of diverse ideas or elements into a connected, coherent whole.",
+      "collocations": [
+        "literature synthesis",
+        "chemical synthesis"
+      ],
+      "synonyms": [
+        "integration",
+        "combination"
+      ],
+      "antonyms": [
+        "analysis"
+      ],
+      "etymology": "由希臘文 syn-（共同合一）+ thesis（放置）組成，與把事物拆開的 analysis（分析）恰好成對比！"
     },
     {
       "id": "col-006",
@@ -67,7 +137,23 @@
       "meaning": "連貫的；條理分明的",
       "example": "A coherent essay guides the reader smoothly from point to point.",
       "exampleZh": "一篇條理分明的文章能順暢地引導讀者理解各個論點。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "co·her·ent",
+      "phoneticUk": "/kəʊˈhɪə.rənt/",
+      "definitionEn": "Logical, well-organized, and consistent so that every part fits together clearly.",
+      "collocations": [
+        "coherent argument",
+        "coherent policy"
+      ],
+      "synonyms": [
+        "logical",
+        "consistent"
+      ],
+      "antonyms": [
+        "incoherent",
+        "disjointed"
+      ],
+      "etymology": "由 co-（共同）+ haerere（緊密黏合，同 adhere）構成，段落環環相扣不跳躍就是「連貫的」。"
     },
     {
       "id": "col-007",
@@ -78,7 +164,23 @@
       "meaning": "驗證；證實",
       "example": "Further trials are needed to validate the initial findings.",
       "exampleZh": "需要進一步的試驗來驗證初步的發現。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "val·i·date",
+      "phoneticUk": "/ˈvæl.ɪ.deɪt/",
+      "definitionEn": "To check or prove the accuracy, soundness, or legitimacy of a model or claim.",
+      "collocations": [
+        "validate results",
+        "validate a model"
+      ],
+      "synonyms": [
+        "confirm",
+        "verify"
+      ],
+      "antonyms": [
+        "invalidate",
+        "refute"
+      ],
+      "etymology": "源自拉丁文 validus（強健有效的），透過實驗或資料檢驗確認假設站得住腳即「驗證」。"
     },
     {
       "id": "col-008",
@@ -89,7 +191,19 @@
       "meaning": "引用；引文出處",
       "example": "Include a proper citation whenever you quote an author.",
       "exampleZh": "每當你引用作者的文字時，請附上正確的引用出處。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "ci·ta·tion",
+      "phoneticUk": "/saɪˈteɪ.ʃən/",
+      "definitionEn": "A formal reference to a book, paper, or author quoted in scholarly writing.",
+      "collocations": [
+        "in-text citation",
+        "citation index"
+      ],
+      "synonyms": [
+        "reference",
+        "quotation"
+      ],
+      "etymology": "源自拉丁文 citare（傳喚出庭作證），論文引用前人文獻就像請學者出來為你的論點佐證！"
     },
     {
       "id": "col-009",
@@ -100,7 +214,19 @@
       "meaning": "論文摘要",
       "example": "Read the abstract first to grasp the main contribution of the paper.",
       "exampleZh": "先閱讀論文摘要以掌握文章的主要貢獻。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "ab·stract",
+      "phoneticUk": "/ˈæb.strækt/",
+      "definitionEn": "A concise summary of the objectives, methods, and findings of an academic paper.",
+      "collocations": [
+        "read the abstract",
+        "submit an abstract"
+      ],
+      "synonyms": [
+        "summary",
+        "synopsis"
+      ],
+      "etymology": "由 ab-（抽出）+ tract（拉，同 tractor）組成，把整篇論文最精華的核心「抽煉出來」即論文摘要。"
     },
     {
       "id": "col-010",
@@ -111,7 +237,19 @@
       "meaning": "標準；準則",
       "example": "Accuracy is the primary criterion for evaluating this model.",
       "exampleZh": "準確度是評估這個模型的首要標準。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "cri·te·ri·on",
+      "phoneticUk": "/kraɪˈtɪə.ri.ən/",
+      "definitionEn": "A principle or standard by which something may be judged or decided.",
+      "collocations": [
+        "evaluation criterion",
+        "selection criterion"
+      ],
+      "synonyms": [
+        "standard",
+        "benchmark"
+      ],
+      "etymology": "源自希臘文 kriterion（評判工具，與 critic 同源），特別注意單數是 criterion，複數形是 criteria！"
     },
     {
       "id": "col-011",
@@ -122,7 +260,19 @@
       "meaning": "立法；法規",
       "example": "New legislation was passed to strengthen consumer protection.",
       "exampleZh": "當局通過了新法規以加強消費者保護。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "leg·is·la·tion",
+      "phoneticUk": "/ˌledʒ.ɪˈsleɪ.ʃən/",
+      "definitionEn": "Laws, considered collectively, enacted by a parliament or governing body.",
+      "collocations": [
+        "pass legislation",
+        "environmental legislation"
+      ],
+      "synonyms": [
+        "statute",
+        "lawmaking"
+      ],
+      "etymology": "由拉丁文 lex/legis（法律，同 legal）+ latio（提出制定）構成，指國會審議與頒布的法規（不可數）。"
     },
     {
       "id": "col-012",
@@ -133,7 +283,19 @@
       "meaning": "財政的；會計的",
       "example": "The committee reviewed the annual fiscal budget yesterday.",
       "exampleZh": "委員會昨天審查了年度財政預算。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "fis·cal",
+      "phoneticUk": "/ˈfɪs.kəl/",
+      "definitionEn": "Relating to government revenue, taxation, and public spending, or a financial year.",
+      "collocations": [
+        "fiscal policy",
+        "fiscal year"
+      ],
+      "synonyms": [
+        "budgetary",
+        "financial"
+      ],
+      "etymology": "源自拉丁文 fiscus（古羅馬盛裝國庫稅金的編織籃），因此專指政府稅收與預算的「財政的」。"
     },
     {
       "id": "col-013",
@@ -144,7 +306,21 @@
       "meaning": "通貨膨脹",
       "example": "Rising inflation reduces the purchasing power of households.",
       "exampleZh": "上升的通貨膨脹會降低家庭的購買力。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "in·fla·tion",
+      "phoneticUk": "/ɪnˈfleɪ.ʃən/",
+      "definitionEn": "A general, sustained increase in prices accompanied by a fall in the purchasing value of money.",
+      "collocations": [
+        "curb inflation",
+        "inflation rate"
+      ],
+      "synonyms": [
+        "price rise"
+      ],
+      "antonyms": [
+        "deflation"
+      ],
+      "etymology": "源自 inflate（充氣膨脹），貨幣供給與物價像氣球般不斷膨脹，購買力就縮水了。"
     },
     {
       "id": "col-014",
@@ -155,7 +331,22 @@
       "meaning": "壟斷；獨占",
       "example": "Fair competition laws prevent a single firm from forming a monopoly.",
       "exampleZh": "公平競爭法防止單一企業形成市場壟斷。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "mo·nop·o·ly",
+      "phoneticUk": "/məˈnɒp.əl.i/",
+      "definitionEn": "Exclusive control of the supply of or trade in a commodity or service.",
+      "collocations": [
+        "hold a monopoly",
+        "antitrust monopoly case"
+      ],
+      "synonyms": [
+        "exclusivity",
+        "cartel"
+      ],
+      "antonyms": [
+        "competition"
+      ],
+      "etymology": "由希臘文 mono-（單一）+ polein（販售）組成，「只此一家賣家」即市場壟斷（桌遊「大富翁」英文名正是 Monopoly）！"
     },
     {
       "id": "col-015",
@@ -189,7 +380,23 @@
       "meaning": "透明度",
       "example": "Open data builds public trust through greater transparency.",
       "exampleZh": "開放資料透過更高的透明度建立公眾信任。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "trans·par·en·cy",
+      "phoneticUk": "/trænsˈpær.ən.si/",
+      "definitionEn": "Openness, accountability, and clarity in governance, business, or communication.",
+      "collocations": [
+        "government transparency",
+        "financial transparency"
+      ],
+      "synonyms": [
+        "openness",
+        "accountability"
+      ],
+      "antonyms": [
+        "secrecy",
+        "opacity"
+      ],
+      "etymology": "由 trans-（穿透）+ parere（顯現，同 appear）構成，陽光能穿透看清內部運作即「透明度」。"
     },
     {
       "id": "col-017",
@@ -200,7 +407,23 @@
       "meaning": "共識",
       "example": "After hours of debate, the board finally reached a consensus.",
       "exampleZh": "經過數小時辯論後，董事會終於達成共識。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "con·sen·sus",
+      "phoneticUk": "/kənˈsen.səs/",
+      "definitionEn": "A general agreement reached collectively among members of a group.",
+      "collocations": [
+        "reach a consensus",
+        "broad consensus"
+      ],
+      "synonyms": [
+        "agreement",
+        "accord"
+      ],
+      "antonyms": [
+        "disagreement",
+        "discord"
+      ],
+      "etymology": "由 con-（共同）+ sentire（感受、認為，同 sense）組成，眾人達成一致看法即「共識」。"
     },
     {
       "id": "col-018",
@@ -211,7 +434,19 @@
       "meaning": "外交；交際手腕",
       "example": "Trade disputes are best resolved through patient diplomacy.",
       "exampleZh": "貿易爭端最好透過耐心的外交協商來解決。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "di·plo·ma·cy",
+      "phoneticUk": "/dɪˈpləʊ.mə.si/",
+      "definitionEn": "The profession or skill of managing international relations and sensitive negotiations tactfully.",
+      "collocations": [
+        "international diplomacy",
+        "quiet diplomacy"
+      ],
+      "synonyms": [
+        "statecraft",
+        "tact"
+      ],
+      "etymology": "源自希臘文 diploma（對摺的官方通行國書），手持國書出使協調即「外交；圓融手腕」。"
     },
     {
       "id": "col-019",
@@ -222,7 +457,19 @@
       "meaning": "管轄權；司法權",
       "example": "That regulatory issue falls outside the local agency's jurisdiction.",
       "exampleZh": "該監管議題超出地方機關的管轄權範圍。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "ju·ris·dic·tion",
+      "phoneticUk": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+      "definitionEn": "The official legal power to make judicial decisions and enforce laws within a territory.",
+      "collocations": [
+        "under the jurisdiction of",
+        "legal jurisdiction"
+      ],
+      "synonyms": [
+        "authority",
+        "sovereignty"
+      ],
+      "etymology": "由拉丁文 juris（法律）+ dictio（宣告，同 dictionary）構成，「有權宣告法律效力之範圍」即司法管轄權。"
     },
     {
       "id": "col-020",
@@ -233,7 +480,19 @@
       "meaning": "倫理；道德準則",
       "example": "Medical students take a mandatory course on professional ethics.",
       "exampleZh": "醫學生必須修習專業倫理的必修課。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "eth·ics",
+      "phoneticUk": "/ˈeθ.ɪks/",
+      "definitionEn": "Moral principles that govern a person's behavior or the conduct of a profession.",
+      "collocations": [
+        "medical ethics",
+        "research ethics"
+      ],
+      "synonyms": [
+        "morality",
+        "principles"
+      ],
+      "etymology": "源自希臘文 ethos（品格與風俗），常用於 professional / AI / medical ethics（專業／AI／醫療倫理）。"
     },
     {
       "id": "col-021",
@@ -244,7 +503,19 @@
       "meaning": "協商；談判",
       "example": "Both partners met to negotiate a fair delivery schedule.",
       "exampleZh": "雙方合作夥伴會面協商公平的交貨時程。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "ne·go·ti·ate",
+      "phoneticUk": "/nɪˈɡəʊ.ʃi.eɪt/",
+      "definitionEn": "To try to reach a mutually acceptable agreement through formal discussion.",
+      "collocations": [
+        "negotiate a contract",
+        "negotiate terms"
+      ],
+      "synonyms": [
+        "bargain",
+        "mediate"
+      ],
+      "etymology": "源自拉丁文 neg-（不）+ otium（閒暇），不閒著而忙於商務往來磋商，即「談判、協商」。"
     },
     {
       "id": "col-022",
@@ -255,7 +526,19 @@
       "meaning": "合作；協作",
       "example": "Engineers and designers collaborate closely on every product.",
       "exampleZh": "工程師與設計師在每項產品上密切合作。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "col·lab·o·rate",
+      "phoneticUk": "/kəˈlæb.ə.reɪt/",
+      "definitionEn": "To work jointly with others on an intellectual, creative, or business project.",
+      "collocations": [
+        "collaborate closely",
+        "collaborate on research"
+      ],
+      "synonyms": [
+        "cooperate",
+        "partner"
+      ],
+      "etymology": "由 col-（共同）+ labor（勞動工作）構成，跨領域攜手並肩工作即「協作、合作」。"
     },
     {
       "id": "col-023",
@@ -266,7 +549,22 @@
       "meaning": "委派；授權",
       "example": "Effective managers know when to delegate routine tasks.",
       "exampleZh": "有效率的管理者知道何時該委派例行工作。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "del·e·gate",
+      "phoneticUk": "/ˈdel.ɪ.ɡeɪt/",
+      "definitionEn": "To entrust a task or decision-making authority to another team member.",
+      "collocations": [
+        "delegate tasks",
+        "delegate authority"
+      ],
+      "synonyms": [
+        "assign",
+        "entrust"
+      ],
+      "antonyms": [
+        "micromanage"
+      ],
+      "etymology": "作動詞唸 /ˈdel.ɪ.ɡeɪt/（委派授權），作名詞唸 /ˈdel.ɪ.ɡət/（會議代表），是高階管理必備詞彙。"
     },
     {
       "id": "col-024",
@@ -277,7 +575,22 @@
       "meaning": "主動性；倡議計畫",
       "example": "The company launched a green initiative to cut paper waste.",
       "exampleZh": "公司啟動了一項綠色倡議計畫來減少紙張浪費。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "i·ni·ti·a·tive",
+      "phoneticUk": "/ɪˈnɪʃ.ə.tɪv/",
+      "definitionEn": "The ability to act proactively before others do, or a fresh plan to solve a problem.",
+      "collocations": [
+        "take the initiative",
+        "green initiative"
+      ],
+      "synonyms": [
+        "proactivity",
+        "program"
+      ],
+      "antonyms": [
+        "passivity"
+      ],
+      "etymology": "與 initial（最初的）同源，願意率先跨出第一步就是 take the initiative（主動出擊）。"
     },
     {
       "id": "col-025",
@@ -288,7 +601,19 @@
       "meaning": "基準；標竿",
       "example": "This battery life sets a new benchmark for portable devices.",
       "exampleZh": "這項電池續航力為可攜式裝置樹立了新標竿。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "bench·mark",
+      "phoneticUk": "/ˈbentʃ.mɑːk/",
+      "definitionEn": "A standard or point of reference against which performance or quality may be compared.",
+      "collocations": [
+        "industry benchmark",
+        "set a benchmark"
+      ],
+      "synonyms": [
+        "standard",
+        "yardstick"
+      ],
+      "etymology": "原指測量員在石柱刻下用來架設水準儀的「基準刻痕」，商管與科技界引申為績效評測「標竿」。"
     },
     {
       "id": "col-026",
@@ -299,7 +624,22 @@
       "meaning": "韌性；復原力",
       "example": "The startup showed remarkable resilience during market shifts.",
       "exampleZh": "這家新創公司在市場變動中展現了驚人的韌性。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "re·sil·ience",
+      "phoneticUk": "/rɪˈzɪl.jəns/",
+      "definitionEn": "The capacity to recover quickly from setbacks, shocks, or difficult conditions.",
+      "collocations": [
+        "economic resilience",
+        "emotional resilience"
+      ],
+      "synonyms": [
+        "toughness",
+        "adaptability"
+      ],
+      "antonyms": [
+        "fragility"
+      ],
+      "etymology": "源自拉丁文 re-（回彈）+ salire（跳躍），無論面對心理挫折或供應鏈衝擊都能迅速回穩的「韌性」。"
     },
     {
       "id": "col-027",
@@ -310,7 +650,22 @@
       "meaning": "清楚表達",
       "example": "Practice helped her articulate complex ideas with clarity.",
       "exampleZh": "練習幫助她清晰地表達複雜的想法。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "ar·tic·u·late",
+      "phoneticUk": "/ɑːˈtɪk.jə.leɪt/",
+      "definitionEn": "To express complex thoughts or feelings fluently, clearly, and effectively.",
+      "collocations": [
+        "articulate a vision",
+        "clearly articulate"
+      ],
+      "synonyms": [
+        "express",
+        "enunciate"
+      ],
+      "antonyms": [
+        "mumble"
+      ],
+      "etymology": "源自拉丁文 articulus（關節），把思緒像靈活關節般節節分明地說清楚，作動詞唸 /ɑːˈtɪk.jə.leɪt/。"
     },
     {
       "id": "col-028",
@@ -321,7 +676,23 @@
       "meaning": "務實的；實用的",
       "example": "We need a pragmatic timeline that fits our current budget.",
       "exampleZh": "我們需要一份符合目前預算的務實時程表。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "prag·mat·ic",
+      "phoneticUk": "/præɡˈmæt.ɪk/",
+      "definitionEn": "Dealing with problems sensibly and realistically based on practical considerations.",
+      "collocations": [
+        "pragmatic solution",
+        "pragmatic approach"
+      ],
+      "synonyms": [
+        "practical",
+        "realistic"
+      ],
+      "antonyms": [
+        "idealistic",
+        "impractical"
+      ],
+      "etymology": "源自希臘文 pragma（實際事務），強調不空談教條、依現實條件解決問題的「務實態度」。"
     },
     {
       "id": "col-029",
@@ -332,7 +703,22 @@
       "meaning": "執行；落實",
       "example": "The team will implement the new workflow next quarter.",
       "exampleZh": "團隊將在下一季落實新的工作流程。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "im·ple·ment",
+      "phoneticUk": "/ˈɪm.plɪ.ment/",
+      "definitionEn": "To put a decision, policy, or plan into actual effect.",
+      "collocations": [
+        "implement a policy",
+        "implement changes"
+      ],
+      "synonyms": [
+        "execute",
+        "carry out"
+      ],
+      "antonyms": [
+        "cancel"
+      ],
+      "etymology": "由 im-（使進入）+ plere（填滿完成，同 complete）構成，把紙上計畫真正落地執行即 implement。"
     },
     {
       "id": "col-030",
@@ -343,7 +729,19 @@
       "meaning": "善用；發揮槓桿效益",
       "example": "Small teams can leverage automation to scale their impact.",
       "exampleZh": "小型團隊可以善用自動化工具來擴大影響力。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "lev·er·age",
+      "phoneticUk": "/ˈliː.vər.ɪdʒ/",
+      "definitionEn": "To use an existing resource or strength to maximum strategic advantage.",
+      "collocations": [
+        "leverage technology",
+        "leverage strengths"
+      ],
+      "synonyms": [
+        "utilize",
+        "capitalize on"
+      ],
+      "etymology": "源自 lever（槓桿），英式常唸 /ˈliː.vər.ɪdʒ/，美式常唸 /ˈlev.ɚ.ɪdʒ/，指「以巧力發揮最大槓桿效益」。"
     },
     {
       "id": "col-031",
@@ -354,7 +752,22 @@
       "meaning": "變數；變項",
       "example": "Control each variable carefully during the lab trial.",
       "exampleZh": "在實驗過程中請仔細控制每一個變項。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "var·i·a·ble",
+      "phoneticUk": "/ˈveə.ri.ə.bəl/",
+      "definitionEn": "A factor, trait, or quantity that is liable to change in an experiment or equation.",
+      "collocations": [
+        "independent variable",
+        "control variable"
+      ],
+      "synonyms": [
+        "factor",
+        "parameter"
+      ],
+      "antonyms": [
+        "constant"
+      ],
+      "etymology": "由動詞 vary（變化）+ -able 構成，科學實驗必分 independent variable（自變項）與 dependent variable（依變項）。"
     },
     {
       "id": "col-032",
@@ -365,7 +778,19 @@
       "meaning": "相關性",
       "example": "Remember that correlation does not always prove causation.",
       "exampleZh": "請記得相關性並不一定代表因果關係。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "cor·re·la·tion",
+      "phoneticUk": "/ˌkɒr.əˈleɪ.ʃən/",
+      "definitionEn": "A mutual statistical relationship or connection between two or more things.",
+      "collocations": [
+        "strong correlation",
+        "positive correlation"
+      ],
+      "synonyms": [
+        "association",
+        "link"
+      ],
+      "etymology": "統計學黃金名言：Correlation does not imply causation（有相關性不等於有因果關係）！"
     },
     {
       "id": "col-033",
@@ -376,7 +801,19 @@
       "meaning": "樣本",
       "example": "A larger random sample improves survey accuracy.",
       "exampleZh": "較大的隨機樣本能提高調查準確度。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "sam·ple",
+      "phoneticUk": "/ˈsɑːm.pəl/",
+      "definitionEn": "A representative subset selected from a larger population for testing or analysis.",
+      "collocations": [
+        "random sample",
+        "sample size"
+      ],
+      "synonyms": [
+        "specimen",
+        "cross-section"
+      ],
+      "etymology": "源自古法文 essample（與 example 同源！），指從母體抽出來檢驗的代表性「樣本」。"
     },
     {
       "id": "col-034",
@@ -387,7 +824,22 @@
       "meaning": "偏差；標準差",
       "example": "Standard deviation measures how widely scores spread out.",
       "exampleZh": "標準差用來衡量分數分布的離散程度。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "de·vi·a·tion",
+      "phoneticUk": "/ˌdiː.viˈeɪ.ʃən/",
+      "definitionEn": "The amount by which a single measurement differs from a fixed standard or mean.",
+      "collocations": [
+        "standard deviation",
+        "minor deviation"
+      ],
+      "synonyms": [
+        "divergence",
+        "departure"
+      ],
+      "antonyms": [
+        "conformity"
+      ],
+      "etymology": "由 de-（偏離）+ via（道路）組成，「走偏離主幹道的距離」在統計學即為偏差／標準差（standard deviation）。"
     },
     {
       "id": "col-035",
@@ -398,7 +850,19 @@
       "meaning": "推論",
       "example": "Statistical inference lets us generalize from sample data.",
       "exampleZh": "統計推論讓我們能從樣本資料推估母體。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "in·fer·ence",
+      "phoneticUk": "/ˈɪn.fər.əns/",
+      "definitionEn": "A conclusion reached on the basis of evidence and logical reasoning.",
+      "collocations": [
+        "draw an inference",
+        "statistical inference"
+      ],
+      "synonyms": [
+        "deduction",
+        "conclusion"
+      ],
+      "etymology": "由動詞 infer（推斷）加上 -ence 構成，閱讀測驗與資料科學的核心思辨名詞。"
     },
     {
       "id": "col-036",
@@ -409,7 +873,22 @@
       "meaning": "量化的；定量的",
       "example": "The study combines interviews with quantitative metrics.",
       "exampleZh": "這項研究結合了訪談與量化指標。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "quan·ti·ta·tive",
+      "phoneticUk": "/ˈkwɒn.tɪ.tə.tɪv/",
+      "definitionEn": "Relating to, measuring, or measured by the numerical quantity of something.",
+      "collocations": [
+        "quantitative analysis",
+        "quantitative data"
+      ],
+      "synonyms": [
+        "numerical",
+        "measurable"
+      ],
+      "antonyms": [
+        "qualitative"
+      ],
+      "etymology": "源自 quantity（數量），用數據與統計模型進行的研究即「量化研究（quantitative research）」。"
     },
     {
       "id": "col-037",
@@ -420,7 +899,21 @@
       "meaning": "質性的；定性的",
       "example": "Qualitative feedback revealed why users left the page.",
       "exampleZh": "質性回饋揭示了使用者離開頁面的原因。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "qual·i·ta·tive",
+      "phoneticUk": "/ˈkwɒl.ɪ.tə.tɪv/",
+      "definitionEn": "Relating to the nature, depth, or quality of something rather than its numerical amount.",
+      "collocations": [
+        "qualitative interviews",
+        "qualitative study"
+      ],
+      "synonyms": [
+        "descriptive"
+      ],
+      "antonyms": [
+        "quantitative"
+      ],
+      "etymology": "源自 quality（性質、品質），透過深度訪談與田野觀察理解脈絡即「質性研究」。"
     },
     {
       "id": "col-038",
@@ -431,7 +924,23 @@
       "meaning": "異常值；反常現象",
       "example": "The monitoring system flagged a sudden traffic anomaly.",
       "exampleZh": "監控系統標記了一起突發的流量異常。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "a·nom·a·ly",
+      "phoneticUk": "/əˈnɒm.ə.li/",
+      "definitionEn": "Something that deviates noticeably from what is standard, normal, or expected.",
+      "collocations": [
+        "data anomaly",
+        "temperature anomaly"
+      ],
+      "synonyms": [
+        "aberration",
+        "outlier"
+      ],
+      "antonyms": [
+        "norm",
+        "regularity"
+      ],
+      "etymology": "由希臘文 an-（不）+ homalos（平坦規則）構成，圖表或實驗數據中突兀反常的點即「異常值」。"
     },
     {
       "id": "col-039",
@@ -442,7 +951,19 @@
       "meaning": "門檻；臨界值",
       "example": "Alerts trigger whenever latency exceeds the threshold.",
       "exampleZh": "每當延遲超過臨界值時就會觸發警報。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "thresh·old",
+      "phoneticUk": "/ˈθreʃ.həʊld/",
+      "definitionEn": "The level, point, or magnitude at which a new physiological or technical effect begins.",
+      "collocations": [
+        "pain threshold",
+        "safety threshold"
+      ],
+      "synonyms": [
+        "brink",
+        "limit"
+      ],
+      "etymology": "原指古農舍門口擋住穀物（thresh 脫粒穀物）不散落的「門檻木」，引申為觸發反應的臨界門檻值。"
     },
     {
       "id": "col-040",
@@ -453,7 +974,22 @@
       "meaning": "演算法的",
       "example": "Auditors examined the model for algorithmic fairness.",
       "exampleZh": "稽核人員檢視了該模型的演算法公平性。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "al·go·rith·mic",
+      "phoneticUk": "/ˌæl.ɡəˈrɪð.mɪk/",
+      "definitionEn": "Relating to or produced by step-by-step computational rules and automated models.",
+      "collocations": [
+        "algorithmic trading",
+        "algorithmic bias"
+      ],
+      "synonyms": [
+        "computational",
+        "automated"
+      ],
+      "antonyms": [
+        "manual"
+      ],
+      "etymology": "由 algorithm（演算法）+ -ic 構成形容詞，AI 倫理常探討 algorithmic bias（演算法偏誤）。"
     },
     {
       "id": "col-041",
@@ -464,7 +1000,19 @@
       "meaning": "認知",
       "example": "Sleep deprivation directly impairs human cognition.",
       "exampleZh": "睡眠不足會直接損害人類的認知功能。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "cog·ni·tion",
+      "phoneticUk": "/kɒɡˈnɪʃ.ən/",
+      "definitionEn": "The mental action or process of acquiring knowledge through thought, experience, and the senses.",
+      "collocations": [
+        "human cognition",
+        "social cognition"
+      ],
+      "synonyms": [
+        "perception",
+        "comprehension"
+      ],
+      "etymology": "字根 cogn- 代表「認識、知道」（同 recognize 認出），心理學探討大腦記憶與思考的學門即認知科學。"
     },
     {
       "id": "col-042",
@@ -475,7 +1023,19 @@
       "meaning": "知覺；觀感",
       "example": "Framing a question differently shifts public perception.",
       "exampleZh": "改變提問方式會影響大眾的觀感。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "per·cep·tion",
+      "phoneticUk": "/pəˈsep.ʃən/",
+      "definitionEn": "The way in which sensory information or an issue is regarded, understood, or interpreted.",
+      "collocations": [
+        "public perception",
+        "visual perception"
+      ],
+      "synonyms": [
+        "awareness",
+        "impression"
+      ],
+      "etymology": "源自動詞 perceive（察覺、理解），既指感官的「知覺」，也指大眾對事件的「觀感」。"
     },
     {
       "id": "col-043",
@@ -486,7 +1046,23 @@
       "meaning": "從眾；順從",
       "example": "Peer pressure often drives conformity in large groups.",
       "exampleZh": "同儕壓力常在大型群體中引發從眾行為。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "con·form·i·ty",
+      "phoneticUk": "/kənˈfɔː.mə.ti/",
+      "definitionEn": "Behavior that follows socially accepted conventions, standards, or group pressure.",
+      "collocations": [
+        "social conformity",
+        "in conformity with"
+      ],
+      "synonyms": [
+        "compliance",
+        "obedience"
+      ],
+      "antonyms": [
+        "rebellion",
+        "nonconformity"
+      ],
+      "etymology": "由 con-（共同一致）+ form（形狀模子）構成，把自己放進和群體相同的模子裡即「從眾、順從」。"
     },
     {
       "id": "col-044",
@@ -497,7 +1073,23 @@
       "meaning": "利他主義",
       "example": "Helping strangers without reward reflects genuine altruism.",
       "exampleZh": "不求回報地幫助陌生人展現了真正的利他精神。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "al·tru·ism",
+      "phoneticUk": "/ˈæl.tru.ɪ.zəm/",
+      "definitionEn": "Selfless concern and action for the well-being of others without expecting reward.",
+      "collocations": [
+        "pure altruism",
+        "reciprocal altruism"
+      ],
+      "synonyms": [
+        "selflessness",
+        "benevolence"
+      ],
+      "antonyms": [
+        "selfishness",
+        "egoism"
+      ],
+      "etymology": "源自法文 autrui / 拉丁文 alter（他人），凡事優先替「他人」著想的胸懷即「利他主義」。"
     },
     {
       "id": "col-045",
@@ -508,7 +1100,19 @@
       "meaning": "刻板印象",
       "example": "Cross-cultural dialogue helps dismantle a harmful stereotype.",
       "exampleZh": "跨文化對話有助於打破有害的刻板印象。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "ster·e·o·type",
+      "phoneticUk": "/ˈster.i.ə.taɪp/",
+      "definitionEn": "A widely held but oversimplified and fixed image or idea of a particular group.",
+      "collocations": [
+        "break a stereotype",
+        "gender stereotype"
+      ],
+      "synonyms": [
+        "cliche",
+        "generalization"
+      ],
+      "etymology": "原為印刷廠澆鑄固定不變的「鉛版印刷模」，社會學借喻套在特定群體上僵化不變的「刻板印象」！"
     },
     {
       "id": "col-046",
@@ -519,7 +1123,23 @@
       "meaning": "誘因；激勵措施",
       "example": "Tax rebates offer a strong incentive for clean transport.",
       "exampleZh": "退稅優惠為綠色交通提供了強大誘因。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "in·cen·tive",
+      "phoneticUk": "/ɪnˈsen.tɪv/",
+      "definitionEn": "A reward or benefit that motivates people to take a desired action.",
+      "collocations": [
+        "tax incentive",
+        "financial incentive"
+      ],
+      "synonyms": [
+        "motivation",
+        "inducement"
+      ],
+      "antonyms": [
+        "deterrent",
+        "disincentive"
+      ],
+      "etymology": "源自拉丁文 incinere（吹奏號角激勵士氣），經濟學常說 People respond to incentives（人們會對誘因做出反應）。"
     },
     {
       "id": "col-047",
@@ -530,7 +1150,23 @@
       "meaning": "疏離感",
       "example": "Urban planners design parks to reduce social alienation.",
       "exampleZh": "都市規劃師設計公園以減少社會疏離感。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "a·li·en·a·tion",
+      "phoneticUk": "/ˌeɪ.li.əˈneɪ.ʃən/",
+      "definitionEn": "A state of feeling isolated and disconnected from a group, work, or society.",
+      "collocations": [
+        "social alienation",
+        "sense of alienation"
+      ],
+      "synonyms": [
+        "estrangement",
+        "isolation"
+      ],
+      "antonyms": [
+        "belonging",
+        "integration"
+      ],
+      "etymology": "源自拉丁文 alienus（陌生的、異己的），形容人在現代社會中感到格格不入的「疏離感」。"
     },
     {
       "id": "col-048",
@@ -541,7 +1177,19 @@
       "meaning": "階層制度",
       "example": "Flat startups operate with less rigid hierarchy.",
       "exampleZh": "扁平化新創企業的階層制度較不僵化。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "hi·er·ar·chy",
+      "phoneticUk": "/ˈhaɪə.rɑː.ki/",
+      "definitionEn": "A system in which members or items are ranked one above another according to status or authority.",
+      "collocations": [
+        "corporate hierarchy",
+        "Maslow's hierarchy of needs"
+      ],
+      "synonyms": [
+        "pecking order",
+        "ranking"
+      ],
+      "etymology": "由希臘文 hieros（神聖）+ arche（統治）構成，心理學最著名的「馬斯洛需求層次」即 hierarchy of needs。"
     },
     {
       "id": "col-049",
@@ -552,7 +1200,19 @@
       "meaning": "意識形態",
       "example": "Historians examine how ideology shapes public debates.",
       "exampleZh": "歷史學家探討意識形態如何形塑公共辯論。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "i·de·ol·o·gy",
+      "phoneticUk": "/ˌaɪ.diˈɒl.ə.dʒi/",
+      "definitionEn": "A system of ideas and ideals, especially one that forms the basis of economic or political theory.",
+      "collocations": [
+        "political ideology",
+        "dominant ideology"
+      ],
+      "synonyms": [
+        "doctrine",
+        "worldview"
+      ],
+      "etymology": "由法國哲學家結合 idea（觀念）+ -ology（體系學說）所創，指成套的世界觀與「意識形態」。"
     },
     {
       "id": "col-050",
@@ -563,7 +1223,19 @@
       "meaning": "現象",
       "example": "Viral short videos have become a worldwide phenomenon.",
       "exampleZh": "爆紅短影音已成為一種全球現象。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "phe·nom·e·non",
+      "phoneticUk": "/fəˈnɒm.ɪ.nən/",
+      "definitionEn": "A fact, occurrence, or circumstance observed to exist, especially one studied scientifically.",
+      "collocations": [
+        "natural phenomenon",
+        "cultural phenomenon"
+      ],
+      "synonyms": [
+        "occurrence",
+        "marvel"
+      ],
+      "etymology": "源自希臘文 phainomenon（顯現出來的事物），特別注意單數是 phenomenon，複數是 phenomena！"
     },
     {
       "id": "col-051",
@@ -574,7 +1246,22 @@
       "meaning": "前提",
       "example": "A sound conclusion depends on a valid initial premise.",
       "exampleZh": "穩固的結論取決於正確的初始前提。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "prem·ise",
+      "phoneticUk": "/ˈprem.ɪs/",
+      "definitionEn": "A previous statement or proposition from which another conclusion is logically inferred.",
+      "collocations": [
+        "basic premise",
+        "flawed premise"
+      ],
+      "synonyms": [
+        "assumption",
+        "postulate"
+      ],
+      "antonyms": [
+        "conclusion"
+      ],
+      "etymology": "由拉丁文 prae-（在前面）+ mittere（送出）構成，在推論前「先擺在前面的假定」即邏輯「前提」。"
     },
     {
       "id": "col-052",
@@ -585,7 +1272,23 @@
       "meaning": "謬誤",
       "example": "Attacking the speaker instead of the idea is a fallacy.",
       "exampleZh": "攻擊發言者而非論點本身是一種邏輯謬誤。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "fal·la·cy",
+      "phoneticUk": "/ˈfæl.ə.si/",
+      "definitionEn": "A mistaken belief, especially one based on unsound or deceptive reasoning.",
+      "collocations": [
+        "logical fallacy",
+        "expose a fallacy"
+      ],
+      "synonyms": [
+        "misconception",
+        "delusion"
+      ],
+      "antonyms": [
+        "truth",
+        "validity"
+      ],
+      "etymology": "源自拉丁文 fallere（欺騙、使跌倒），看似合理其實推論有漏洞的說法就是「邏輯謬誤」。"
     },
     {
       "id": "col-053",
@@ -596,7 +1299,19 @@
       "meaning": "細微差別",
       "example": "Careful translation preserves every subtle nuance.",
       "exampleZh": "細心的翻譯能保留每一個細微差別。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "nu·ance",
+      "phoneticUk": "/ˈnjuː.ɑːns/",
+      "definitionEn": "A subtle difference in or shade of meaning, expression, or feeling.",
+      "collocations": [
+        "subtle nuance",
+        "cultural nuance"
+      ],
+      "synonyms": [
+        "shade",
+        "subtlety"
+      ],
+      "etymology": "源自法文 nuer（雲彩光影的漸層變化），用來形容語言或文化裡微妙細膩的「細微差別」。"
     },
     {
       "id": "col-054",
@@ -607,7 +1322,23 @@
       "meaning": "模稜兩可的；含糊的",
       "example": "Rewrite any ambiguous clause in the service contract.",
       "exampleZh": "請改寫服務合約中任何模稜兩可的條款。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "am·big·u·ous",
+      "phoneticUk": "/æmˈbɪɡ.ju.əs/",
+      "definitionEn": "Open to more than one interpretation and not having one obvious meaning.",
+      "collocations": [
+        "ambiguous wording",
+        "deliberately ambiguous"
+      ],
+      "synonyms": [
+        "vague",
+        "equivocal"
+      ],
+      "antonyms": [
+        "clear",
+        "unambiguous"
+      ],
+      "etymology": "字首 ambi- 代表「兩邊都可」（同 ambidextrous 左右開弓），一句話能往兩邊解釋就是「模稜兩可的」。"
     },
     {
       "id": "col-055",
@@ -618,7 +1349,23 @@
       "meaning": "反駁；駁斥",
       "example": "New fossils helped scientists refute the older theory.",
       "exampleZh": "新出土的化石幫助科學家反駁了舊理論。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "re·fute",
+      "phoneticUk": "/rɪˈfjuːt/",
+      "definitionEn": "To prove a statement, theory, or accusation to be wrong or false using evidence.",
+      "collocations": [
+        "refute a claim",
+        "refute an argument"
+      ],
+      "synonyms": [
+        "disprove",
+        "rebut"
+      ],
+      "antonyms": [
+        "confirm",
+        "substantiate"
+      ],
+      "etymology": "比單純「否認（deny）」更有力：refute 強調「拿出證據徹底駁倒」對方的論點！"
     },
     {
       "id": "col-056",
@@ -629,7 +1376,23 @@
       "meaning": "證實；提出佐證",
       "example": "Please substantiate every figure with primary sources.",
       "exampleZh": "請以一手資料佐證每一項數據。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "sub·stan·ti·ate",
+      "phoneticUk": "/səbˈstæn.ʃi.eɪt/",
+      "definitionEn": "To provide solid evidence to support or prove the truth of a claim.",
+      "collocations": [
+        "substantiate an allegation",
+        "substantiate with data"
+      ],
+      "synonyms": [
+        "corroborate",
+        "verify"
+      ],
+      "antonyms": [
+        "refute",
+        "disprove"
+      ],
+      "etymology": "與 substance（實質內容）同源，為空泛的主張「填入實質證據」即「證實、提出佐證」。"
     },
     {
       "id": "col-057",
@@ -640,7 +1403,23 @@
       "meaning": "簡潔的",
       "example": "Executive summaries should be accurate and concise.",
       "exampleZh": "高階摘要應該既準確又簡潔。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "con·cise",
+      "phoneticUk": "/kənˈsaɪs/",
+      "definitionEn": "Giving a lot of clear information in few words; brief but comprehensive.",
+      "collocations": [
+        "concise summary",
+        "clear and concise"
+      ],
+      "synonyms": [
+        "succinct",
+        "brief"
+      ],
+      "antonyms": [
+        "wordy",
+        "verbose"
+      ],
+      "etymology": "字根 cis- 意為「剪裁切斷」（同 scissors 剪刀），把冗言贅字乾淨剪掉就是「簡潔精練的」！"
     },
     {
       "id": "col-058",
@@ -651,7 +1430,23 @@
       "meaning": "嚴謹的",
       "example": "Peer review ensures rigorous academic standards.",
       "exampleZh": "同儕審查確保嚴謹的學術標準。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "rig·or·ous",
+      "phoneticUk": "/ˈrɪɡ.ər.əs/",
+      "definitionEn": "Extremely thorough, exhaustive, and strictly adhering to high standards.",
+      "collocations": [
+        "rigorous testing",
+        "rigorous methodology"
+      ],
+      "synonyms": [
+        "strict",
+        "thorough"
+      ],
+      "antonyms": [
+        "lax",
+        "careless"
+      ],
+      "etymology": "源自拉丁文 rigor（堅硬不妥協），學術界稱讚實驗設計滴水不漏最愛用 rigorous（英式名詞作 rigour）。"
     },
     {
       "id": "col-059",
@@ -662,7 +1457,19 @@
       "meaning": "含意；深遠影響",
       "example": "Consider the ethical implication of automated hiring.",
       "exampleZh": "請思考自動化招募背後的倫理影響。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "im·pli·ca·tion",
+      "phoneticUk": "/ˌɪm.plɪˈkeɪ.ʃən/",
+      "definitionEn": "A conclusion that can be drawn though not explicitly stated, or a likely future consequence.",
+      "collocations": [
+        "policy implication",
+        "far-reaching implications"
+      ],
+      "synonyms": [
+        "ramification",
+        "consequence"
+      ],
+      "etymology": "源自拉丁文 implicare（摺疊在裡面），指話語背後的「言外之意」或決策牽動出的「深遠影響」。"
     },
     {
       "id": "col-060",
@@ -673,7 +1480,19 @@
       "meaning": "論述；公共對話",
       "example": "Constructive discourse thrives when citizens listen first.",
       "exampleZh": "當公民願意先傾聽時，具建設性的公共對話才能蓬勃發展。",
-      "cefr": "C1"
+      "cefr": "C1",
+      "syllables": "dis·course",
+      "phoneticUk": "/ˈdɪs.kɔːs/",
+      "definitionEn": "Written or spoken communication and serious public debate on a social or academic subject.",
+      "collocations": [
+        "public discourse",
+        "academic discourse"
+      ],
+      "synonyms": [
+        "dialogue",
+        "discussion"
+      ],
+      "etymology": "源自拉丁文 discursus（來回奔走交流），在人文社科領域指圍繞特定議題展開的「公共論述與對話」。"
     },
     {
       "id": "col-061",

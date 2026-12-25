@@ -1,9 +1,93 @@
 /**
  * 瀏覽器原生語音辨識（Web Speech Recognition）口說跟讀模組
- * 支援單字與完整例句跟讀比對，不支援或無麥克風權限時回傳友善錯誤原因。
+ * 具備常見英文縮寫與數字正規化，並採用最長共同子序列（LCS）依語序比對相符度。
  */
 
 let activeRecognition = null;
+
+const CONTRACTION_MAP = {
+  "don't": ['do', 'not'],
+  "doesn't": ['does', 'not'],
+  "didn't": ['did', 'not'],
+  "won't": ['will', 'not'],
+  "can't": ['can', 'not'],
+  cannot: ['can', 'not'],
+  "shan't": ['shall', 'not'],
+  "isn't": ['is', 'not'],
+  "aren't": ['are', 'not'],
+  "wasn't": ['was', 'not'],
+  "weren't": ['were', 'not'],
+  "haven't": ['have', 'not'],
+  "hasn't": ['has', 'not'],
+  "hadn't": ['had', 'not'],
+  "wouldn't": ['would', 'not'],
+  "couldn't": ['could', 'not'],
+  "shouldn't": ['should', 'not'],
+  "mustn't": ['must', 'not'],
+  "i'm": ['i', 'am'],
+  "you're": ['you', 'are'],
+  "we're": ['we', 'are'],
+  "they're": ['they', 'are'],
+  "he's": ['he', 'is'],
+  "she's": ['she', 'is'],
+  "it's": ['it', 'is'],
+  "that's": ['that', 'is'],
+  "there's": ['there', 'is'],
+  "here's": ['here', 'is'],
+  "what's": ['what', 'is'],
+  "who's": ['who', 'is'],
+  "let's": ['let', 'us'],
+  "i've": ['i', 'have'],
+  "you've": ['you', 'have'],
+  "we've": ['we', 'have'],
+  "they've": ['they', 'have'],
+  "i'll": ['i', 'will'],
+  "you'll": ['you', 'will'],
+  "he'll": ['he', 'will'],
+  "she'll": ['she', 'will'],
+  "we'll": ['we', 'will'],
+  "they'll": ['they', 'will'],
+  "i'd": ['i', 'would'],
+  "you'd": ['you', 'would'],
+  "he'd": ['he', 'would'],
+  "she'd": ['she', 'would'],
+  "we'd": ['we', 'would'],
+  "they'd": ['they', 'would'],
+  gonna: ['going', 'to'],
+  wanna: ['want', 'to'],
+};
+
+const DIGIT_WORD_MAP = {
+  '0': 'zero',
+  '1': 'one',
+  '2': 'two',
+  '3': 'three',
+  '4': 'four',
+  '5': 'five',
+  '6': 'six',
+  '7': 'seven',
+  '8': 'eight',
+  '9': 'nine',
+  '10': 'ten',
+  '11': 'eleven',
+  '12': 'twelve',
+  '13': 'thirteen',
+  '14': 'fourteen',
+  '15': 'fifteen',
+  '16': 'sixteen',
+  '17': 'seventeen',
+  '18': 'eighteen',
+  '19': 'nineteen',
+  '20': 'twenty',
+  '30': 'thirty',
+  '40': 'forty',
+  '50': 'fifty',
+  '60': 'sixty',
+  '70': 'seventy',
+  '80': 'eighty',
+  '90': 'ninety',
+  '100': 'hundred',
+};
 
 function getSpeechRecognitionCtor() {
   if (typeof window === 'undefined') return null;
@@ -14,47 +98,104 @@ export function isSpeechRecognitionSupported() {
   return Boolean(getSpeechRecognitionCtor());
 }
 
-function normalizeWords(text) {
-  return String(text || '')
+function expandToken(rawToken) {
+  const cleaned = rawToken
     .toLowerCase()
-    .replace(/[^a-z0-9'\s-]/g, ' ')
+    .replace(/\u2019/g, "'")
+    .replace(/^[^a-z0-9']+|[^a-z0-9']+$/g, '');
+  if (!cleaned) return [];
+  if (CONTRACTION_MAP[cleaned]) return CONTRACTION_MAP[cleaned];
+  if (DIGIT_WORD_MAP[cleaned]) return [DIGIT_WORD_MAP[cleaned]];
+  // 連字號複合字拆成子詞以容許語音辨識分開輸出（如 well-known <-> well known）
+  if (cleaned.includes('-')) {
+    return cleaned
+      .split('-')
+      .map((part) => DIGIT_WORD_MAP[part] || part)
+      .filter(Boolean);
+  }
+  return [cleaned];
+}
+
+function tokenizeWithDisplayMap(text) {
+  const rawWords = String(text || '')
+    .trim()
     .split(/\s+/)
-    .map((w) => w.replace(/^'+|'+$/g, ''))
     .filter(Boolean);
+
+  const displayUnits = [];
+  const flatNorm = [];
+
+  for (const raw of rawWords) {
+    const strippedDisplay = raw.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, '') || raw;
+    const expanded = expandToken(raw);
+    if (expanded.length === 0) continue;
+    const indices = [];
+    for (const norm of expanded) {
+      indices.push(flatNorm.length);
+      flatNorm.push(norm);
+    }
+    displayUnits.push({ word: strippedDisplay, normIndices: indices });
+  }
+
+  return { displayUnits, flatNorm };
 }
 
 /**
- * 計算跟讀辨識文字與目標英文的逐字比對結果與準確度（0~100）
+ * 以最長共同子序列（LCS）比對目標句子與口說辨識語序，並懲罰過多無關贅字
  */
 function evaluateShadowingMatch(targetText, spokenText) {
-  const targetTokens = normalizeWords(targetText);
-  const spokenTokens = normalizeWords(spokenText);
+  const target = tokenizeWithDisplayMap(targetText);
+  const spoken = tokenizeWithDisplayMap(spokenText);
 
-  if (targetTokens.length === 0) {
+  const m = target.flatNorm.length;
+  const n = spoken.flatNorm.length;
+
+  if (m === 0) {
     return { score: 0, matchedCount: 0, totalCount: 0, tokens: [] };
   }
 
-  const remaining = new Map();
-  for (const w of spokenTokens) {
-    remaining.set(w, (remaining.get(w) || 0) + 1);
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i -= 1) {
+    for (let j = n - 1; j >= 0; j -= 1) {
+      if (target.flatNorm[i] === spoken.flatNorm[j]) {
+        dp[i][j] = 1 + dp[i + 1][j + 1];
+      } else {
+        dp[i][j] = Math.max(dp[i + 1][j], dp[i][j + 1]);
+      }
+    }
   }
 
-  let matchedCount = 0;
-  const tokens = targetTokens.map((word) => {
-    const count = remaining.get(word) || 0;
-    if (count > 0) {
-      remaining.set(word, count - 1);
-      matchedCount += 1;
-      return { word, matched: true };
+  const matchedTargetIndices = new Set();
+  let i = 0;
+  let j = 0;
+  while (i < m && j < n) {
+    if (target.flatNorm[i] === spoken.flatNorm[j]) {
+      matchedTargetIndices.add(i);
+      i += 1;
+      j += 1;
+    } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+      i += 1;
+    } else {
+      j += 1;
     }
-    return { word, matched: false };
+  }
+
+  let matchedUnits = 0;
+  const tokens = target.displayUnits.map((unit) => {
+    const matched = unit.normIndices.every((idx) => matchedTargetIndices.has(idx));
+    if (matched) matchedUnits += 1;
+    return { word: unit.word, matched };
   });
 
-  const score = Math.round((matchedCount / targetTokens.length) * 100);
+  const recallRatio = dp[0][0] / m;
+  const extraTokens = Math.max(0, n - (m + 1));
+  const penaltyRatio = Math.min(0.35, (extraTokens / Math.max(1, m)) * 0.25);
+  const score = Math.max(0, Math.min(100, Math.round((recallRatio - penaltyRatio) * 100)));
+
   return {
     score,
-    matchedCount,
-    totalCount: targetTokens.length,
+    matchedCount: matchedUnits,
+    totalCount: target.displayUnits.length,
     tokens,
   };
 }
@@ -83,7 +224,7 @@ export function startShadowingSession({
 }) {
   const Ctor = getSpeechRecognitionCtor();
   if (!Ctor) {
-    onError?.('此瀏覽器目前不支援語音辨識（建議使用 Chrome、Edge 或最新版 Safari）。');
+    onError?.('此瀏覽器目前不支援語音辨識（建議使用 Chrome、Edge 或 Safari）。');
     return { ok: false, reason: 'unsupported' };
   }
 
@@ -108,14 +249,13 @@ export function startShadowingSession({
     const altList = [];
     const results = event.results?.[0];
     if (results) {
-      for (let i = 0; i < results.length; i += 1) {
-        if (results[i]?.transcript) {
-          altList.push(results[i].transcript.trim());
+      for (let k = 0; k < results.length; k += 1) {
+        if (results[k]?.transcript) {
+          altList.push(results[k].transcript.trim());
         }
       }
     }
 
-    // 從多個辨識候選中取與目標最匹配的一筆，降低口音誤差
     let bestTranscript = altList[0] || '';
     let bestEval = evaluateShadowingMatch(targetText, bestTranscript);
     for (const candidate of altList.slice(1)) {

@@ -18,6 +18,7 @@ import {
   escapeHtml,
   getCefrBadgeHtml,
   renderShadowingResultHtml,
+  renderUnsupportedShadowingHintHtml,
 } from '../utils.js';
 
 let activeModalEl = null;
@@ -179,7 +180,7 @@ export function openWordDetailModal({
               </div>
               ${renderShadowingResultHtml(shadowResult)}
             `
-            : ''
+            : renderUnsupportedShadowingHintHtml()
         }
       </section>
 
