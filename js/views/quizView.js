@@ -1,4 +1,10 @@
-import { addMistake, getLevelMistakes } from '../storage.js';
+import { SRS_QUALITY } from '../srs.js';
+import {
+  addMistake,
+  getLevelMistakes,
+  recordSrsOutcome,
+  recordStudyActivity,
+} from '../storage.js';
 import { getRate, speakText } from '../speech.js';
 import {
   buildBlankedSentenceHtml,
@@ -85,6 +91,9 @@ export function mountQuizView(
   function recordOutcome(word, correct) {
     localState.answered = true;
     localState.isCorrect = correct;
+
+    recordSrsOutcome(levelMeta.id, word.id, correct ? SRS_QUALITY.GOOD : SRS_QUALITY.AGAIN);
+    recordStudyActivity(1);
 
     if (correct) {
       localState.correctCount += 1;

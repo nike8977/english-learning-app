@@ -1,3 +1,9 @@
+import {
+  SRS_QUALITY,
+  computeNextSrsState,
+  isSrsCardDue,
+} from './srs.js';
+
 const KEYS = {
   PROGRESS: 'engApp_v1_progress',
   MISTAKES: 'engApp_v1_mistakes',
@@ -6,6 +12,9 @@ const KEYS = {
   SAVED: 'engApp_v1_saved',
   RECENT: 'engApp_v1_recent',
   SCORES: 'engApp_v1_scores',
+  SRS: 'engApp_v1_srs',
+  ACTIVITY: 'engApp_v1_activity',
+  CUSTOM_WORDS: 'engApp_v1_custom_words',
 };
 
 function isPlainObject(value) {
@@ -162,10 +171,17 @@ export function getLevelSummary(levelId, totalWords = 0, validWordIds = null) {
 export function resetLevelData(levelId) {
   const progressAll = readJSON(KEYS.PROGRESS, {});
   const mistakesAll = readJSON(KEYS.MISTAKES, {});
+  const srsAll = readJSON(KEYS.SRS, {});
   delete progressAll[levelId];
   delete mistakesAll[levelId];
+  for (const key of Object.keys(srsAll)) {
+    if (key.startsWith(`${levelId}::`)) {
+      delete srsAll[key];
+    }
+  }
   writeJSON(KEYS.PROGRESS, progressAll);
   writeJSON(KEYS.MISTAKES, mistakesAll);
+  writeJSON(KEYS.SRS, srsAll);
 }
 
 export function getGrammarProgress() {
@@ -261,4 +277,303 @@ export function saveGameHighScore(gameKey, score) {
   all[gameKey] = best;
   writeJSON(KEYS.SCORES, all);
   return { best, isNewRecord: safeScore > prev };
+}
+
+/* =========================================================
+   上次學習紀錄（Continue Where You Left Off）
+   ========================================================= */
+export function getLastSession() {
+  const settings = readJSON(KEYS.SETTINGS, {});
+  if (!isPlainObject(settings.lastSession) || typeof settings.lastSession.levelId !== 'string') {
+    return null;
+  }
+  return { ...settings.lastSession };
+}
+
+export function setLastSession({ levelId, levelName, unit = 'ALL', mode = 'level' }) {
+  if (!levelId) return null;
+  const settings = readJSON(KEYS.SETTINGS, {});
+  settings.lastSession = {
+    levelId,
+    levelName: String(levelName || levelId),
+    unit: String(unit || 'ALL'),
+    mode: String(mode || 'level'),
+    updatedAt: new Date().toISOString(),
+  };
+  writeJSON(KEYS.SETTINGS, settings);
+  return settings.lastSession;
+}
+
+/* =========================================================
+   SRS 間隔重複卡片儲存（Spaced Repetition）
+   ========================================================= */
+function getAllSrsCards() {
+  const raw = readJSON(KEYS.SRS, {});
+  const clean = {};
+  for (const [key, val] of Object.entries(raw)) {
+    if (isPlainObject(val) && typeof val.dueAt === 'number') {
+      clean[key] = val;
+    }
+  }
+  return clean;
+}
+
+export function recordSrsOutcome(levelId, wordId, quality, nowMs = Date.now()) {
+  const key = `${levelId}::${wordId}`;
+  const all = getAllSrsCards();
+  const next = computeNextSrsState(all[key], quality, nowMs);
+  all[key] = next;
+  writeJSON(KEYS.SRS, all);
+
+  // 同步更新字卡熟練度標記，維持 SRS 與級別統計一致
+  if (quality <= SRS_QUALITY.AGAIN) {
+    setWordStatus(levelId, wordId, 'review');
+  } else if (next.reps >= 2 || quality === SRS_QUALITY.EASY) {
+    setWordStatus(levelId, wordId, 'mastered');
+  }
+
+  return next;
+}
+
+export function getDueSrsEntries(allEntries, nowMs = Date.now()) {
+  const srsMap = getAllSrsCards();
+  const due = [];
+
+  for (const entry of allEntries) {
+    const key = `${entry.levelMeta.id}::${entry.word.id}`;
+    const card = srsMap[key];
+    if (card && isSrsCardDue(card, nowMs)) {
+      due.push({ ...entry, srsCard: card, srsKey: key });
+    }
+  }
+
+  // 若尚未建立過 SRS 卡片，但已有「錯題本」或「需加強」標記，也一併納入待複習清單
+  const existingKeys = new Set(due.map((d) => d.srsKey));
+  const progressAll = readJSON(KEYS.PROGRESS, {});
+  const mistakesAll = readJSON(KEYS.MISTAKES, {});
+
+  for (const entry of allEntries) {
+    const lid = entry.levelMeta.id;
+    const wid = entry.word.id;
+    const key = `${lid}::${wid}`;
+    if (existingKeys.has(key) || srsMap[key]) continue;
+    const isMistake = isPlainObject(mistakesAll[lid]) && Boolean(mistakesAll[lid][wid]);
+    const isReview = isPlainObject(progressAll[lid]) && progressAll[lid][wid] === 'review';
+    if (isMistake || isReview) {
+      due.push({ ...entry, srsCard: null, srsKey: key });
+      existingKeys.add(key);
+    }
+  }
+
+  // 優先排最逾期與錯題次數較高者
+  due.sort((a, b) => (a.srsCard?.dueAt || 0) - (b.srsCard?.dueAt || 0));
+  return due;
+}
+
+/* =========================================================
+   每日目標與連續學習天數（Daily Goal & Streak）
+   ========================================================= */
+function formatLocalDateKey(date = new Date()) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function getActivityStats() {
+  const raw = readJSON(KEYS.ACTIVITY, {});
+  const dailyGoal = [5, 10, 20, 30].includes(Number(raw.dailyGoal))
+    ? Number(raw.dailyGoal)
+    : 10;
+  const dailyLog = isPlainObject(raw.dailyLog) ? raw.dailyLog : {};
+
+  const today = new Date();
+  const todayKey = formatLocalDateKey(today);
+  const todayCount = Math.max(0, Number(dailyLog[todayKey]) || 0);
+
+  // 計算連續學習天數（若今天還沒練但昨天有練，仍保留連續紀錄供今日續接）
+  let streak = 0;
+  const cursor = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  if (todayCount === 0) {
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  for (let i = 0; i < 3650; i += 1) {
+    const key = formatLocalDateKey(cursor);
+    if ((Number(dailyLog[key]) || 0) > 0) {
+      streak += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    } else {
+      break;
+    }
+  }
+
+  const bestStreak = Math.max(streak, Number(raw.bestStreak) || 0);
+  const activeDays = Object.values(dailyLog).filter((n) => (Number(n) || 0) > 0).length;
+
+  return {
+    todayKey,
+    todayCount,
+    dailyGoal,
+    todayGoalMet: todayCount >= dailyGoal,
+    streak,
+    bestStreak,
+    activeDays,
+  };
+}
+
+export function recordStudyActivity(amount = 1) {
+  const delta = Math.max(1, Number(amount) || 1);
+  const raw = readJSON(KEYS.ACTIVITY, {});
+  const dailyLog = isPlainObject(raw.dailyLog) ? { ...raw.dailyLog } : {};
+  const todayKey = formatLocalDateKey(new Date());
+  dailyLog[todayKey] = (Number(dailyLog[todayKey]) || 0) + delta;
+
+  const updated = {
+    dailyGoal: [5, 10, 20, 30].includes(Number(raw.dailyGoal)) ? Number(raw.dailyGoal) : 10,
+    dailyLog,
+    bestStreak: Number(raw.bestStreak) || 0,
+  };
+  writeJSON(KEYS.ACTIVITY, updated);
+
+  const stats = getActivityStats();
+  if (stats.streak > updated.bestStreak) {
+    updated.bestStreak = stats.streak;
+    writeJSON(KEYS.ACTIVITY, updated);
+  }
+  return stats;
+}
+
+export function setDailyGoal(goal) {
+  const normalized = [5, 10, 20, 30].includes(Number(goal)) ? Number(goal) : 10;
+  const raw = readJSON(KEYS.ACTIVITY, {});
+  const updated = {
+    dailyGoal: normalized,
+    dailyLog: isPlainObject(raw.dailyLog) ? raw.dailyLog : {},
+    bestStreak: Number(raw.bestStreak) || 0,
+  };
+  writeJSON(KEYS.ACTIVITY, updated);
+  return getActivityStats();
+}
+
+/* =========================================================
+   自訂單字本（Custom Deck：支援 CSV / JSON 匯入）
+   ========================================================= */
+export function getCustomWords() {
+  return readJSON(KEYS.CUSTOM_WORDS, []).filter(
+    (w) =>
+      isPlainObject(w) &&
+      typeof w.id === 'string' &&
+      typeof w.word === 'string' &&
+      w.word.trim() &&
+      typeof w.meaning === 'string' &&
+      w.meaning.trim()
+  );
+}
+
+export function addCustomWords(rawItems) {
+  const existing = getCustomWords();
+  const existingWords = new Set(existing.map((w) => w.word.toLowerCase()));
+  const validCefr = new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+  let added = 0;
+  let skipped = 0;
+
+  for (const item of rawItems) {
+    if (!isPlainObject(item)) {
+      skipped += 1;
+      continue;
+    }
+    const word = String(item.word || '').trim();
+    const meaning = String(item.meaning || '').trim();
+    if (!word || !meaning || existingWords.has(word.toLowerCase())) {
+      skipped += 1;
+      continue;
+    }
+
+    const pos = String(item.pos || 'n.').trim() || 'n.';
+    const unit = String(item.unit || '我的自訂單字').trim() || '我的自訂單字';
+    const rawPhonetic = String(item.phonetic || '').trim();
+    const phonetic = rawPhonetic
+      ? rawPhonetic.startsWith('/') && rawPhonetic.endsWith('/')
+        ? rawPhonetic
+        : `/${rawPhonetic.replace(/^\/|\/$/g, '')}/`
+      : `/${word.toLowerCase()}/`;
+    const example =
+      String(item.example || '').trim() || `I am practicing the word ${word} today.`;
+    const exampleZh =
+      String(item.exampleZh || '').trim() || `我今天正在練習單字「${meaning}」。`;
+    const rawCefr = String(item.cefr || 'B1').trim().toUpperCase();
+    const cefr = validCefr.has(rawCefr) ? rawCefr : 'B1';
+
+    existing.push({
+      id: `custom-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+      unit,
+      word,
+      phonetic,
+      pos,
+      meaning,
+      example,
+      exampleZh,
+      cefr,
+      ...(item.definitionEn ? { definitionEn: String(item.definitionEn).trim() } : {}),
+    });
+    existingWords.add(word.toLowerCase());
+    added += 1;
+  }
+
+  writeJSON(KEYS.CUSTOM_WORDS, existing);
+  return { added, skipped, total: existing.length };
+}
+
+export function deleteCustomWord(wordId) {
+  const next = getCustomWords().filter((w) => w.id !== wordId);
+  writeJSON(KEYS.CUSTOM_WORDS, next);
+  return next;
+}
+
+export function clearCustomWords() {
+  writeJSON(KEYS.CUSTOM_WORDS, []);
+  resetLevelData('custom');
+}
+
+/* =========================================================
+   進度備份與還原（Export / Import JSON）
+   ========================================================= */
+export function exportAllUserData() {
+  return {
+    app: 'le-xue-english',
+    schemaVersion: 2,
+    exportedAt: new Date().toISOString(),
+    data: {
+      progress: readJSON(KEYS.PROGRESS, {}),
+      mistakes: readJSON(KEYS.MISTAKES, {}),
+      settings: readJSON(KEYS.SETTINGS, {}),
+      grammar: readJSON(KEYS.GRAMMAR, {}),
+      saved: getSavedWords(),
+      recent: getRecentLookups(),
+      scores: readJSON(KEYS.SCORES, {}),
+      srs: getAllSrsCards(),
+      activity: readJSON(KEYS.ACTIVITY, {}),
+      customWords: getCustomWords(),
+    },
+  };
+}
+
+export function importAllUserData(parsedPayload) {
+  if (!isPlainObject(parsedPayload) || parsedPayload.app !== 'le-xue-english' || !isPlainObject(parsedPayload.data)) {
+    return { ok: false, error: '檔案格式不正確，請選擇由「樂學英文」匯出的 JSON 備份檔。' };
+  }
+
+  const d = parsedPayload.data;
+  if (isPlainObject(d.progress)) writeJSON(KEYS.PROGRESS, d.progress);
+  if (isPlainObject(d.mistakes)) writeJSON(KEYS.MISTAKES, d.mistakes);
+  if (isPlainObject(d.settings)) writeJSON(KEYS.SETTINGS, d.settings);
+  if (isPlainObject(d.grammar)) writeJSON(KEYS.GRAMMAR, d.grammar);
+  if (Array.isArray(d.saved)) writeJSON(KEYS.SAVED, d.saved);
+  if (Array.isArray(d.recent)) writeJSON(KEYS.RECENT, d.recent);
+  if (isPlainObject(d.scores)) writeJSON(KEYS.SCORES, d.scores);
+  if (isPlainObject(d.srs)) writeJSON(KEYS.SRS, d.srs);
+  if (isPlainObject(d.activity)) writeJSON(KEYS.ACTIVITY, d.activity);
+  if (Array.isArray(d.customWords)) writeJSON(KEYS.CUSTOM_WORDS, d.customWords);
+
+  return { ok: true };
 }

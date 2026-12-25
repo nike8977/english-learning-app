@@ -376,7 +376,7 @@ export function mountSearchView(
 
       <div class="section-header">
         <h2 id="search-result-count" class="section-title"></h2>
-        <span class="section-hint">點擊單字可開啟韋氏 × 劍橋雙頁籤詞典詳情</span>
+        <span class="section-hint">點擊單字可查看完整釋義、口說跟讀與同反義詞</span>
       </div>
 
       <div id="search-results-region"></div>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eng-app-pwa-v1';
+const CACHE_NAME = 'eng-app-pwa-v2';
 
 const PRECACHE_ASSETS = [
   './',
@@ -13,9 +13,12 @@ const PRECACHE_ASSETS = [
   './css/components.css',
   './js/app.js',
   './js/dataLoader.js',
+  './js/recognition.js',
   './js/speech.js',
+  './js/srs.js',
   './js/storage.js',
   './js/utils.js',
+  './js/views/dataManagerView.js',
   './js/views/flashcardView.js',
   './js/views/gamesView.js',
   './js/views/grammarView.js',
@@ -25,6 +28,7 @@ const PRECACHE_ASSETS = [
   './js/views/quizView.js',
   './js/views/savedView.js',
   './js/views/searchView.js',
+  './js/views/srsView.js',
   './js/views/wordDetailModal.js',
   './data/levels.json',
   './data/starter.json',

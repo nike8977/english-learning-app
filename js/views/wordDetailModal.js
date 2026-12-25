@@ -1,4 +1,9 @@
 import {
+  isSpeechRecognitionSupported,
+  startShadowingSession,
+  stopShadowingSession,
+} from '../recognition.js';
+import {
   addMistake,
   addRecentLookup,
   getLevelMistakes,
@@ -9,7 +14,11 @@ import {
   toggleSavedWord,
 } from '../storage.js';
 import { getRate, speakText } from '../speech.js';
-import { escapeHtml, getCefrBadgeHtml } from '../utils.js';
+import {
+  escapeHtml,
+  getCefrBadgeHtml,
+  renderShadowingResultHtml,
+} from '../utils.js';
 
 let activeModalEl = null;
 let activeEscHandler = null;
@@ -17,6 +26,7 @@ let activeCloseHook = null;
 let previouslyFocusedEl = null;
 
 export function closeWordDetailModal({ silent = false } = {}) {
+  stopShadowingSession();
   if (activeModalEl) {
     activeModalEl.remove();
     activeModalEl = null;
@@ -56,6 +66,9 @@ export function openWordDetailModal({
 
   let hasMutated = false;
   let activeTab = 'dictionary'; // 'dictionary' | 'thesaurus'
+  let hideExampleText = false;
+  let isListening = false;
+  let shadowResult = null;
 
   activeCloseHook = () => {
     if (hasMutated && typeof onCloseAfterChange === 'function') {
@@ -127,17 +140,47 @@ export function openWordDetailModal({
       </section>
 
       <section class="dict-section">
-        <h3 class="dict-section__title">💬 精選例句（Examples）</h3>
+        <div class="subpage-header" style="margin-bottom:0.25rem;">
+          <h3 class="dict-section__title">💬 精選例句與聽說練習</h3>
+          <button
+            type="button"
+            id="btn-modal-blind-ex"
+            class="pill-btn ${hideExampleText ? 'pill-btn--rate' : 'pill-btn--ghost'} mistake-remove-btn"
+          >
+            ${hideExampleText ? '👁️ 顯示字幕' : '🙈 盲聽例句'}
+          </button>
+        </div>
         <div class="dict-example-card">
           <div>
-            <p class="word-card__example-en" style="font-size:1.02rem;">${escapeHtml(word.example)}</p>
-            <p class="word-card__example-zh" style="font-size:0.92rem;">${escapeHtml(word.exampleZh)}</p>
+            ${
+              hideExampleText
+                ? '<p class="word-card__example-en" style="font-size:0.96rem; color:var(--color-text-subtle);">🎧 盲聽練習中：先點右側 UK／US 聽例句，再點「顯示字幕」核對</p>'
+                : `
+                  <p class="word-card__example-en" style="font-size:1.02rem;">${escapeHtml(word.example)}</p>
+                  <p class="word-card__example-zh" style="font-size:0.92rem;">${escapeHtml(word.exampleZh)}</p>
+                `
+            }
           </div>
           <div class="dict-example-audio">
             <button type="button" class="accent-mini-btn accent-btn--uk" data-speak="${escapeHtml(word.example)}" data-accent="UK" title="英式朗讀例句">UK 🔈</button>
             <button type="button" class="accent-mini-btn accent-btn--us" data-speak="${escapeHtml(word.example)}" data-accent="US" title="美式朗讀例句">US 🔈</button>
           </div>
         </div>
+        ${
+          isSpeechRecognitionSupported()
+            ? `
+              <div class="shadowing-bar" style="justify-content:flex-start; margin-top:0.25rem;">
+                <button type="button" id="btn-modal-shadow-word" class="pill-btn ${isListening ? 'pill-btn--rate' : 'pill-btn--ghost'} mistake-remove-btn">
+                  ${isListening ? '🎙️ 聆聽中…停止' : '🎤 跟讀單字'}
+                </button>
+                <button type="button" id="btn-modal-shadow-ex" class="pill-btn pill-btn--ghost mistake-remove-btn" ${isListening ? 'disabled' : ''}>
+                  🗣️ 跟讀整句例句
+                </button>
+              </div>
+              ${renderShadowingResultHtml(shadowResult)}
+            `
+            : ''
+        }
       </section>
 
       ${collocationsHtml}
@@ -187,7 +230,7 @@ export function openWordDetailModal({
       </section>
 
       <div class="etymology-box">
-        💡 點擊上方任何同義詞或反義詞，都會直接在全站雙語詞庫搜尋；若想查更多進階近義詞，可開啟下方 <strong>Merriam-Webster Thesaurus</strong>。
+        💡 點擊上方任何同義詞或反義詞，都會直接在全站雙語詞庫搜尋；若想延伸閱讀更多近義詞，可開啟下方外部參考詞典。
       </div>
     `;
 
@@ -217,7 +260,7 @@ export function openWordDetailModal({
             <h2 class="dict-entry-word">${escapeHtml(word.word)}</h2>
             ${
               word.syllables
-                ? `<span class="dict-syllables" title="韋氏音節拆解（Syllabification）">${escapeHtml(word.syllables)}</span>`
+                ? `<span class="dict-syllables" title="音節拆解（Syllabification）">${escapeHtml(word.syllables)}</span>`
                 : ''
             }
             <span class="pos-tag" style="font-size:0.9rem; padding:0.18rem 0.6rem;">${escapeHtml(word.pos)}</span>
@@ -298,6 +341,56 @@ export function openWordDetailModal({
       );
       onDataChanged?.();
       renderModalContent();
+    });
+
+    modalEl.querySelector('#btn-modal-blind-ex')?.addEventListener('click', () => {
+      hideExampleText = !hideExampleText;
+      renderModalContent();
+      if (hideExampleText) {
+        speakText(word.example, { accent: 'US' });
+      }
+    });
+
+    function runModalShadowing(targetText) {
+      if (isListening) {
+        stopShadowingSession();
+        isListening = false;
+        renderModalContent();
+        return;
+      }
+      shadowResult = null;
+      const res = startShadowingSession({
+        targetText,
+        lang: 'en-US',
+        onStart: () => {
+          isListening = true;
+          renderModalContent();
+        },
+        onResult: (evalRes) => {
+          isListening = false;
+          shadowResult = evalRes;
+          renderModalContent();
+        },
+        onError: (msg) => {
+          isListening = false;
+          shadowResult = { error: msg };
+          renderModalContent();
+        },
+        onEnd: () => {
+          if (isListening) {
+            isListening = false;
+            renderModalContent();
+          }
+        },
+      });
+      if (!res.ok) isListening = false;
+    }
+
+    modalEl.querySelector('#btn-modal-shadow-word')?.addEventListener('click', () => {
+      runModalShadowing(word.word);
+    });
+    modalEl.querySelector('#btn-modal-shadow-ex')?.addEventListener('click', () => {
+      runModalShadowing(word.example);
     });
 
     modalEl.querySelectorAll('[data-speak]').forEach((btn) => {

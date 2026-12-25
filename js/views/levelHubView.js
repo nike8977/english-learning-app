@@ -299,7 +299,7 @@ export function renderLevelHubView(
     <section aria-labelledby="words-heading">
       <div class="section-header">
         <h2 id="words-heading" class="section-title"></h2>
-        <span class="section-hint">點擊單字可開啟韋氏 × 劍橋詳情卡（音節、字源、同反義詞）</span>
+        <span class="section-hint">點擊單字可查看完整釋義、音節拆解、字源與口說跟讀</span>
       </div>
 
       <div class="search-box">

@@ -1,4 +1,9 @@
-import { getGrammarProgress, getLevelSummary, getSavedWords } from '../storage.js';
+import {
+  getActivityStats,
+  getDueSrsEntries,
+  getLastSession,
+  getLevelSummary,
+} from '../storage.js';
 import { speakText } from '../speech.js';
 import { escapeHtml, getCefrBadgeHtml } from '../utils.js';
 
@@ -18,62 +23,149 @@ export function renderHomeView(
     wotdOffset = 0,
     grammarLessons = [],
     onSelectLevel,
+    onContinueSession,
     onLockedClick,
     onOpenSearch,
-    onOpenGames,
-    onOpenGrammar,
-    onOpenSaved,
+    onOpenSrs,
+    onOpenManage,
+    onQuickPlacement,
     onNextWotd,
     onOpenWordDetail,
     onShowToast,
   }
 ) {
-  const enabledCount = levels.filter((lvl) => lvl.enabled).length;
   const totalWordsAll = Object.values(wordCounts).reduce((sum, n) => sum + (Number(n) || 0), 0);
   const grammarTotal = grammarLessons.length;
-  const grammarProgress = getGrammarProgress();
-  const grammarDone = grammarLessons.filter((l) => grammarProgress[l.id]?.completed).length;
+  const activity = getActivityStats();
+  const lastSession = getLastSession();
+  const dueEntries = getDueSrsEntries(allEntries);
+  const dueCount = dueEntries.length;
 
-  const validEntryKeys = new Set();
+  const dueCountByLevel = new Map();
+  for (const item of dueEntries) {
+    const lid = item.levelMeta.id;
+    dueCountByLevel.set(lid, (dueCountByLevel.get(lid) || 0) + 1);
+  }
+
   const validIdsByLevel = new Map();
   for (const entry of allEntries) {
     const lid = entry.levelMeta.id;
     const wid = entry.word.id;
-    validEntryKeys.add(`${lid}::${wid}`);
     if (!validIdsByLevel.has(lid)) {
       validIdsByLevel.set(lid, new Set());
     }
     validIdsByLevel.get(lid).add(wid);
   }
 
-  const savedCount =
-    validEntryKeys.size > 0
-      ? getSavedWords().filter((item) => validEntryKeys.has(`${item.levelId}::${item.wordId}`))
-          .length
-      : getSavedWords().length;
+  let hasAnyProgress = Boolean(lastSession) || activity.activeDays > 0;
+  if (!hasAnyProgress) {
+    for (const lvl of levels) {
+      const s = getLevelSummary(lvl.id, wordCounts[lvl.id] || 0, validIdsByLevel.get(lvl.id) || null);
+      if (s.mastered > 0 || s.review > 0 || s.mistakes > 0) {
+        hasAnyProgress = true;
+        break;
+      }
+    }
+  }
 
-  // 優先從具有完整劍橋釋義（英英定義＋搭配詞）的詞條中挑選每日一詞
+  const goalPct = Math.min(100, Math.round((activity.todayCount / activity.dailyGoal) * 100));
+
+  // 優先從具有完整釋義（英英定義＋搭配詞）的詞條中挑選每日一詞
   const richPool = allEntries.filter((e) => e.word.definitionEn);
   const wotdPool = richPool.length > 0 ? richPool : allEntries;
   const wotdEntry =
     wotdPool.length > 0 ? wotdPool[getDailySeedIndex(wotdPool.length, wotdOffset)] : null;
 
-  const eyebrowText =
-    enabledCount === levels.length
-      ? `韋氏 × 劍橋雙典學習・${enabledCount} 大層級・共 ${totalWordsAll} 字 ＋ ${grammarTotal} 堂文法課`
-      : `已開放 ${enabledCount} / ${levels.length} 個學習級別`;
+  const modeNameMap = {
+    level: '課程總覽',
+    flashcards: '單字卡',
+    quiz: '選擇填空',
+    mistakes: '錯題複習',
+  };
+
+  const primaryGuideHtml = hasAnyProgress
+    ? `
+      <section class="start-guide-card" aria-label="今日學習儀表板與下一步引導">
+        <div class="start-guide-card__top">
+          <div class="streak-strip">
+            <span class="streak-pill ${activity.streak > 0 ? 'is-lit' : ''}">🔥 連續 ${activity.streak} 天</span>
+            <span class="streak-goal-text">
+              今日目標：<strong>${activity.todayCount} / ${activity.dailyGoal} 字</strong>${activity.todayGoalMet ? ' ✅ 已達標' : ''}
+            </span>
+          </div>
+          <button type="button" id="btn-home-manage" class="pill-btn pill-btn--ghost mistake-remove-btn">
+            ⚙️ 目標／備份／匯入詞庫
+          </button>
+        </div>
+
+        <div class="progress-track" style="height:8px;">
+          <div class="progress-fill" style="width:${goalPct}%;"></div>
+        </div>
+
+        <div class="start-guide-actions">
+          ${
+            dueCount > 0
+              ? `
+                <button type="button" id="btn-home-srs" class="btn btn--primary">
+                  📅 開始今日待複習（${dueCount} 字）→
+                </button>
+              `
+              : `
+                <button type="button" id="btn-home-srs" class="btn btn--soft">
+                  📅 今日間隔複習（目前 0 字到期）
+                </button>
+              `
+          }
+          ${
+            lastSession && levels.some((l) => l.id === lastSession.levelId)
+              ? `
+                <button type="button" id="btn-continue-last" class="btn ${dueCount > 0 ? 'btn--soft' : 'btn--primary'}">
+                  ▶️ 繼續上次：${escapeHtml(lastSession.levelName)}・${escapeHtml(modeNameMap[lastSession.mode] || '學習')}
+                </button>
+              `
+              : `
+                <button type="button" id="btn-quick-placement" class="btn btn--soft">
+                  🎯 1 分鐘測驗定級
+                </button>
+              `
+          }
+        </div>
+      </section>
+    `
+    : `
+      <section class="start-guide-card" aria-label="新手第一步建議引導">
+        <div class="start-guide-card__top">
+          <div>
+            <h2 class="start-guide-card__title">👋 第一次來？選一個最輕鬆的第一步</h2>
+            <p class="section-hint">設定每日 10 字微目標，搭配間隔重複曲線，每天 3 分鐘穩穩累積詞彙。</p>
+          </div>
+          <button type="button" id="btn-home-manage" class="pill-btn pill-btn--ghost mistake-remove-btn">
+            ⚙️ 目標／匯入詞庫
+          </button>
+        </div>
+
+        <div class="start-guide-actions">
+          <button type="button" id="btn-starter-first" class="btn btn--primary">
+            🚀 新手起點：從「初入門」開始 →
+          </button>
+          <button type="button" id="btn-quick-placement" class="btn btn--soft">
+            🎯 不確定程度？1 分鐘快速定級
+          </button>
+        </div>
+      </section>
+    `;
 
   const wotdHtml = wotdEntry
     ? `
-      <section class="wotd-card" aria-label="每日一詞 Word of the Day">
+      <section class="wotd-card" aria-label="每日一詞">
         <div class="wotd-card__head">
           <div class="wotd-card__eyebrow">
-            <span>🌟 每日一詞・Word of the Day</span>
+            <span>🌟 每日精選單字</span>
             ${getCefrBadgeHtml(wotdEntry.word.cefr)}
             <span class="status-badge status-badge--info">${escapeHtml(wotdEntry.levelMeta.icon || '📘')} ${escapeHtml(wotdEntry.levelMeta.name)}</span>
           </div>
           <button type="button" id="btn-next-wotd" class="pill-btn pill-btn--ghost mistake-remove-btn">
-            🎲 換一個精選字
+            🎲 換一字
           </button>
         </div>
 
@@ -106,21 +198,44 @@ export function renderHomeView(
               <p class="word-card__example-en">${escapeHtml(wotdEntry.word.example)}</p>
               <p class="word-card__example-zh">${escapeHtml(wotdEntry.word.exampleZh)}</p>
             </div>
-            <button type="button" class="accent-mini-btn accent-btn--us" data-speak="${escapeHtml(wotdEntry.word.example)}" data-accent="US" aria-label="朗讀每日一詞例句">
+            <button type="button" class="accent-mini-btn accent-btn--us" data-speak="${escapeHtml(wotdEntry.word.example)}" data-accent="US" aria-label="朗讀每日精選例句">
               US 🔈
             </button>
           </div>
         </div>
 
         <div class="wotd-card__footer">
-          <span class="section-hint">點擊單字可查看完整搭配詞、同義詞與劍橋詞典連結</span>
+          <span class="section-hint">點擊單字可練口說跟讀、看字源與搭配詞</span>
           <button type="button" id="btn-wotd-detail" class="btn btn--soft" style="min-height:40px; padding:0.4rem 0.95rem;">
-            📖 看完整詞典詳情 →
+            📖 完整詞條與口說跟讀 →
           </button>
         </div>
       </section>
     `
     : '';
+
+  function buildDynamicLevelBadge(level, summary, levelDue) {
+    const pct = summary.total > 0 ? Math.round((summary.mastered / summary.total) * 100) : 0;
+    if (levelDue > 0) {
+      return `<span class="status-badge status-badge--review">📅 待複習 ${levelDue} 字</span>`;
+    }
+    if (summary.mistakes > 0) {
+      return `<span class="status-badge status-badge--danger">🔁 錯題 ${summary.mistakes} 題</span>`;
+    }
+    if (summary.total > 0 && summary.mastered >= summary.total) {
+      return '<span class="status-badge status-badge--open">🏆 已熟記 100%</span>';
+    }
+    if (summary.mastered > 0) {
+      return `<span class="status-badge status-badge--info">📈 進行中 ${pct}%</span>`;
+    }
+    if (level.id === 'starter' && !hasAnyProgress) {
+      return '<span class="status-badge status-badge--open">🌱 推薦新手</span>';
+    }
+    if (level.id === 'custom') {
+      return '<span class="status-badge status-badge--info">📥 個人詞庫</span>';
+    }
+    return '<span class="status-badge status-badge--neutral">尚未開始</span>';
+  }
 
   function buildLevelCardsHtml(list) {
     return list
@@ -132,6 +247,7 @@ export function renderHomeView(
           totalWords,
           validIdsByLevel.get(level.id) || null
         );
+        const levelDue = dueCountByLevel.get(level.id) || 0;
 
         if (isEnabled) {
           return `
@@ -143,7 +259,7 @@ export function renderHomeView(
               <div>
                 <div class="level-card__top">
                   <span class="level-card__icon" aria-hidden="true">${escapeHtml(level.icon || '📘')}</span>
-                  <span class="status-badge status-badge--open">已開放學習</span>
+                  ${buildDynamicLevelBadge(level, summary, levelDue)}
                 </div>
                 <div class="level-card__title-row">
                   <h3 class="level-card__name">${escapeHtml(level.name)}</h3>
@@ -154,11 +270,11 @@ export function renderHomeView(
 
               <div>
                 <div class="level-card__meta">
-                  <span>單字庫：${summary.total} 字</span>
+                  <span>共 ${summary.total} 字</span>
                   <span>•</span>
-                  <span>已熟記：${summary.mastered}</span>
+                  <span>已熟記 ${summary.mastered}</span>
                   <span>•</span>
-                  <span>錯題：${summary.mistakes}</span>
+                  <span>錯題 ${summary.mistakes}</span>
                 </div>
                 <div class="level-card__cta" style="margin-top: 0.7rem;">
                   <span>進入${escapeHtml(level.name)}課程</span>
@@ -204,10 +320,10 @@ export function renderHomeView(
 
   container.innerHTML = `
     <section class="hero-banner">
-      <span class="hero-banner__eyebrow">${escapeHtml(eyebrowText)}</span>
-      <h1 class="hero-banner__title">查詞典、玩拼字、背字卡、學文法，一站升級英文力</h1>
+      <span class="hero-banner__eyebrow">CEFR A1–C2・共 ${totalWordsAll} 字 ＋ ${grammarTotal} 堂文法課</span>
+      <h1 class="hero-banner__title">查單字、練聽說、靠間隔重複真正記住</h1>
       <p class="hero-banner__desc">
-        融合韋氏字典（音節拆解、字源故事、同反義詞、文字挑戰館）與劍橋詞典（CEFR A1–C2、UK／US 雙口音與繁中釋義），打造全方位學習工具。
+        結合 UK／US 雙口音朗讀、口說跟讀、字源記憶與遺忘曲線複習，手機加入主畫面即可隨時離線學習。
       </p>
 
       <form id="hero-search-form" class="hero-search-form" role="search">
@@ -223,58 +339,14 @@ export function renderHomeView(
       </form>
     </section>
 
+    ${primaryGuideHtml}
+
     ${wotdHtml}
-
-    <section class="quick-tools-grid" aria-label="快捷學習工具">
-      <button type="button" id="btn-home-search" class="quick-tool-card">
-        <div class="quick-tool-card__left">
-          <span class="quick-tool-card__icon" aria-hidden="true">🔍</span>
-          <div>
-            <div class="quick-tool-card__title">雙語詞典與同反義詞（${totalWordsAll} 字・A1–C2）</div>
-            <div class="quick-tool-card__desc">CEFR 篩選、UK／US 雙口音、音節與字源故事</div>
-          </div>
-        </div>
-        <span class="quick-tool-card__arrow" aria-hidden="true">→</span>
-      </button>
-
-      <button type="button" id="btn-home-games" class="quick-tool-card">
-        <div class="quick-tool-card__left">
-          <span class="quick-tool-card__icon" aria-hidden="true">🎮</span>
-          <div>
-            <div class="quick-tool-card__title">韋氏風格文字挑戰館（Games & Quizzes）</div>
-            <div class="quick-tool-card__desc">詞彙力測驗、聽音拼字王與觸控字母重組挑戰</div>
-          </div>
-        </div>
-        <span class="quick-tool-card__arrow" aria-hidden="true">→</span>
-      </button>
-
-      <button type="button" id="btn-home-grammar" class="quick-tool-card">
-        <div class="quick-tool-card__left">
-          <span class="quick-tool-card__icon" aria-hidden="true">📖</span>
-          <div>
-            <div class="quick-tool-card__title">文法教室：入門 → 進階（${grammarDone}/${grammarTotal} 課）</div>
-            <div class="quick-tool-card__desc">句型公式、真人例句朗讀、常見錯題與互動測驗</div>
-          </div>
-        </div>
-        <span class="quick-tool-card__arrow" aria-hidden="true">→</span>
-      </button>
-
-      <button type="button" id="btn-home-saved" class="quick-tool-card">
-        <div class="quick-tool-card__left">
-          <span class="quick-tool-card__icon" aria-hidden="true">🔖</span>
-          <div>
-            <div class="quick-tool-card__title">我的收藏單字本（已收藏 ${savedCount} 字）</div>
-            <div class="quick-tool-card__desc">集中複習個人標記的重點詞彙與搭配用法</div>
-          </div>
-        </div>
-        <span class="quick-tool-card__arrow" aria-hidden="true">→</span>
-      </button>
-    </section>
 
     <section aria-labelledby="levels-heading" style="margin-bottom: 1.85rem;">
       <div class="section-header">
         <h2 id="levels-heading" class="section-title">📚 分級升學線（初入門 → 大學）</h2>
-        <span class="section-hint">由淺入深累積核心字彙，各級進度與錯題本各自獨立</span>
+        <span class="section-hint">由淺入深累積核心字彙，各級進度與錯題各自獨立</span>
       </div>
       <div class="level-grid">
         ${academicCardsHtml}
@@ -287,7 +359,7 @@ export function renderHomeView(
           <section aria-labelledby="practical-levels-heading">
             <div class="section-header">
               <h2 id="practical-levels-heading" class="section-title">🚀 進階實戰線（旅遊・職場・檢定・精通）</h2>
-              <span class="section-hint">貼近出國旅遊、跨國商務、托福雅思與母語外媒閱讀</span>
+              <span class="section-hint">貼近出國旅遊、跨國商務、托福雅思與自訂詞庫學習</span>
             </div>
             <div class="level-grid level-grid--practical">
               ${practicalCardsHtml}
@@ -304,10 +376,15 @@ export function renderHomeView(
     onOpenSearch(q.trim());
   });
 
-  container.querySelector('#btn-home-search')?.addEventListener('click', () => onOpenSearch(''));
-  container.querySelector('#btn-home-games')?.addEventListener('click', onOpenGames);
-  container.querySelector('#btn-home-grammar')?.addEventListener('click', onOpenGrammar);
-  container.querySelector('#btn-home-saved')?.addEventListener('click', onOpenSaved);
+  container.querySelector('#btn-home-srs')?.addEventListener('click', onOpenSrs);
+  container.querySelector('#btn-home-manage')?.addEventListener('click', onOpenManage);
+  container.querySelector('#btn-quick-placement')?.addEventListener('click', onQuickPlacement);
+  container.querySelector('#btn-starter-first')?.addEventListener('click', () => {
+    onSelectLevel('starter');
+  });
+  container.querySelector('#btn-continue-last')?.addEventListener('click', () => {
+    if (lastSession) onContinueSession?.(lastSession);
+  });
   container.querySelector('#btn-next-wotd')?.addEventListener('click', onNextWotd);
 
   if (wotdEntry) {

@@ -1,6 +1,9 @@
+import { SRS_QUALITY } from '../srs.js';
 import {
   addMistake,
   getGameHighScores,
+  recordSrsOutcome,
+  recordStudyActivity,
   saveGameHighScore,
 } from '../storage.js';
 import { getRate, speakText } from '../speech.js';
@@ -24,7 +27,7 @@ function estimateCefrFromAccuracy(correct, total, levelScope) {
 
 export function mountGamesView(
   container,
-  { allEntries, levels, onBackHome, onShowToast }
+  { allEntries, levels, autoStartGame = null, onBackHome, onShowToast }
 ) {
   const localState = {
     phase: 'hub', // 'hub' | 'playing' | 'summary'
@@ -176,6 +179,13 @@ export function mountGamesView(
     localState.answered = true;
     localState.isCorrect = isCorrect;
 
+    recordSrsOutcome(
+      entry.levelMeta.id,
+      entry.word.id,
+      isCorrect ? SRS_QUALITY.GOOD : SRS_QUALITY.AGAIN
+    );
+    recordStudyActivity(1);
+
     if (isCorrect) {
       localState.correctCount += 1;
       localState.combo += 1;
@@ -234,15 +244,15 @@ export function mountGamesView(
       <div class="subpage-header">
         <div class="subpage-header__title-group">
           <button type="button" id="btn-games-home" class="pill-btn pill-btn--ghost">← 回首頁</button>
-          <h1 class="subpage-title">🎮 文字挑戰館（Games & Quizzes）</h1>
+          <h1 class="subpage-title">🎮 文字挑戰館</h1>
         </div>
       </div>
 
       <section class="hero-banner" style="margin-bottom: 1.25rem;">
-        <span class="hero-banner__eyebrow">靈感源自 Merriam-Webster Games & Quizzes</span>
+        <span class="hero-banner__eyebrow">互動詞彙測驗・聽音拼字・觸控組字</span>
         <h2 class="hero-banner__title">用連擊與互動遊戲把單字刻進長期記憶</h2>
         <p class="hero-banner__desc">
-          挑戰三款經典文字遊戲，記錄個人最高分；挑戰過程中答錯的單字也會自動收進該級別的錯題本。
+          挑戰三款經典文字遊戲，記錄個人最高分；答錯的單字會自動收進錯題本與今日間隔複習排程。
         </p>
       </section>
 
@@ -277,7 +287,7 @@ export function mountGamesView(
               <span class="mode-card__icon" aria-hidden="true">🎧</span>
               <span class="status-badge status-badge--info">最高分：${scores['spell-it'] || 0}</span>
             </div>
-            <h3 class="mode-card__title">韋氏拼字王（Spell It!）</h3>
+            <h3 class="mode-card__title">聽音拼字王（Spell It!）</h3>
             <p class="mode-card__desc">純聽 UK／US 發音拼出正確單字，支援音節與繁中提示，訓練聽音拼字力。</p>
           </div>
           <div class="mode-card__cta">
@@ -325,7 +335,7 @@ export function mountGamesView(
 
     const titleMap = {
       'vocab-test': '⚡ 詞彙力測驗',
-      'spell-it': '🎧 韋氏拼字王',
+      'spell-it': '🎧 聽音拼字王',
       scramble: '🧩 字母重組',
     };
 
@@ -817,7 +827,11 @@ export function mountGamesView(
 
   window.addEventListener('keydown', handleGameKeydown);
 
-  render();
+  if (autoStartGame && ['vocab-test', 'spell-it', 'scramble'].includes(autoStartGame)) {
+    startGame(autoStartGame);
+  } else {
+    render();
+  }
 
   return {
     refreshRateUI() {

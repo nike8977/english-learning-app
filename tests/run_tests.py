@@ -438,6 +438,7 @@ class TestCriticalRegressions(unittest.TestCase):
             "quizView.js",
             "mistakeView.js",
             "gamesView.js",
+            "srsView.js",
         ):
             text = (JS_DIR / "views" / view_name).read_text(encoding="utf-8")
             self.assertIn("refreshRateUI()", text, f"{view_name} missing refreshRateUI()")
@@ -508,6 +509,30 @@ class TestCriticalRegressions(unittest.TestCase):
 
         app_js = (JS_DIR / "app.js").read_text(encoding="utf-8")
         self.assertIn("navigator.serviceWorker.register('./sw.js'", app_js)
+
+    def test_srs_backup_shadowing_and_audio_resilience(self):
+        self.assertTrue((JS_DIR / "srs.js").exists())
+        self.assertTrue((JS_DIR / "recognition.js").exists())
+        self.assertTrue((JS_DIR / "views/srsView.js").exists())
+        self.assertTrue((JS_DIR / "views/dataManagerView.js").exists())
+
+        storage_js = (JS_DIR / "storage.js").read_text(encoding="utf-8")
+        for sym in ("exportAllUserData", "importAllUserData", "recordSrsOutcome", "getActivityStats", "addCustomWords"):
+            self.assertIn(sym, storage_js)
+
+        speech_js = (JS_DIR / "speech.js").read_text(encoding="utf-8")
+        self.assertIn("splitTextForOnlineTts", speech_js)
+        self.assertIn("onEngineFallback", speech_js)
+
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        self.assertIn('id="btn-footer-backup"', html)
+
+    def test_no_misleading_human_voice_copy(self):
+        files_to_check = [INDEX_HTML, ROOT / "README.md", *sorted(JS_DIR.rglob("*.js"))]
+        for fp in files_to_check:
+            text = fp.read_text(encoding="utf-8")
+            self.assertNotIn("真人例句", text, f"Found misleading copy in {fp.relative_to(ROOT)}")
+            self.assertNotIn("真人發音", text, f"Found misleading copy in {fp.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

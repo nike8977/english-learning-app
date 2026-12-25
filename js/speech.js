@@ -15,6 +15,47 @@ let voicesListenerBound = false;
 let playbackToken = 0; // 單調遞增序號，徹底防止連點發音時舊請求非同步回呼覆蓋新播放
 
 const rateListeners = new Set();
+const fallbackListeners = new Set();
+let lastFallbackNotifyAt = 0;
+
+function notifyEngineFallback(message) {
+  const now = Date.now();
+  // 避免短時間連點重複彈出多個退回提示
+  if (now - lastFallbackNotifyAt < 12000) return;
+  lastFallbackNotifyAt = now;
+  fallbackListeners.forEach((listener) => listener(message));
+}
+
+export function onEngineFallback(listener) {
+  fallbackListeners.add(listener);
+  return () => fallbackListeners.delete(listener);
+}
+
+/**
+ * 過長例句自動依標點或單字邊界分段，防止線上 TTS 端點超過字元上限造成截斷
+ */
+function splitTextForOnlineTts(text, maxLen = 135) {
+  const clean = String(text || '').trim();
+  if (clean.length <= maxLen) return [clean];
+
+  const chunks = [];
+  let remaining = clean;
+  while (remaining.length > maxLen) {
+    let splitAt = -1;
+    for (const sep of ['. ', '; ', ', ', '? ', '! ', ' ']) {
+      const idx = remaining.lastIndexOf(sep, maxLen);
+      if (idx >= Math.floor(maxLen * 0.45)) {
+        splitAt = idx + sep.length;
+        break;
+      }
+    }
+    if (splitAt <= 0) splitAt = maxLen;
+    chunks.push(remaining.slice(0, splitAt).trim());
+    remaining = remaining.slice(splitAt).trim();
+  }
+  if (remaining) chunks.push(remaining);
+  return chunks.filter(Boolean);
+}
 
 function isSpeechSupported() {
   return (
@@ -214,14 +255,18 @@ function applyAudioPlaybackRate(audio, rate) {
 function speakViaOnlineAudio(cleanText, rate, accent, token, options = {}, allowSystemFallback = true) {
   const audio = getSharedAudio();
   if (!audio) {
-    return allowSystemFallback
-      ? speakViaSystemSpeech(cleanText, rate, accent, token, options, false)
-      : { ok: false, reason: 'unsupported' };
+    if (allowSystemFallback) {
+      notifyEngineFallback('此裝置不支援線上音訊播放，已自動改用系統內建語音。');
+      return speakViaSystemSpeech(cleanText, rate, accent, token, options, false);
+    }
+    return { ok: false, reason: 'unsupported' };
   }
 
-  const urls = buildOnlineAudioUrls(cleanText, accent);
+  const chunks = splitTextForOnlineTts(cleanText, 135);
+  let chunkIndex = 0;
   let urlIndex = 0;
   let started = false;
+  let urls = buildOnlineAudioUrls(chunks[0], accent);
 
   audio.onerror = null;
   audio.onended = null;
@@ -233,27 +278,35 @@ function speakViaOnlineAudio(cleanText, rate, accent, token, options = {}, allow
     // ignore
   }
 
+  const fallbackToSystem = () => {
+    if (token !== playbackToken) return;
+    if (allowSystemFallback && isSpeechSupported()) {
+      notifyEngineFallback('線上發音目前受限或處於離線狀態，已自動切換為裝置系統語音。');
+      speakViaSystemSpeech(cleanText, rate, accent, token, options, false);
+    }
+  };
+
+  const playCurrentSource = () => {
+    if (token !== playbackToken) return;
+    audio.src = urls[urlIndex];
+    applyAudioPlaybackRate(audio, rate);
+    const p = audio.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(() => {
+        if (token !== playbackToken) return;
+        tryNextOrFallback();
+      });
+    }
+  };
+
   const tryNextOrFallback = () => {
     if (token !== playbackToken) return;
     urlIndex += 1;
     if (urlIndex < urls.length) {
-      audio.src = urls[urlIndex];
-      applyAudioPlaybackRate(audio, rate);
-      const retryPromise = audio.play();
-      if (retryPromise && typeof retryPromise.catch === 'function') {
-        retryPromise.catch(() => {
-          if (token !== playbackToken) return;
-          if (allowSystemFallback && isSpeechSupported()) {
-            speakViaSystemSpeech(cleanText, rate, accent, token, options, false);
-          }
-        });
-      }
+      playCurrentSource();
       return;
     }
-
-    if (allowSystemFallback && isSpeechSupported()) {
-      speakViaSystemSpeech(cleanText, rate, accent, token, options, false);
-    }
+    fallbackToSystem();
   };
 
   audio.onloadedmetadata = () => {
@@ -269,24 +322,23 @@ function speakViaOnlineAudio(cleanText, rate, accent, token, options = {}, allow
   audio.onerror = tryNextOrFallback;
   audio.onended = () => {
     if (token !== playbackToken) return;
+    chunkIndex += 1;
+    if (chunkIndex < chunks.length) {
+      urls = buildOnlineAudioUrls(chunks[chunkIndex], accent);
+      urlIndex = 0;
+      playCurrentSource();
+      return;
+    }
     if (typeof options.onEnd === 'function') options.onEnd();
   };
 
-  audio.src = urls[0];
-  applyAudioPlaybackRate(audio, rate);
-
   try {
-    const playPromise = audio.play();
-    if (playPromise && typeof playPromise.catch === 'function') {
-      playPromise.catch(() => {
-        if (token !== playbackToken) return;
-        tryNextOrFallback();
-      });
-    }
+    playCurrentSource();
     return { ok: true, engine: 'online', accent };
   } catch {
     if (token !== playbackToken) return { ok: false, reason: 'superseded' };
     if (allowSystemFallback && isSpeechSupported()) {
+      notifyEngineFallback('線上發音目前受限，已自動切換為裝置系統語音。');
       return speakViaSystemSpeech(cleanText, rate, accent, token, options, false);
     }
     return { ok: false, reason: 'error' };

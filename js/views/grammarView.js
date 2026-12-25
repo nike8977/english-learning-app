@@ -151,14 +151,26 @@ export function mountGrammarView(
             <p class="word-card__example-en">${escapeHtml(ex.en)}</p>
             <p class="word-card__example-zh">${escapeHtml(ex.zh)}</p>
           </div>
-          <button
-            type="button"
-            class="speak-icon-btn"
-            data-speak="${escapeHtml(ex.en)}"
-            aria-label="朗讀例句"
-          >
-            🔊
-          </button>
+          <div class="accent-btn-group">
+            <button
+              type="button"
+              class="accent-mini-btn accent-btn--uk"
+              data-speak="${escapeHtml(ex.en)}"
+              data-accent="UK"
+              aria-label="英式朗讀例句"
+            >
+              UK 🔊
+            </button>
+            <button
+              type="button"
+              class="accent-mini-btn accent-btn--us"
+              data-speak="${escapeHtml(ex.en)}"
+              data-accent="US"
+              aria-label="美式朗讀例句"
+            >
+              US 🔊
+            </button>
+          </div>
         </div>
       `
       )
@@ -253,7 +265,7 @@ export function mountGrammarView(
         </section>
 
         <section class="grammar-section-card">
-          <h2 class="grammar-section-card__title">🗣️ 精選例句（點擊喇叭朗讀）</h2>
+          <h2 class="grammar-section-card__title">🗣️ 精選例句（UK／US 雙口音語音朗讀）</h2>
           <div class="grammar-example-list">${examplesHtml}</div>
         </section>
 
@@ -298,7 +310,9 @@ export function mountGrammarView(
 
     container.querySelectorAll('[data-speak]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const res = speakText(btn.getAttribute('data-speak'));
+        const res = speakText(btn.getAttribute('data-speak'), {
+          accent: btn.getAttribute('data-accent') || 'US',
+        });
         if (!res.ok && res.reason === 'unsupported') {
           onShowToast('此瀏覽器不支援語音朗讀功能。');
         }

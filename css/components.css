@@ -96,56 +96,79 @@
   background: var(--color-danger-soft);
 }
 
-/* 首頁快捷功能卡（全站搜尋 / 文法教室） */
-.quick-tool-card {
+/* 首頁第一步主引導與每日目標儀表板 */
+.start-guide-card {
+  background: var(--color-surface);
+  border: 2px solid var(--color-primary-border);
+  border-radius: var(--radius-lg);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.start-guide-card__top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.9rem;
-  width: 100%;
-  text-align: left;
-  padding: 1.1rem 1.2rem;
-  border-radius: var(--radius-md);
-  background: var(--color-surface);
-  border: 2px solid var(--color-border);
-  box-shadow: var(--shadow-sm);
-  transition: transform var(--transition-fast), border-color var(--transition-fast);
+  flex-wrap: wrap;
+  gap: 0.65rem;
 }
 
-.quick-tool-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-primary);
-}
-
-.quick-tool-card__left {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  min-width: 0;
-}
-
-.quick-tool-card__icon {
-  font-size: 1.9rem;
-  line-height: 1;
-}
-
-.quick-tool-card__title {
+.start-guide-card__title {
   font-size: 1.08rem;
   font-weight: 800;
   color: var(--color-text);
   margin-bottom: 0.15rem;
 }
 
-.quick-tool-card__desc {
-  font-size: 0.86rem;
+.streak-strip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.streak-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.28rem 0.78rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.88rem;
+  font-weight: 800;
+  background: var(--color-surface-soft);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border-strong);
+}
+
+.streak-pill.is-lit {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-text);
+  border-color: rgba(245, 158, 11, 0.5);
+}
+
+.streak-goal-text {
+  font-size: 0.94rem;
   color: var(--color-text-muted);
 }
 
-.quick-tool-card__arrow {
-  font-weight: 800;
-  color: var(--color-primary-text);
-  font-size: 1.1rem;
-  flex-shrink: 0;
+.streak-goal-text strong {
+  color: var(--color-text);
+}
+
+.start-guide-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+}
+
+@media (min-width: 600px) {
+  .start-guide-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* 級別卡片 */
@@ -2528,4 +2551,178 @@
   flex-wrap: wrap;
   gap: 0.65rem;
   margin-top: 1.25rem;
+}
+
+/* =========================================================
+   SRS 間隔重複評分、口說跟讀結果與自訂單字匯入
+   ========================================================= */
+.srs-answer-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.srs-grade-label {
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  margin-top: 0.25rem;
+}
+
+.srs-grade-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+@media (min-width: 600px) {
+  .srs-grade-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.srs-grade-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 58px;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-surface-elevated);
+  color: var(--color-text);
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+}
+
+.srs-grade-btn:active {
+  transform: scale(0.97);
+}
+
+.srs-grade-btn strong {
+  font-size: 0.96rem;
+}
+
+.srs-grade-btn span {
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+.srs-grade-btn--again {
+  background: var(--color-danger-soft);
+  border-color: var(--color-danger);
+  color: var(--color-danger-text);
+}
+
+.srs-grade-btn--hard {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+.srs-grade-btn--good {
+  background: var(--color-primary-soft);
+  border-color: var(--color-primary);
+  color: var(--color-primary-text);
+}
+
+.srs-grade-btn--easy {
+  background: var(--color-success-soft);
+  border-color: var(--color-success);
+  color: var(--color-success-text);
+}
+
+.shadowing-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  width: 100%;
+}
+
+.shadowing-result {
+  width: 100%;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-tint);
+  border: 1px solid var(--color-border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.shadowing-result--error {
+  border-color: rgba(239, 68, 68, 0.45);
+  background: var(--color-danger-soft);
+  color: var(--color-danger-text);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.shadowing-result__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.shadowing-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.shadow-token {
+  padding: 0.1rem 0.42rem;
+  border-radius: 6px;
+}
+
+.shadow-token.is-hit {
+  background: var(--color-success-soft);
+  color: var(--color-success-text);
+}
+
+.shadow-token.is-miss {
+  background: var(--color-danger-soft);
+  color: var(--color-danger-text);
+  text-decoration: underline wavy;
+}
+
+.custom-import-textarea {
+  width: 100%;
+  min-height: 112px;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-surface-tint);
+  color: var(--color-text);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.custom-words-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.custom-word-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-tint);
+  border: 1px solid var(--color-border);
 }

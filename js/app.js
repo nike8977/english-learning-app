@@ -4,8 +4,23 @@ import {
   loadLevelData,
   loadLevels,
 } from './dataLoader.js';
-import { getRate, initSpeech, onRateChange, stopSpeech, toggleRate } from './speech.js';
-import { getTheme, resetLevelData, setTheme } from './storage.js';
+import { stopShadowingSession } from './recognition.js';
+import {
+  getRate,
+  initSpeech,
+  onEngineFallback,
+  onRateChange,
+  stopSpeech,
+  toggleRate,
+} from './speech.js';
+import {
+  getCustomWords,
+  getTheme,
+  resetLevelData,
+  setLastSession,
+  setTheme,
+} from './storage.js';
+import { mountDataManagerView } from './views/dataManagerView.js';
 import { mountFlashcardView } from './views/flashcardView.js';
 import { mountGamesView } from './views/gamesView.js';
 import { mountGrammarView } from './views/grammarView.js';
@@ -15,16 +30,29 @@ import { mountMistakeView } from './views/mistakeView.js';
 import { mountQuizView } from './views/quizView.js';
 import { mountSavedView } from './views/savedView.js';
 import { mountSearchView } from './views/searchView.js';
+import { mountSrsView } from './views/srsView.js';
 import { closeWordDetailModal, openWordDetailModal } from './views/wordDetailModal.js';
 
+const CUSTOM_LEVEL_META = {
+  id: 'custom',
+  name: '自訂單字本',
+  badge: 'Custom',
+  group: 'practical',
+  icon: '📝',
+  subtitle: '你匯入的多益、學測或個人筆記專屬單字清單',
+  enabled: true,
+};
+
 const state = {
-  route: 'home', // 'home' | 'level' | 'flashcards' | 'quiz' | 'mistakes' | 'search' | 'grammar' | 'games' | 'saved'
+  route: 'home', // 'home' | 'level' | 'flashcards' | 'quiz' | 'mistakes' | 'search' | 'grammar' | 'games' | 'saved' | 'srs' | 'manage'
   theme: getTheme(),
   levels: [],
   wordCounts: {},
+  baseSearchEntries: [],
   allSearchEntries: [],
   wotdOffset: 0,
   searchInitialQuery: '',
+  pendingAutoStartGame: null,
   grammarData: null,
   currentLevelId: null,
   currentLevelData: null,
@@ -42,6 +70,7 @@ const els = {
   btnNavGrammar: document.getElementById('btn-nav-grammar'),
   btnNavSaved: document.getElementById('btn-nav-saved'),
   btnBackHome: document.getElementById('btn-back-home'),
+  btnFooterBackup: document.getElementById('btn-footer-backup'),
   btnSpeechRate: document.getElementById('btn-speech-rate'),
   speechRateLabel: document.getElementById('speech-rate-label'),
   btnThemeToggle: document.getElementById('btn-theme-toggle'),
@@ -121,11 +150,32 @@ function updateHeaderNav() {
   els.btnNavSaved?.classList.toggle('is-nav-active', state.route === 'saved');
 }
 
+function rebuildCustomEntries() {
+  const customWords = getCustomWords();
+  state.wordCounts.custom = customWords.length;
+  const customEntries = customWords.map((word) => ({
+    levelMeta: CUSTOM_LEVEL_META,
+    word,
+  }));
+  state.allSearchEntries = [...state.baseSearchEntries, ...customEntries];
+}
+
+function getEffectiveLevels() {
+  const customCount = state.wordCounts.custom || 0;
+  return customCount > 0 ? [...state.levels, CUSTOM_LEVEL_META] : state.levels;
+}
+
 function navigateTo(route) {
   stopSpeech();
+  stopShadowingSession();
   state.route = route;
   renderCurrentView();
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function openGamesRoute(autoStartGame = null) {
+  state.pendingAutoStartGame = autoStartGame;
+  navigateTo('games');
 }
 
 function openSearchWithQuery(query = '') {
@@ -158,19 +208,25 @@ function renderCurrentView() {
 
   if (state.route === 'home') {
     renderHomeView(els.main, {
-      levels: state.levels,
+      levels: getEffectiveLevels(),
       wordCounts: state.wordCounts,
       allEntries: state.allSearchEntries,
       wotdOffset: state.wotdOffset,
       grammarLessons: state.grammarData?.lessons || [],
       onSelectLevel: openLevel,
+      onContinueSession: (session) => {
+        openLevel(session.levelId, {
+          initialUnit: session.unit || 'ALL',
+          initialMode: session.mode || 'level',
+        });
+      },
       onLockedClick: (name) => {
         showToast(`「${name}」級別目前規劃中，敬請期待！`);
       },
       onOpenSearch: (query) => openSearchWithQuery(query || ''),
-      onOpenGames: () => navigateTo('games'),
-      onOpenGrammar: () => navigateTo('grammar'),
-      onOpenSaved: () => navigateTo('saved'),
+      onOpenSrs: () => navigateTo('srs'),
+      onOpenManage: () => navigateTo('manage'),
+      onQuickPlacement: () => openGamesRoute('vocab-test'),
       onNextWotd: () => {
         state.wotdOffset += 1;
         renderCurrentView();
@@ -181,10 +237,34 @@ function renderCurrentView() {
     return;
   }
 
+  if (state.route === 'srs') {
+    activeViewController = mountSrsView(els.main, {
+      allEntries: state.allSearchEntries,
+      onBackHome: () => navigateTo('home'),
+      onOpenLevels: () => navigateTo('home'),
+      onShowToast: showToast,
+    });
+    return;
+  }
+
+  if (state.route === 'manage') {
+    activeViewController = mountDataManagerView(els.main, {
+      onBackHome: () => navigateTo('home'),
+      onDataReloaded: () => {
+        rebuildCustomEntries();
+        applyTheme(getTheme());
+        updateSpeechRateUI(getRate());
+      },
+      onOpenCustomLevel: () => openLevel('custom'),
+      onShowToast: showToast,
+    });
+    return;
+  }
+
   if (state.route === 'search') {
     activeViewController = mountSearchView(els.main, {
       allEntries: state.allSearchEntries,
-      levels: state.levels,
+      levels: getEffectiveLevels(),
       initialQuery: state.searchInitialQuery,
       onBackHome: () => navigateTo('home'),
       onOpenWordDetail: (levelMeta, word, refreshCb) =>
@@ -195,9 +275,12 @@ function renderCurrentView() {
   }
 
   if (state.route === 'games') {
+    const autoStartGame = state.pendingAutoStartGame;
+    state.pendingAutoStartGame = null;
     activeViewController = mountGamesView(els.main, {
       allEntries: state.allSearchEntries,
-      levels: state.levels,
+      levels: getEffectiveLevels(),
+      autoStartGame,
       onBackHome: () => navigateTo('home'),
       onShowToast: showToast,
     });
@@ -229,7 +312,7 @@ function renderCurrentView() {
     return;
   }
 
-  const levelMeta = state.levels.find((item) => item.id === state.currentLevelId);
+  const levelMeta = getEffectiveLevels().find((item) => item.id === state.currentLevelId);
   if (!levelMeta || !state.currentLevelData) {
     state.route = 'home';
     renderCurrentView();
@@ -244,6 +327,12 @@ function renderCurrentView() {
       searchQuery: state.hubSearchQuery,
       onSelectUnit: (unit) => {
         state.selectedUnit = unit;
+        setLastSession({
+          levelId: levelMeta.id,
+          levelName: levelMeta.name,
+          unit,
+          mode: 'level',
+        });
         renderCurrentView();
       },
       onSearchChange: (val) => {
@@ -251,12 +340,24 @@ function renderCurrentView() {
       },
       onOpenMode: (mode) => {
         if (mode === 'flashcards' || mode === 'quiz' || mode === 'mistakes') {
+          setLastSession({
+            levelId: levelMeta.id,
+            levelName: levelMeta.name,
+            unit: state.selectedUnit,
+            mode,
+          });
           navigateTo(mode);
         }
       },
       onOpenUnitMode: (unit, mode) => {
         state.selectedUnit = unit;
         if (mode === 'flashcards' || mode === 'quiz') {
+          setLastSession({
+            levelId: levelMeta.id,
+            levelName: levelMeta.name,
+            unit,
+            mode,
+          });
           navigateTo(mode);
         }
       },
@@ -307,7 +408,40 @@ function renderCurrentView() {
   }
 }
 
-async function openLevel(levelId) {
+async function openLevel(levelId, { initialUnit = 'ALL', initialMode = 'level' } = {}) {
+  if (levelId === 'custom') {
+    const customWords = getCustomWords();
+    if (customWords.length === 0) {
+      showToast('目前尚未匯入自訂單字，已為你開啟匯入頁面。');
+      navigateTo('manage');
+      return;
+    }
+    stopSpeech();
+    stopShadowingSession();
+    cleanupActiveView();
+    const units = [...new Set(customWords.map((w) => w.unit))];
+    state.currentLevelId = 'custom';
+    state.currentLevelData = {
+      level: 'custom',
+      title: '自訂單字本',
+      description: '你匯入的多益、學測或個人專屬字彙，完整支援單字卡、選擇填空、錯題本與 SRS 複習。',
+      words: customWords,
+      units,
+    };
+    state.selectedUnit = units.includes(initialUnit) ? initialUnit : 'ALL';
+    state.hubSearchQuery = '';
+    setLastSession({
+      levelId: 'custom',
+      levelName: CUSTOM_LEVEL_META.name,
+      unit: state.selectedUnit,
+      mode: initialMode,
+    });
+    state.route = ['flashcards', 'quiz', 'mistakes'].includes(initialMode) ? initialMode : 'level';
+    renderCurrentView();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return;
+  }
+
   const levelMeta = state.levels.find((item) => item.id === levelId);
   if (!levelMeta || !levelMeta.enabled) {
     showToast('此級別目前尚未開放，敬請期待！');
@@ -315,6 +449,7 @@ async function openLevel(levelId) {
   }
 
   stopSpeech();
+  stopShadowingSession();
   cleanupActiveView();
   els.main.innerHTML = `
     <div class="loading-state" role="status">
@@ -328,9 +463,15 @@ async function openLevel(levelId) {
     state.currentLevelId = levelId;
     state.currentLevelData = levelData;
     state.wordCounts[levelId] = levelData.words.length;
-    state.selectedUnit = 'ALL';
+    state.selectedUnit = levelData.units.includes(initialUnit) ? initialUnit : 'ALL';
     state.hubSearchQuery = '';
-    state.route = 'level';
+    setLastSession({
+      levelId,
+      levelName: levelMeta.name,
+      unit: state.selectedUnit,
+      mode: initialMode,
+    });
+    state.route = ['flashcards', 'quiz', 'mistakes'].includes(initialMode) ? initialMode : 'level';
     renderCurrentView();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   } catch (err) {
@@ -346,9 +487,10 @@ function bindGlobalControls() {
   els.btnHomeBrand.addEventListener('click', goHome);
   els.btnBackHome.addEventListener('click', goHome);
   els.btnNavSearch?.addEventListener('click', () => openSearchWithQuery(''));
-  els.btnNavGames?.addEventListener('click', () => navigateTo('games'));
+  els.btnNavGames?.addEventListener('click', () => openGamesRoute(null));
   els.btnNavGrammar?.addEventListener('click', () => navigateTo('grammar'));
   els.btnNavSaved?.addEventListener('click', () => navigateTo('saved'));
+  els.btnFooterBackup?.addEventListener('click', () => navigateTo('manage'));
 
   els.btnThemeToggle?.addEventListener('click', () => {
     const nextTheme = state.theme === 'dark' ? 'light' : 'dark';
@@ -365,6 +507,7 @@ function bindGlobalControls() {
   });
 
   onRateChange(updateSpeechRateUI);
+  onEngineFallback((msg) => showToast(msg));
 }
 
 async function bootstrap() {
@@ -388,7 +531,8 @@ async function bootstrap() {
         searchEntries.push({ levelMeta, word });
       }
     }
-    state.allSearchEntries = searchEntries;
+    state.baseSearchEntries = searchEntries;
+    rebuildCustomEntries();
 
     renderCurrentView();
   } catch (err) {

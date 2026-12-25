@@ -105,3 +105,31 @@ export function getStatusBadgeHtml(status, { showUnmarked = false } = {}) {
   }
   return showUnmarked ? '<span class="status-badge status-badge--neutral">未標記</span>' : '';
 }
+
+export function renderShadowingResultHtml(result) {
+  if (!result) return '';
+  if (result.error) {
+    return `<div class="shadowing-result shadowing-result--error" role="status">${escapeHtml(result.error)}</div>`;
+  }
+  const badgeClass =
+    result.score >= 85
+      ? 'status-badge--open'
+      : result.score >= 55
+        ? 'status-badge--review'
+        : 'status-badge--danger';
+  const tokensHtml = (result.tokens || [])
+    .map(
+      (t) =>
+        `<span class="shadow-token ${t.matched ? 'is-hit' : 'is-miss'}">${escapeHtml(t.word)}</span>`
+    )
+    .join(' ');
+  return `
+    <div class="shadowing-result" role="status" aria-live="polite">
+      <div class="shadowing-result__head">
+        <span class="status-badge ${badgeClass}">🎤 跟讀相符度 ${result.score}%</span>
+        <span class="section-hint">辨識結果：「${escapeHtml(result.transcript || '')}」</span>
+      </div>
+      <div class="shadowing-tokens">${tokensHtml}</div>
+    </div>
+  `;
+}

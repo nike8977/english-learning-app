@@ -1,9 +1,21 @@
-import { getLevelProgress, setWordStatus } from '../storage.js';
+import {
+  isSpeechRecognitionSupported,
+  startShadowingSession,
+  stopShadowingSession,
+} from '../recognition.js';
+import { SRS_QUALITY } from '../srs.js';
+import {
+  getLevelProgress,
+  recordSrsOutcome,
+  recordStudyActivity,
+  setWordStatus,
+} from '../storage.js';
 import { getRate, speakText } from '../speech.js';
 import {
   escapeHtml,
   getCefrBadgeHtml,
   getStatusBadgeHtml,
+  renderShadowingResultHtml,
   shuffleArray,
 } from '../utils.js';
 
@@ -19,9 +31,12 @@ export function mountFlashcardView(
     statusFilter: 'all', // 'all' | 'unmarked' | 'review' | 'mastered'
     shuffled: false,
     showFrontMeaning: true, // 預設正面直接顯示詞性與中文翻譯，可一鍵切換為自測隱藏
+    hideExampleText: false, // 盲聽模式：隱藏背面例句字幕，先聽音再揭曉
     deck: [],
     currentIndex: 0,
     isFlipped: false,
+    isListening: false,
+    shadowResult: null,
   };
 
   function getUnitWords() {
@@ -89,9 +104,47 @@ export function mountFlashcardView(
     if (localState.deck.length === 0) return;
     const nextIdx = localState.currentIndex + delta;
     if (nextIdx < 0 || nextIdx >= localState.deck.length) return;
+    stopShadowingSession();
+    localState.isListening = false;
+    localState.shadowResult = null;
     localState.currentIndex = nextIdx;
     localState.isFlipped = false;
     render();
+  }
+
+  function startFlashcardShadowing(targetText) {
+    if (localState.isListening) {
+      stopShadowingSession();
+      localState.isListening = false;
+      render();
+      return;
+    }
+    localState.shadowResult = null;
+    const res = startShadowingSession({
+      targetText,
+      lang: 'en-US',
+      onStart: () => {
+        localState.isListening = true;
+        render();
+      },
+      onResult: (evalRes) => {
+        localState.isListening = false;
+        localState.shadowResult = evalRes;
+        render();
+      },
+      onError: (msg) => {
+        localState.isListening = false;
+        localState.shadowResult = { error: msg };
+        render();
+      },
+      onEnd: () => {
+        if (localState.isListening) {
+          localState.isListening = false;
+          render();
+        }
+      },
+    });
+    if (!res.ok) localState.isListening = false;
   }
 
   function markCurrentWord(targetStatus) {
@@ -103,6 +156,13 @@ export function mountFlashcardView(
     const nextStatus = currentStatus === targetStatus ? null : targetStatus;
 
     setWordStatus(levelMeta.id, currentWord.id, nextStatus);
+    if (nextStatus === 'mastered') {
+      recordSrsOutcome(levelMeta.id, currentWord.id, SRS_QUALITY.GOOD);
+      recordStudyActivity(1);
+    } else if (nextStatus === 'review') {
+      recordSrsOutcome(levelMeta.id, currentWord.id, SRS_QUALITY.AGAIN);
+      recordStudyActivity(1);
+    }
 
     if (nextStatus === 'mastered') {
       onShowToast(`已將「${currentWord.word}」標記為已熟記`);
@@ -246,20 +306,70 @@ export function mountFlashcardView(
 
                   <div class="flashcard-example">
                     <div>
-                      <p class="flashcard-example__en">${escapeHtml(currentWord.example)}</p>
-                      <p class="flashcard-example__zh">${escapeHtml(currentWord.exampleZh)}</p>
+                      ${
+                        localState.hideExampleText
+                          ? '<p class="flashcard-example__en" style="color:var(--color-text-subtle);">🎧 盲聽模式：例句字幕已隱藏，點擊右側喇叭聆聽後再點「顯示字幕」</p>'
+                          : `
+                            <p class="flashcard-example__en">${escapeHtml(currentWord.example)}</p>
+                            <p class="flashcard-example__zh">${escapeHtml(currentWord.exampleZh)}</p>
+                          `
+                      }
                     </div>
+                    <div class="accent-btn-group">
+                      <button
+                        type="button"
+                        class="accent-mini-btn accent-btn--uk"
+                        data-speak-example="${escapeHtml(currentWord.example)}"
+                        data-accent="UK"
+                        aria-label="英式朗讀例句"
+                        title="英式朗讀例句"
+                      >
+                        UK 🔈
+                      </button>
+                      <button
+                        type="button"
+                        class="accent-mini-btn accent-btn--us"
+                        data-speak-example="${escapeHtml(currentWord.example)}"
+                        data-accent="US"
+                        aria-label="美式朗讀例句"
+                        title="美式朗讀例句"
+                      >
+                        US 🔈
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="shadowing-bar" data-no-flip>
                     <button
                       type="button"
-                      class="accent-mini-btn accent-btn--us"
-                      data-speak-example="${escapeHtml(currentWord.example)}"
-                      data-accent="US"
-                      aria-label="朗讀例句"
-                      title="朗讀例句"
+                      id="btn-toggle-blind-ex"
+                      class="pill-btn ${localState.hideExampleText ? 'pill-btn--rate' : 'pill-btn--ghost'} mistake-remove-btn"
                     >
-                      US 🔈
+                      ${localState.hideExampleText ? '👁️ 顯示例句字幕' : '🙈 盲聽例句'}
                     </button>
+                    ${
+                      isSpeechRecognitionSupported()
+                        ? `
+                          <button
+                            type="button"
+                            id="btn-fc-shadow-word"
+                            class="pill-btn ${localState.isListening ? 'pill-btn--rate' : 'pill-btn--ghost'} mistake-remove-btn"
+                          >
+                            ${localState.isListening ? '🎙️ 停止錄音' : '🎤 跟讀單字'}
+                          </button>
+                          <button
+                            type="button"
+                            id="btn-fc-shadow-ex"
+                            class="pill-btn pill-btn--ghost mistake-remove-btn"
+                            ${localState.isListening ? 'disabled' : ''}
+                          >
+                            🗣️ 跟讀例句
+                          </button>
+                        `
+                        : ''
+                    }
                   </div>
+                  ${renderShadowingResultHtml(localState.shadowResult)}
 
                   ${
                     Array.isArray(currentWord.collocations) && currentWord.collocations.length > 0
@@ -445,6 +555,27 @@ export function mountFlashcardView(
       });
     });
 
+    container.querySelector('#btn-toggle-blind-ex')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      localState.hideExampleText = !localState.hideExampleText;
+      render();
+      if (localState.hideExampleText && localState.deck[localState.currentIndex]) {
+        triggerSpeak(localState.deck[localState.currentIndex].example, 'US');
+      }
+    });
+
+    container.querySelector('#btn-fc-shadow-word')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const w = localState.deck[localState.currentIndex];
+      if (w) startFlashcardShadowing(w.word);
+    });
+
+    container.querySelector('#btn-fc-shadow-ex')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const w = localState.deck[localState.currentIndex];
+      if (w) startFlashcardShadowing(w.example);
+    });
+
     const cardEl = container.querySelector('#flashcard-card');
     if (cardEl) {
       let touchStartX = 0;
@@ -477,7 +608,10 @@ export function mountFlashcardView(
         { passive: true }
       );
 
-      cardEl.addEventListener('click', () => {
+      cardEl.addEventListener('click', (e) => {
+        if (e.target && e.target.closest('[data-no-flip], .shadowing-result')) {
+          return;
+        }
         if (swiped) {
           swiped = false;
           return;
@@ -544,6 +678,7 @@ export function mountFlashcardView(
       });
     },
     destroy() {
+      stopShadowingSession();
       window.removeEventListener('keydown', handleKeydown);
     },
   };
