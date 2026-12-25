@@ -1,0 +1,678 @@
+{
+  "title": "文法教室｜從入門到進階",
+  "description": "系統化整理 16 堂核心英文文法課，每課包含白話解說、句型公式、真人語音例句、常見錯誤對照與互動隨堂測驗。",
+  "tiers": ["入門", "基礎", "中級", "進階"],
+  "lessons": [
+    {
+      "id": "gram-01",
+      "tier": "入門",
+      "title": "Be 動詞（am / is / are）與基本句型",
+      "summary": "學會用 am / is / are 描述身分、狀態與位置，並掌握否定句與疑問句轉換。",
+      "explanation": [
+        "Be 動詞相當於中文的「是」或連結「主詞＋形容詞／地點」，會隨著主詞人稱變化。",
+        "搭配規則：I 配 am；he / she / it 與單數名詞配 is；you / we / they 與複數名詞配 are。",
+        "改否定句直接在 Be 動詞後加 not；改疑問句直接把 Be 動詞移到句首。"
+      ],
+      "formulas": [
+        { "label": "肯定句", "pattern": "主詞 + am / is / are + 名詞 / 形容詞 / 地點" },
+        { "label": "否定句", "pattern": "主詞 + am / is / are + not + ..." },
+        { "label": "疑問句", "pattern": "Am / Is / Are + 主詞 + ...?" }
+      ],
+      "examples": [
+        { "en": "I am a student in Taipei.", "zh": "我是一位在台北的學生。" },
+        { "en": "The weather is sunny and warm today.", "zh": "今天天氣晴朗又溫暖。" },
+        { "en": "Are they ready for the English class?", "zh": "他們準備好上英文課了嗎？" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He very happy today.",
+          "right": "He is very happy today.",
+          "tip": "英文形容詞前不可省略 Be 動詞，不能直接照中文「他很開心」漏掉 is。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "My sister and I ___ good at swimming.",
+          "options": ["am", "is", "are", "be"],
+          "answerIndex": 2,
+          "explanation": "主詞 My sister and I 為兩人（複數），因此 Be 動詞用 are。"
+        },
+        {
+          "question": "___ this your new backpack?",
+          "options": ["Am", "Is", "Are", "Do"],
+          "answerIndex": 1,
+          "explanation": "主詞 this 為單數指示代名詞，疑問句句首用 Is。"
+        }
+      ]
+    },
+    {
+      "id": "gram-02",
+      "tier": "入門",
+      "title": "名詞單複數與冠詞（a / an / the）",
+      "summary": "分辨可數與不可數名詞、a 與 an 的發音規則，以及定冠詞 the 的使用時機。",
+      "explanation": [
+        "a 與 an 用於「單數可數名詞」且首次提到；看的是『發音』而非拼字：母音音素開頭用 an（如 an apple、an hour）。",
+        "the 用於「雙方都知道的特定對象」、「前面已提過的名詞」或「獨一無二的事物（the sun）」。",
+        "不可數名詞（如 water、milk、advice）前面不能加 a / an，字尾也不能加 s。"
+      ],
+      "formulas": [
+        { "label": "不定冠詞", "pattern": "a + 子音開頭單數名詞 / an + 母音發音開頭單數名詞" },
+        { "label": "定冠詞", "pattern": "the + 特定名詞（單複數與不可數皆可）" },
+        { "label": "複數規則", "pattern": "一般 +s；s/x/ch/sh 結尾 +es；子音+y 去 y 加 ies" }
+      ],
+      "examples": [
+        { "en": "She eats an apple and a banana every morning.", "zh": "她每天早上吃一顆蘋果和一根香蕉。" },
+        { "en": "Please close the window near your desk.", "zh": "請關上你書桌旁的那扇窗戶。" },
+        { "en": "There are three boxes on the shelf.", "zh": "架子上有三個盒子。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I waited for a hour.",
+          "right": "I waited for an hour.",
+          "tip": "hour 的 h 不發音，第一個音是母音 /aʊ/，所以必須用 an。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "We saw ___ elephant at the zoo yesterday.",
+          "options": ["a", "an", "two", "many"],
+          "answerIndex": 1,
+          "explanation": "elephant 以母音音素 /ɛ/ 開頭且為單數，應使用 an。"
+        },
+        {
+          "question": "Look at ___ moon tonight. It is so bright!",
+          "options": ["a", "an", "the", "不填"],
+          "answerIndex": 2,
+          "explanation": "月亮為獨一無二的天體，前面固定加定冠詞 the。"
+        }
+      ]
+    },
+    {
+      "id": "gram-03",
+      "tier": "入門",
+      "title": "人稱代名詞（主格、受格與所有格）",
+      "summary": "搞懂 I / me / my 與 he / him / his 在句子中放的位置，不再寫反。",
+      "explanation": [
+        "主格（I, you, he, she, it, we, they）放在動詞前面當「動作的主角」。",
+        "受格（me, you, him, her, it, us, them）放在一般動詞或介系詞（to, for, with）後面當「接受動作的人」。",
+        "所有格（my, your, his, her, its, our, their）後面一定要接名詞，表示「某人的……」。"
+      ],
+      "formulas": [
+        { "label": "主格位置", "pattern": "主格（She）+ 動詞 + ..." },
+        { "label": "受格位置", "pattern": "動詞 / 介系詞（with / to）+ 受格（him / us）" },
+        { "label": "所有格", "pattern": "所有格（our / their）+ 名詞" }
+      ],
+      "examples": [
+        { "en": "She teaches us English every Tuesday.", "zh": "她每個星期二教我們英文。" },
+        { "en": "Please come with me to the library.", "zh": "請和我一起去圖書館。" },
+        { "en": "Their dog loves chasing its ball.", "zh": "他們的狗很喜歡追自己的球。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Give the book to he.",
+          "right": "Give the book to him.",
+          "tip": "介系詞 to 後面必須使用受格 him，不能用主格 he。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Mom bought a birthday cake for ___.",
+          "options": ["I", "me", "my", "mine"],
+          "answerIndex": 1,
+          "explanation": "介系詞 for 後方應接人稱代名詞受格 me。"
+        },
+        {
+          "question": "This is Tom. ___ favorite sport is soccer.",
+          "options": ["He", "Him", "His", "Hers"],
+          "answerIndex": 2,
+          "explanation": "後面有名詞 favorite sport，需使用男性所有格 His。"
+        }
+      ]
+    },
+    {
+      "id": "gram-04",
+      "tier": "入門",
+      "title": "現在簡單式與第三人稱單數",
+      "summary": "表達日常習慣、事實與真理，熟悉動詞加 s/es 以及助動詞 do / does 的用法。",
+      "explanation": [
+        "現在簡單式用來描述「經常發生的習慣（every day, usually）」或「客觀事實」。",
+        "當主詞是第三人稱單數（he, she, it 或單數人名）時，肯定句的一般動詞字尾要加 s 或 es（例如 goes, studies, watches）。",
+        "使用助動詞 do / does 形成疑問句或否定句後，後面的動詞一定要恢復成『原形』！"
+      ],
+      "formulas": [
+        { "label": "肯定句", "pattern": "I/You/We/They + 原形動詞 ｜ He/She/It + 動詞-s/es" },
+        { "label": "否定句", "pattern": "主詞 + don't / doesn't + 原形動詞" },
+        { "label": "疑問句", "pattern": "Do / Does + 主詞 + 原形動詞...?" }
+      ],
+      "examples": [
+        { "en": "My brother rides his bike to school every day.", "zh": "我哥哥每天騎腳踏車去學校。" },
+        { "en": "She does not drink coffee at night.", "zh": "她晚上不喝咖啡。" },
+        { "en": "Does it rain often in winter here?", "zh": "這裡冬天常下雨嗎？" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Does he likes apples?",
+          "right": "Does he like apples?",
+          "tip": "已經有助動詞 Does，後面的動詞必須改回原形 like，不可再加 s。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Emily ___ English for twenty minutes every evening.",
+          "options": ["study", "studies", "studying", "to study"],
+          "answerIndex": 1,
+          "explanation": "主詞 Emily 是第三人稱單數，every evening 表示習慣，子音+y 去 y 加 ies → studies。"
+        },
+        {
+          "question": "He doesn't ___ spicy food.",
+          "options": ["eats", "eating", "eat", "ate"],
+          "answerIndex": 2,
+          "explanation": "助動詞 doesn't 後面一律接原形動詞 eat。"
+        }
+      ]
+    },
+    {
+      "id": "gram-05",
+      "tier": "基礎",
+      "title": "現在進行式（am / is / are + V-ing）",
+      "summary": "描述「此時此刻正在發生」的動作，以及動詞加 ing 的拼字變化。",
+      "explanation": [
+        "現在進行式表示說話當下正在進行的動作，常搭配 now、right now、Look!、Listen!。",
+        "結構絕不能漏掉 Be 動詞（am / is / are），單獨只寫 V-ing 不能當句子的主要動詞。",
+        "拼字提醒：字尾不發音 e 要去 e 加 ing（write → writing）；短母音＋單子音常重複字尾加 ing（run → running, swim → swimming）。"
+      ],
+      "formulas": [
+        { "label": "肯定句", "pattern": "主詞 + am / is / are + V-ing" },
+        { "label": "否定句", "pattern": "主詞 + am / is / are + not + V-ing" },
+        { "label": "疑問句", "pattern": "Am / Is / Are + 主詞 + V-ing...?" }
+      ],
+      "examples": [
+        { "en": "Listen! A little bird is singing outside.", "zh": "聽！一隻小鳥正在外面唱歌。" },
+        { "en": "We are preparing for the science exam right now.", "zh": "我們現在正在準備自然科考試。" },
+        { "en": "Are you writing a message to your coach?", "zh": "你正在傳訊息給你的教練嗎？" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "They playing soccer in the park now.",
+          "right": "They are playing soccer in the park now.",
+          "tip": "進行式必須有 Be 動詞（are），不能只有主詞直接接 playing。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Look! The children ___ in the pool.",
+          "options": ["swim", "swims", "are swimming", "swam"],
+          "answerIndex": 2,
+          "explanation": "句首 Look! 提示動作正在發生，複數主詞用 are swimming。"
+        },
+        {
+          "question": "Please be quiet. My dad ___ on the phone.",
+          "options": ["talks", "is talking", "talked", "talking"],
+          "answerIndex": 1,
+          "explanation": "表示此刻正在講電話，主詞 My dad 為單數，選 is talking。"
+        }
+      ]
+    },
+    {
+      "id": "gram-06",
+      "tier": "基礎",
+      "title": "過去簡單式（規則與不規則動詞）",
+      "summary": "談論過去發生且已結束的事情，熟悉動詞過去式與 did 的搭配。",
+      "explanation": [
+        "過去簡單式常搭配明確的過去時間詞：yesterday、last night、two days ago、in 2020。",
+        "規則動詞字尾加 ed（walk → walked）；不規則動詞需熟記變化（go → went、eat → ate、buy → bought、see → saw）。",
+        "否定句與疑問句使用助動詞 did / didn't，且後面的動詞一律恢復『原形』！"
+      ],
+      "formulas": [
+        { "label": "肯定句", "pattern": "主詞 + 動詞過去式（V-ed / 不規則）" },
+        { "label": "否定句", "pattern": "主詞 + didn't + 原形動詞" },
+        { "label": "疑問句", "pattern": "Did + 主詞 + 原形動詞...?" }
+      ],
+      "examples": [
+        { "en": "Our class visited the art museum last Friday.", "zh": "我們班上週五參觀了美術館。" },
+        { "en": "She bought a yellow hat for her summer trip.", "zh": "她為夏季旅行買了一頂黃色帽子。" },
+        { "en": "Did you finish your homework yesterday?", "zh": "你昨天寫完回家作業了嗎？" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I didn't went to the party last night.",
+          "right": "I didn't go to the party last night.",
+          "tip": "助動詞 didn't 後面一定要接原形動詞 go，不能再用過去式 went。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "We ___ a funny movie together last weekend.",
+          "options": ["watch", "watches", "watched", "watching"],
+          "answerIndex": 2,
+          "explanation": "last weekend 為明確過去時間，使用過去式 watched。"
+        },
+        {
+          "question": "Where did you ___ that cute souvenir?",
+          "options": ["buy", "bought", "buying", "buys"],
+          "answerIndex": 0,
+          "explanation": "疑問句已有助動詞 did，動詞必須使用原形 buy。"
+        }
+      ]
+    },
+    {
+      "id": "gram-07",
+      "tier": "基礎",
+      "title": "未來式（will 與 be going to）",
+      "summary": "學會談論未來計畫、臨時決定與天氣預測，區分 will 與 be going to 的細微差異。",
+      "explanation": [
+        "will + 原形動詞：常用於「當下臨時決定（I'll help you!）」、「承諾」或「單純預測」。",
+        "be going to + 原形動詞：常用於「事先已經計畫好的事」或「有明顯跡象即將發生的事（烏雲密布要下雨了）」。",
+        "兩者後面都接『原形動詞』，且 will 的否定縮寫為 won't。"
+      ],
+      "formulas": [
+        { "label": "will 句型", "pattern": "主詞 + will / won't + 原形動詞" },
+        { "label": "計畫句型", "pattern": "主詞 + am / is / are + going to + 原形動詞" },
+        { "label": "疑問句", "pattern": "Will + 主詞 + V...? / Be + 主詞 + going to + V...?" }
+      ],
+      "examples": [
+        { "en": "Don't worry. I will help you carry the luggage.", "zh": "別擔心，我會幫你提行李。" },
+        { "en": "We are going to visit Grandma next Sunday.", "zh": "我們下週日計畫要去探望奶奶。" },
+        { "en": "Look at those dark clouds. It is going to rain.", "zh": "看那些烏雲，快要下雨了。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She will goes to Japan next month.",
+          "right": "She will go to Japan next month.",
+          "tip": "助動詞 will 後面不論主詞人稱一律接原形動詞 go。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "The team ___ launch the new project next Monday.",
+          "options": ["will", "is", "does", "was"],
+          "answerIndex": 0,
+          "explanation": "後方直接接原形動詞 launch 且時間為 next Monday，應選未來助動詞 will。"
+        },
+        {
+          "question": "Are you going to ___ the guitar concert tonight?",
+          "options": ["attending", "attended", "attend", "attends"],
+          "answerIndex": 2,
+          "explanation": "be going to 後面必須接原形動詞 attend。"
+        }
+      ]
+    },
+    {
+      "id": "gram-08",
+      "tier": "基礎",
+      "title": "形容詞與副詞的比較級與最高級",
+      "summary": "學會比較兩者（-er / more ... than）與三者以上（the -est / the most ...）。",
+      "explanation": [
+        "短音節字（1 音節及部分 2 音節）：比較級字尾加 er（faster, happier），最高級加 est 並常搭配 the（the fastest）。",
+        "長音節字（多為 2～3 音節以上，如 expensive, delicious）：前面加 more（比較級）或 the most（最高級），字尾不再加 er/est。",
+        "常見不規則變化：good / well → better → best；bad → worse → worst。"
+      ],
+      "formulas": [
+        { "label": "兩者比較", "pattern": "A + 動詞 + 比較級（-er / more + 詞）+ than + B" },
+        { "label": "三者以上", "pattern": "主詞 + 動詞 + the + 最高級（-est / most + 詞）+ (in / of 範圍)" },
+        { "label": "原級相等", "pattern": "as + 原級形容詞/副詞 + as" }
+      ],
+      "examples": [
+        { "en": "Taking the subway is faster than taking the bus.", "zh": "搭捷運比搭公車更快。" },
+        { "en": "This mango ice cream is more delicious than that one.", "zh": "這碗芒果冰比那碗更美味。" },
+        { "en": "Blue whales are the largest animals in the ocean.", "zh": "藍鯨是海洋中體型最大的動物。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "This bag is more cheaper than mine.",
+          "right": "This bag is cheaper than mine.",
+          "tip": "不可重複使用比較級！cheap 已經改成 cheaper，前面不能再加 more。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Mount Jade is ___ mountain in Taiwan.",
+          "options": ["high", "higher", "the highest", "more high"],
+          "answerIndex": 2,
+          "explanation": "範圍為 in Taiwan（三者以上比較），使用最高級 the highest。"
+        },
+        {
+          "question": "That leather coat is much ___ than this cotton jacket.",
+          "options": ["expensive", "more expensive", "most expensive", "expensiver"],
+          "answerIndex": 1,
+          "explanation": "句中有 than 表示兩者比較，多音節字 expensive 用 more expensive。"
+        }
+      ]
+    },
+    {
+      "id": "gram-09",
+      "tier": "中級",
+      "title": "現在完成式（have / has + p.p.）",
+      "summary": "連結「過去到現在」的經驗、持續狀態或剛完成的動作，掌握 since 與 for 的區別。",
+      "explanation": [
+        "現在完成式強調『過去發生的事對現在的影響』，包含三大用法：曾經的經驗（ever / never）、持續至今（since / for）、已經或尚未完成（already / yet）。",
+        "for + 一段時間（for three years）；since + 過去時間點（since 2022 / since last May）。",
+        "注意：句中若有明確的過去時間點（如 yesterday、last week），要改用過去簡單式，不可用現在完成式。"
+      ],
+      "formulas": [
+        { "label": "肯定句", "pattern": "主詞 + have / has + 過去分詞（p.p.）" },
+        { "label": "否定句", "pattern": "主詞 + haven't / hasn't + p.p." },
+        { "label": "持續時間", "pattern": "have/has + p.p. + for（一段時間）/ since（起始點）" }
+      ],
+      "examples": [
+        { "en": "She has lived in Tainan for five years.", "zh": "她已經在台南住了五年了。" },
+        { "en": "Have you ever visited the night market in Kaohsiung?", "zh": "你曾經去過高雄的夜市嗎？" },
+        { "en": "We have already finished the group report.", "zh": "我們已經完成這份分組報告了。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have seen that movie yesterday.",
+          "right": "I saw that movie yesterday.",
+          "tip": "yesterday 是已結束的明確過去時間點，必須使用過去簡單式 saw。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "My uncle has worked as a journalist ___ 2018.",
+          "options": ["for", "since", "during", "ago"],
+          "answerIndex": 1,
+          "explanation": "2018 是明確的起始時間點，現在完成式搭配 since。"
+        },
+        {
+          "question": "Has Amy ___ her science homework yet?",
+          "options": ["finish", "finishes", "finished", "finishing"],
+          "answerIndex": 2,
+          "explanation": "現在完成式結構為 Has + 主詞 + 過去分詞（p.p.），故選 finished。"
+        }
+      ]
+    },
+    {
+      "id": "gram-10",
+      "tier": "中級",
+      "title": "被動語態（be + p.p.）",
+      "summary": "當重點在於「承受動作的人事物」或不清楚執行者時，學會用 Be 動詞＋過去分詞表達。",
+      "explanation": [
+        "主動語態強調『誰做了什麼』；被動語態強調『什麼東西被怎麼處理』。",
+        "轉換口訣：把受詞搬到主詞位置，動詞改成「對應時態的 Be 動詞 + 過去分詞（p.p.）」，必要時用 by + 執行者補充。",
+        "不同時態只改變 Be 動詞：現在被動（is/are + p.p.）、過去被動（was/were + p.p.）、未來被動（will be + p.p.）。"
+      ],
+      "formulas": [
+        { "label": "現在被動", "pattern": "主詞 + am / is / are + p.p. (+ by ...)" },
+        { "label": "過去被動", "pattern": "主詞 + was / were + p.p. (+ by ...)" },
+        { "label": "助動詞被動", "pattern": "主詞 + will / can / must + be + p.p." }
+      ],
+      "examples": [
+        { "en": "English is spoken in many countries around the world.", "zh": "世界上許多國家都說英文。" },
+        { "en": "The new stadium was built two years ago.", "zh": "這座新體育場是兩年前興建的。" },
+        { "en": "Plastic bottles should be recycled properly.", "zh": "塑膠瓶應該被妥善回收。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The window broke by the strong wind.",
+          "right": "The window was broken by the strong wind.",
+          "tip": "窗戶是「被」強風吹破，需要完整被動結構 was broken。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "This famous novel ___ into twenty languages last year.",
+          "options": ["translated", "was translated", "is translating", "translates"],
+          "answerIndex": 1,
+          "explanation": "小說是「被翻譯」且時間為 last year，應使用過去被動 was translated。"
+        },
+        {
+          "question": "Your personal privacy must ___ online.",
+          "options": ["protect", "protected", "be protected", "protecting"],
+          "answerIndex": 2,
+          "explanation": "助動詞 must 後方接被動語態為 must be + p.p. → be protected。"
+        }
+      ]
+    },
+    {
+      "id": "gram-11",
+      "tier": "中級",
+      "title": "情態助動詞（can / should / must / might）",
+      "summary": "用助動詞精準表達能力、建議、義務與推測，並分辨 mustn't 與 don't have to。",
+      "explanation": [
+        "情態助動詞（can, could, may, might, should, must）後面一律接『原形動詞』，且不隨人稱加 s。",
+        "語氣強弱：might / may（或許可能）＜ should（應該、建議）＜ must（必須、強烈義務）。",
+        "超級常考陷阱：mustn't 表示「絕對禁止（不可以）」；don't have to 表示「不需要（不一定要）」，兩者意思完全不同！"
+      ],
+      "formulas": [
+        { "label": "基本結構", "pattern": "主詞 + can / should / must / might + 原形動詞" },
+        { "label": "禁止 vs 不必", "pattern": "mustn't（不可以） ≠ don't have to（不需要）" }
+      ],
+      "examples": [
+        { "en": "You should check the weather forecast before hiking.", "zh": "你爬山前應該先看一下天氣預報。" },
+        { "en": "Students must not use smartphones during the exam.", "zh": "學生在考試期間不可以（禁止）使用智慧型手機。" },
+        { "en": "You don't have to bring food; lunch is free.", "zh": "你不需要帶食物，午餐是免費的。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He must to finish the report today.",
+          "right": "He must finish the report today.",
+          "tip": "must 是情態助動詞，後面直接接原形動詞 finish，不可加 to。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Tomorrow is a holiday, so we ___ wake up early.",
+          "options": ["mustn't", "don't have to", "can't", "shouldn't to"],
+          "answerIndex": 1,
+          "explanation": "明天放假「不需要」早起，並非禁止，因此用 don't have to。"
+        },
+        {
+          "question": "Take an umbrella with you. It ___ rain later.",
+          "options": ["might", "must to", "is", "has"],
+          "answerIndex": 0,
+          "explanation": "表達「待會兒可能會下雨」的推測，使用情態助動詞 might。"
+        }
+      ]
+    },
+    {
+      "id": "gram-12",
+      "tier": "中級",
+      "title": "不定詞（to V）與動名詞（V-ing）",
+      "summary": "學會判斷動詞後面該接 to V 還是 V-ing，並認識 stop / remember 接不同形式的語意差別。",
+      "explanation": [
+        "常見固定接 to V 的動詞（多帶有「計畫、未來意向」）：want, decide, plan, hope, promise, agree。",
+        "常見固定接 V-ing 的動詞（多帶有「享受、持續、避免或已完成」）：enjoy, finish, practice, avoid, mind, keep。",
+        "介系詞（in, on, at, of, for, without）後面如果要放動詞，一律改成動名詞 V-ing！"
+      ],
+      "formulas": [
+        { "label": "接不定詞", "pattern": "want / decide / plan / hope + to + 原形動詞" },
+        { "label": "接動名詞", "pattern": "enjoy / finish / practice / avoid + V-ing" },
+        { "label": "介系詞後", "pattern": "介系詞（for / by / without / of）+ V-ing" }
+      ],
+      "examples": [
+        { "en": "She decided to join the volunteer team this summer.", "zh": "她決定今年夏天加入志工團隊。" },
+        { "en": "I enjoy practicing English with my friends.", "zh": "我喜歡和朋友一起練習英文。" },
+        { "en": "Thank you for helping me verify this article.", "zh": "謝謝你幫我查證這篇文章。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He is good at draw animals.",
+          "right": "He is good at drawing animals.",
+          "tip": "介系詞 at 後面的動詞必須轉為動名詞 drawing。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Please avoid ___ unverified rumors on social media.",
+          "options": ["share", "to share", "sharing", "shared"],
+          "answerIndex": 2,
+          "explanation": "動詞 avoid（避免）後面固定接動名詞 V-ing → sharing。"
+        },
+        {
+          "question": "They planned ___ a startup after graduation.",
+          "options": ["start", "to start", "starting", "started"],
+          "answerIndex": 1,
+          "explanation": "動詞 plan（計畫）後面固定接不定詞 to V → to start。"
+        }
+      ]
+    },
+    {
+      "id": "gram-13",
+      "tier": "進階",
+      "title": "關係子句（who / which / that / whose）",
+      "summary": "用關係代名詞把兩個短句合併成更精練流暢的長句，輕鬆讀懂高中與大學文章。",
+      "explanation": [
+        "關係子句就像一個「超長形容詞」，緊跟在先行詞（被修飾的名詞）後面補充說明。",
+        "先行詞是人用 who / that；是事物或動物用 which / that；表「某人的／某物的」所有格用 whose + 名詞。",
+        "逗點後的『非限定用法（補充說明專有名詞或唯一對象）』只能用 who / which，絕對不可用 that！"
+      ],
+      "formulas": [
+        { "label": "修飾人", "pattern": "名詞（人）+ who / that + 動詞 / 子句" },
+        { "label": "修飾事物", "pattern": "名詞（物）+ which / that + 動詞 / 子句" },
+        { "label": "所有格關代", "pattern": "名詞 + whose + 名詞 + 動詞" }
+      ],
+      "examples": [
+        { "en": "The journalist who wrote this report won a major award.", "zh": "撰寫這篇報導的記者贏得了一項大獎。" },
+        { "en": "Solar power is an energy source which reduces air pollution.", "zh": "太陽能是一種能減少空氣汙染的能源。" },
+        { "en": "I met a student whose dream is to design satellites.", "zh": "我認識了一位夢想是設計衛星的學生。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Taipei, that is the capital of Taiwan, has great public transit.",
+          "right": "Taipei, which is the capital of Taiwan, has great public transit.",
+          "tip": "逗點後的非限定關係子句不能使用 that，修飾城市須改用 which。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "We are looking for a mentor ___ can guide our research team.",
+          "options": ["which", "who", "whose", "where"],
+          "answerIndex": 1,
+          "explanation": "先行詞 a mentor 為「人」，且後方缺少主詞，應選關係代名詞 who。"
+        },
+        {
+          "question": "She read a paper ___ findings challenged the old paradigm.",
+          "options": ["who", "which", "whose", "that"],
+          "answerIndex": 2,
+          "explanation": "表「這篇論文的研究結果（its findings）」，後方緊接名詞 findings，選所有格 whose。"
+        }
+      ]
+    },
+    {
+      "id": "gram-14",
+      "tier": "進階",
+      "title": "條件句與假設語氣（If 第一、二、三類）",
+      "summary": "精準區分「可能成真的條件」、「與現在事實相反」以及「與過去事實相反」的假設句。",
+      "explanation": [
+        "第一類（真實可能）：If + 現在式，主句用 will + 原形動詞（注意：條件子句用現在式代替未來式！）。",
+        "第二類（與現在事實相反／想像）：If + 過去式（Be 動詞正式一律用 were），主句用 would / could + 原形動詞。",
+        "第三類（與過去事實相反／懊悔）：If + had + p.p.，主句用 would / could + have + p.p.。"
+      ],
+      "formulas": [
+        { "label": "可能條件", "pattern": "If + S + 現在式, S + will + 原形動詞" },
+        { "label": "現在假設", "pattern": "If + S + 過去式 (were), S + would / could + 原形動詞" },
+        { "label": "過去假設", "pattern": "If + S + had + p.p., S + would / could + have + p.p." }
+      ],
+      "examples": [
+        { "en": "If it rains tomorrow, we will hold the concert indoors.", "zh": "如果明天下雨，我們就會把音樂會改在室內舉辦。" },
+        { "en": "If I were you, I would verify the data before submitting.", "zh": "如果我是你，我會在提交前先查證資料。" },
+        { "en": "If they had left earlier, they would have caught the train.", "zh": "如果他們早點出發，就會趕上那班火車了。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If it will rain tomorrow, I will stay home.",
+          "right": "If it rains tomorrow, I will stay home.",
+          "tip": "表示條件的 If 子句中不可放 will，需用現在簡單式 rains 代替未來。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "If I ___ more free time now, I would learn to play the piano.",
+          "options": ["have", "had", "will have", "had had"],
+          "answerIndex": 1,
+          "explanation": "now 與主句 would learn 顯示為「與現在事實相反」的第二類假設，If 子句用過去式 had。"
+        },
+        {
+          "question": "If she had studied harder, she ___ the scholarship.",
+          "options": ["will win", "would win", "would have won", "wins"],
+          "answerIndex": 2,
+          "explanation": "If 子句為 had studied（與過去事實相反），主句搭配 would have + p.p. → would have won。"
+        }
+      ]
+    },
+    {
+      "id": "gram-15",
+      "tier": "進階",
+      "title": "分詞構句（V-ing / V-ed 開頭修飾）",
+      "summary": "學會將副詞子句濃縮成俐落的分詞構句，提升高中寫作與大學學術閱讀速度。",
+      "explanation": [
+        "當兩個子句的「主詞相同」時，可省略連接詞與副詞子句的主詞，將動詞改成分詞來精簡句子。",
+        "判斷口訣：看後方『主要子句的主詞』與分詞之間的關係——主動做該動作就用 V-ing；被動承受該動作就用 V-ed（過去分詞）。",
+        "否定分詞構句直接把 Not 放在最前面：Not knowing the answer, he asked the teacher."
+      ],
+      "formulas": [
+        { "label": "主動關係", "pattern": "V-ing ..., 主詞 + 動詞（主詞主動執行該動作）" },
+        { "label": "被動關係", "pattern": "V-ed (p.p.) ..., 主詞 + 動詞（主詞被動承受該動作）" },
+        { "label": "否定形式", "pattern": "Not + V-ing / V-ed ..., 主詞 + 動詞" }
+      ],
+      "examples": [
+        { "en": "Walking through the park, we saw a bright rainbow.", "zh": "走過公園時，我們看到了一道明亮的彩虹。" },
+        { "en": "Written in concise English, the abstract is easy to understand.", "zh": "這篇摘要以簡潔英文撰寫，因此很容易理解。" },
+        { "en": "Not knowing the local road, they checked the digital map.", "zh": "因為不熟悉當地道路，他們查看了數位地圖。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Seeing from space, the earth looks like a blue marble.",
+          "right": "Seen from space, the earth looks like a blue marble.",
+          "tip": "主詞 the earth 是「被從太空看見」，屬於被動關係，應使用過去分詞 Seen。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "___ by strong empirical data, the researcher's hypothesis gained wide support.",
+          "options": ["Supporting", "Supported", "Support", "To supporting"],
+          "answerIndex": 1,
+          "explanation": "主詞 hypothesis（假說）是「被實證資料支持」，被動關係選過去分詞 Supported。"
+        },
+        {
+          "question": "___ tired after the marathon, Leo drank plenty of water.",
+          "options": ["Feel", "Felt", "Feeling", "Be feeling"],
+          "answerIndex": 2,
+          "explanation": "主詞 Leo 主動「感到」疲累，主動關係選現在分詞 Feeling。"
+        }
+      ]
+    },
+    {
+      "id": "gram-16",
+      "tier": "進階",
+      "title": "名詞子句與否定詞倒裝句",
+      "summary": "掌握 that / whether / wh- 引導的名詞子句，以及學術寫作常見的否定副詞倒裝修辭。",
+      "explanation": [
+        "名詞子句可當整個句子的主詞或受詞；由 wh- 疑問詞引導的間接問句，內部必須保持『主詞＋動詞』的正常語序（不再倒裝）。",
+        "whether ... or not 表示「是否」，當主詞或接在介系詞後面時只能用 whether，不可用 if。",
+        "否定副詞（Never, Rarely, Seldom, Not only）移到句首強調時，後方主要子句須採『助動詞＋主詞＋動詞』倒裝語序。"
+      ],
+      "formulas": [
+        { "label": "間接問句", "pattern": "I wonder / Tell me + wh-詞 / whether + 主詞 + 動詞" },
+        { "label": "that 名詞子句", "pattern": "It is clear + that + 完整子句" },
+        { "label": "否定倒裝", "pattern": "Never / Rarely / Not only + 助動詞 + 主詞 + 原形動詞" }
+      ],
+      "examples": [
+        { "en": "Could you tell me where the nearest subway station is?", "zh": "請問你可以告訴我最近的捷運站在哪裡嗎？" },
+        { "en": "Whether the policy succeeds depends on public transparency.", "zh": "這項政策是否成功取決於公共透明度。" },
+        { "en": "Not only did the team meet the deadline, but they also exceeded the benchmark.", "zh": "團隊不僅如期達標，還超越了基準標竿。" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Do you know what time does the train arrive?",
+          "right": "Do you know what time the train arrives?",
+          "tip": "間接問句（名詞子句）裡不再用助動詞倒裝，要恢復正常語序 the train arrives。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Can you explain why ___ so quickly during that trial?",
+          "options": ["did the sample change", "the sample changed", "changed the sample", "does the sample change"],
+          "answerIndex": 1,
+          "explanation": "why 引導的名詞子句須使用正常語序「主詞 + 動詞」→ the sample changed。"
+        },
+        {
+          "question": "Never ___ such a coherent and rigorous presentation.",
+          "options": ["I have heard", "have I heard", "I heard", "did I heard"],
+          "answerIndex": 1,
+          "explanation": "否定副詞 Never 置於句首時須倒裝，將助動詞 have 移到主詞 I 前面 → have I heard。"
+        }
+      ]
+    }
+  ]
+}

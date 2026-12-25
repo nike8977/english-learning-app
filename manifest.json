@@ -1,0 +1,32 @@
+{
+  "name": "樂學英文｜分級單字與文法學習",
+  "short_name": "樂學英文",
+  "description": "韋氏 × 劍橋雙典學習 App：九大層級 990 單字、16 堂系統化文法課、UK/US 雙發音、單字卡、選擇填空、錯題本與文字挑戰館，支援離線學習。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

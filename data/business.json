@@ -1,0 +1,1450 @@
+{
+  "level": "business",
+  "title": "職場商務英文",
+  "description": "精選 60 個跨國職場、多益（TOEIC）、會議簡報、敏捷專案、談判簽約與財務治理高頻實戰單字（6 大單元）。",
+  "words": [
+    {
+      "id": "biz-001",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "briefing",
+      "syllables": "brief·ing",
+      "phonetic": "/ˈbrifɪŋ/",
+      "phoneticUk": "/ˈbriː.fɪŋ/",
+      "pos": "n.",
+      "meaning": "簡報會議；行前說明",
+      "definitionEn": "A short meeting to give key facts and instructions before a task or event.",
+      "collocations": [
+        "morning briefing",
+        "press briefing",
+        "project briefing"
+      ],
+      "synonyms": [
+        "update",
+        "overview"
+      ],
+      "etymology": "由 brief（簡短精要的）演變而來，指高效率同步重點資訊的簡報會。",
+      "example": "The product lead held a ten-minute morning briefing before launch.",
+      "exampleZh": "產品負責人在上線前主持了十分鐘的晨間簡報。"
+    },
+    {
+      "id": "biz-002",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "keynote",
+      "syllables": "key·note",
+      "phonetic": "/ˈkiˌnot/",
+      "phoneticUk": "/ˈkiː.nəʊt/",
+      "pos": "n.",
+      "meaning": "主題演講；核心基調",
+      "definitionEn": "The main featured speech at a conference that sets the central theme.",
+      "collocations": [
+        "keynote speech",
+        "keynote speaker"
+      ],
+      "synonyms": [
+        "main address"
+      ],
+      "etymology": "原為音樂術語「主音（決定整首曲子調性的音符）」，後指大會定調的核心專題演講！",
+      "example": "Her keynote speech inspired hundreds of young engineers.",
+      "exampleZh": "她的主題演講激勵了數百位年輕工程師。"
+    },
+    {
+      "id": "biz-003",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "handout",
+      "syllables": "hand·out",
+      "phonetic": "/ˈhændˌaʊt/",
+      "phoneticUk": "/ˈhænd.aʊt/",
+      "pos": "n.",
+      "meaning": "講義；書面資料",
+      "definitionEn": "A printed sheet of summary notes distributed to people at a talk or meeting.",
+      "collocations": [
+        "meeting handout",
+        "print a handout"
+      ],
+      "synonyms": [
+        "leaflet",
+        "notes"
+      ],
+      "etymology": "由 hand out（分發出去）合成的名詞，簡報或研討會發給聽眾的紙本摘要。",
+      "example": "Please take a summary handout from the table by the door.",
+      "exampleZh": "請從門旁桌上拿一份摘要講義。"
+    },
+    {
+      "id": "biz-004",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "brainstorm",
+      "syllables": "brain·storm",
+      "phonetic": "/ˈbrenˌstɔrm/",
+      "phoneticUk": "/ˈbreɪn.stɔːm/",
+      "pos": "v.",
+      "meaning": "腦力激盪；集思廣益",
+      "definitionEn": "To generate many creative ideas quickly as a group without judging them yet.",
+      "collocations": [
+        "brainstorm ideas",
+        "brainstorm session"
+      ],
+      "synonyms": [
+        "ideate"
+      ],
+      "etymology": "1940年代廣告大師 Alex Osborn 推廣此詞，比喻團隊用大腦風暴（brain + storm）攻克難題！",
+      "example": "Let us brainstorm fresh campaign ideas on the whiteboard.",
+      "exampleZh": "我們一起在白板上腦力激盪新的行銷點子吧。"
+    },
+    {
+      "id": "biz-005",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "C1",
+      "word": "quorum",
+      "syllables": "quo·rum",
+      "phonetic": "/ˈkwɔrəm/",
+      "phoneticUk": "/ˈkwɔː.rəm/",
+      "pos": "n.",
+      "meaning": "法定出席人數",
+      "definitionEn": "The minimum number of members required at a meeting for votes to be valid.",
+      "collocations": [
+        "reach a quorum",
+        "lack a quorum"
+      ],
+      "synonyms": [
+        "minimum attendance"
+      ],
+      "etymology": "源自拉丁文 quorum（其中之誰），源自英國昔日正式委任狀開頭用語，現指開會表決的最低門檻人數。",
+      "example": "Once twelve members joined online, the board reached a quorum.",
+      "exampleZh": "十二位成員上線後，董事會達到了法定出席人數。"
+    },
+    {
+      "id": "biz-006",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "moderator",
+      "syllables": "mod·er·a·tor",
+      "phonetic": "/ˈmɑdəˌretɚ/",
+      "phoneticUk": "/ˈmɒd.ər.eɪ.tər/",
+      "pos": "n.",
+      "meaning": "座談主持人；版主",
+      "definitionEn": "Someone who guides a panel discussion fairly and keeps speakers on time.",
+      "collocations": [
+        "panel moderator",
+        "forum moderator"
+      ],
+      "synonyms": [
+        "host",
+        "chairperson"
+      ],
+      "etymology": "源自拉丁文 moderare（調節、節制），負責掌控討論節奏與秩序的主持人。",
+      "example": "The moderator invited questions from both online and live audiences.",
+      "exampleZh": "主持人邀請了線上與現場觀眾共同提問。"
+    },
+    {
+      "id": "biz-007",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "takeaway",
+      "syllables": "take·a·way",
+      "phonetic": "/ˈtekəˌwe/",
+      "phoneticUk": "/ˈteɪk.ə.weɪ/",
+      "pos": "n.",
+      "meaning": "核心收穫；重點結論",
+      "definitionEn": "The most important fact, lesson, or action point to remember from a meeting.",
+      "collocations": [
+        "key takeaway",
+        "main takeaway"
+      ],
+      "synonyms": [
+        "lesson",
+        "insight"
+      ],
+      "etymology": "美式商務簡報結尾最常用 Key Takeaways 來總結「大家離開會議室要帶走的重點」。",
+      "example": "Our main takeaway from user interviews is to simplify onboarding.",
+      "exampleZh": "我們從用戶訪談得到的核心收穫是要簡化新手引導。"
+    },
+    {
+      "id": "biz-008",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "deliverable",
+      "syllables": "de·liv·er·a·ble",
+      "phonetic": "/dɪˈlɪvərəbəl/",
+      "phoneticUk": "/dɪˈlɪv.ər.ə.bəl/",
+      "pos": "n.",
+      "meaning": "交付成果；產出項目",
+      "definitionEn": "A concrete product, report, or result that a team promises to complete.",
+      "collocations": [
+        "key deliverable",
+        "project deliverable",
+        "meet deliverables"
+      ],
+      "synonyms": [
+        "output",
+        "artifact"
+      ],
+      "etymology": "由 deliver（交付）演變，在跨國專案管理中用來明確定義每個階段必須交出的具體成果。",
+      "example": "Each milestone lists a clear deliverable and target date.",
+      "exampleZh": "每個里程碑都列出了明確的交付成果與目標日期。"
+    },
+    {
+      "id": "biz-009",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "minutes",
+      "syllables": "min·utes",
+      "phonetic": "/ˈmɪnɪts/",
+      "phoneticUk": "/ˈmɪn.ɪts/",
+      "pos": "n.",
+      "meaning": "會議紀錄",
+      "definitionEn": "The official written summary of discussions and decisions made at a meeting.",
+      "collocations": [
+        "take minutes",
+        "meeting minutes",
+        "share the minutes"
+      ],
+      "synonyms": [
+        "notes",
+        "record"
+      ],
+      "etymology": "這裡的 minutes 並非「分鐘」，而是源自拉丁文 minuta scriptura（簡短摘要筆記）！",
+      "example": "Sam volunteered to take the meeting minutes and email them today.",
+      "exampleZh": "山姆自願負責撰寫會議紀錄並在今天寄出。"
+    },
+    {
+      "id": "biz-010",
+      "unit": "Unit 1：會議簡報與高效率溝通",
+      "cefr": "B2",
+      "word": "align",
+      "syllables": "a·lign",
+      "phonetic": "/əˈlaɪn/",
+      "phoneticUk": "/əˈlaɪn/",
+      "pos": "v.",
+      "meaning": "對齊目標；達成一致",
+      "definitionEn": "To bring teams, plans, or priorities into agreement toward one direction.",
+      "collocations": [
+        "align goals",
+        "stay aligned",
+        "align with"
+      ],
+      "synonyms": [
+        "coordinate",
+        "sync"
+      ],
+      "etymology": "源自法文 aligner（排成一直線），外商職場天天都會聽到 Let's align on priorities!。",
+      "example": "Weekly check-ins help engineering and marketing align on top goals.",
+      "exampleZh": "每週同步會議協助工程與行銷團隊對齊首要目標。",
+      "antonyms": [
+        "diverge"
+      ]
+    },
+    {
+      "id": "biz-011",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "bottleneck",
+      "syllables": "bot·tle·neck",
+      "phonetic": "/ˈbɑtəlˌnɛk/",
+      "phoneticUk": "/ˈbɒt.əl.nek/",
+      "pos": "n.",
+      "meaning": "瓶頸；阻塞環節",
+      "definitionEn": "A narrow stage in a workflow that slows down the entire process.",
+      "collocations": [
+        "remove a bottleneck",
+        "supply bottleneck"
+      ],
+      "synonyms": [
+        "jam",
+        "constraint"
+      ],
+      "etymology": "字面是「瓶子的細長脖子」，水流經過瓶口最容易卡住，精準比喻流程中的阻塞點！",
+      "example": "Automating code reviews eliminated our biggest release bottleneck.",
+      "exampleZh": "自動化程式碼審查消除了我們發布流程中最大的瓶頸。"
+    },
+    {
+      "id": "biz-012",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "roadmap",
+      "syllables": "road·map",
+      "phonetic": "/ˈrodˌmæp/",
+      "phoneticUk": "/ˈrəʊd.mæp/",
+      "pos": "n.",
+      "meaning": "產品路線圖；發展藍圖",
+      "definitionEn": "A strategic plan showing major goals and upcoming milestones over time.",
+      "collocations": [
+        "product roadmap",
+        "quarterly roadmap"
+      ],
+      "synonyms": [
+        "blueprint",
+        "plan"
+      ],
+      "etymology": "由 road（道路）+ map（地圖）合成，科技業用來向團隊與客戶展示未來數季的產品規劃。",
+      "example": "The Q3 product roadmap prioritizes mobile speed and accessibility.",
+      "exampleZh": "第三季產品路線圖優先聚焦行動端速度與無障礙體驗。"
+    },
+    {
+      "id": "biz-013",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "sprint",
+      "syllables": "sprint",
+      "phonetic": "/sprɪnt/",
+      "phoneticUk": "/sprɪnt/",
+      "pos": "n.",
+      "meaning": "敏捷衝刺週期；短跑",
+      "definitionEn": "A short fixed period (often one or two weeks) when a team finishes set tasks.",
+      "collocations": [
+        "two-week sprint",
+        "sprint planning",
+        "sprint review"
+      ],
+      "synonyms": [
+        "iteration"
+      ],
+      "etymology": "原本是田徑「全力短跑衝刺」，軟體敏捷開發（Agile）借用來指每兩週一次的專注迭代週期。",
+      "example": "Our team completed every feature planned for this two-week sprint.",
+      "exampleZh": "我們團隊完成了本次兩週衝刺週期規劃的所有功能。"
+    },
+    {
+      "id": "biz-014",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "backlog",
+      "syllables": "back·log",
+      "phonetic": "/ˈbækˌlɔg/",
+      "phoneticUk": "/ˈbæk.lɒɡ/",
+      "pos": "n.",
+      "meaning": "待辦任務清單；積壓工作",
+      "definitionEn": "A prioritized list of pending tasks or orders waiting to be completed.",
+      "collocations": [
+        "product backlog",
+        "clear the backlog"
+      ],
+      "synonyms": [
+        "queue",
+        "to-do list"
+      ],
+      "etymology": "原本指冬天壁爐後方「備用的大木柴」，引申為排隊等著處理的待辦需求池。",
+      "example": "We reprioritized the feature backlog after gathering customer feedback.",
+      "exampleZh": "蒐集客戶回饋後，我們重新排序了功能待辦清單。"
+    },
+    {
+      "id": "biz-015",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "stakeholder",
+      "syllables": "stake·hold·er",
+      "phonetic": "/ˈstekˌholdɚ/",
+      "phoneticUk": "/ˈsteɪkˌhəʊl.dər/",
+      "pos": "n.",
+      "meaning": "利害關係人",
+      "definitionEn": "Any person or group with an interest in the outcome of a project or company.",
+      "collocations": [
+        "key stakeholder",
+        "stakeholder feedback"
+      ],
+      "synonyms": [
+        "partner",
+        "interested party"
+      ],
+      "etymology": "由 stake（權益、賭注）+ holder（持有者）構成，泛指受專案影響的客戶、主管、團隊與合作方。",
+      "example": "Share early prototypes with every key stakeholder to prevent surprises.",
+      "exampleZh": "盡早向每位關鍵利害關係人分享原型，避免後續落差。"
+    },
+    {
+      "id": "biz-016",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "scope",
+      "syllables": "scope",
+      "phonetic": "/skop/",
+      "phoneticUk": "/skəʊp/",
+      "pos": "n.",
+      "meaning": "專案範疇；範圍",
+      "definitionEn": "The clearly defined boundaries and tasks included in a project.",
+      "collocations": [
+        "project scope",
+        "scope creep",
+        "within scope"
+      ],
+      "synonyms": [
+        "range",
+        "extent"
+      ],
+      "etymology": "源自希臘文 skopos（目標、視野），專案管理大忌「需求無限膨脹」就叫做 scope creep！",
+      "example": "Define the project scope early so deadlines remain realistic.",
+      "exampleZh": "及早界定專案範疇，才能讓截止期限切合實際。"
+    },
+    {
+      "id": "biz-017",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "onboarding",
+      "syllables": "on·board·ing",
+      "phonetic": "/ˈɑnˌbɔrdɪŋ/",
+      "phoneticUk": "/ˈɒn.bɔː.dɪŋ/",
+      "pos": "n.",
+      "meaning": "新人入職引導；新手教學",
+      "definitionEn": "The process of welcoming and training a new employee or first-time app user.",
+      "collocations": [
+        "employee onboarding",
+        "user onboarding",
+        "smooth onboarding"
+      ],
+      "synonyms": [
+        "orientation"
+      ],
+      "etymology": "由 on board（登船上陣）演變，指幫助新夥伴順利融入團隊或新用戶快速上手的流程。",
+      "example": "A clear handbook makes remote employee onboarding far smoother.",
+      "exampleZh": "清楚的手冊讓遠距新人的入職引導順暢許多。"
+    },
+    {
+      "id": "biz-018",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "C1",
+      "word": "retrospective",
+      "syllables": "ret·ro·spec·tive",
+      "phonetic": "/ˌrɛtrəˈspɛktɪv/",
+      "phoneticUk": "/ˌret.rəˈspek.tɪv/",
+      "pos": "n.",
+      "meaning": "覆盤會議；回顧檢討",
+      "definitionEn": "A team session held after finishing a project to reflect on what worked and what to improve.",
+      "collocations": [
+        "sprint retrospective",
+        "hold a retrospective"
+      ],
+      "synonyms": [
+        "review",
+        "postmortem"
+      ],
+      "etymology": "由拉丁文 retro-（向後）+ specere（看）構成，敏捷團隊每次衝刺結束後固定開的覆盤會。",
+      "example": "During Friday's retrospective, the team celebrated wins and fixed slow handoffs.",
+      "exampleZh": "在星期五的覆盤會議中，團隊慶祝了成果並改善了交接效率。"
+    },
+    {
+      "id": "biz-019",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "workflow",
+      "syllables": "work·flow",
+      "phonetic": "/ˈwɝkˌflo/",
+      "phoneticUk": "/ˈwɜːk.fləʊ/",
+      "pos": "n.",
+      "meaning": "工作流程",
+      "definitionEn": "The sequence of connected steps through which a piece of work moves from start to finish.",
+      "collocations": [
+        "streamline workflow",
+        "daily workflow"
+      ],
+      "synonyms": [
+        "process",
+        "pipeline"
+      ],
+      "etymology": "由 work（工作）+ flow（流動）合成，優化團隊效率的核心就在於讓 workflow 順暢無阻。",
+      "example": "Shared templates cut two hours from our weekly editing workflow.",
+      "exampleZh": "共用範本為我們每週的編輯工作流程省下兩小時。"
+    },
+    {
+      "id": "biz-020",
+      "unit": "Unit 2：專案管理與敏捷協作",
+      "cefr": "B2",
+      "word": "prioritize",
+      "syllables": "pri·or·i·tize",
+      "phonetic": "/praɪˈɔrəˌtaɪz/",
+      "phoneticUk": "/praɪˈɒr.ə.taɪz/",
+      "pos": "v.",
+      "meaning": "排列優先順序",
+      "definitionEn": "To decide which tasks are most urgent or important and handle them first.",
+      "collocations": [
+        "prioritize tasks",
+        "prioritize quality"
+      ],
+      "synonyms": [
+        "rank"
+      ],
+      "etymology": "源自拉丁文 prior（在前的、更重要的），高效率職場人必備的判斷力動詞。",
+      "example": "Good leaders prioritize high-impact work over busywork.",
+      "exampleZh": "優秀的領導者會優先處理高影響力任務，而非盲目瞎忙。"
+    },
+    {
+      "id": "biz-021",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B2",
+      "word": "correspondence",
+      "syllables": "cor·re·spond·ence",
+      "phonetic": "/ˌkɔrəˈspɑndəns/",
+      "phoneticUk": "/ˌkɒr.ɪˈspɒn.dəns/",
+      "pos": "n.",
+      "meaning": "往來信件；通訊",
+      "definitionEn": "Official letters, emails, or messages exchanged between business contacts.",
+      "collocations": [
+        "business correspondence",
+        "email correspondence"
+      ],
+      "synonyms": [
+        "messages",
+        "mail"
+      ],
+      "etymology": "由 cor-（相互）+ respond（回應）構成，指商務上正式的書信與電郵往返。",
+      "example": "Archive all client correspondence inside the shared project folder.",
+      "exampleZh": "將所有客戶往來信件歸檔至共用的專案資料夾。"
+    },
+    {
+      "id": "biz-022",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B1",
+      "word": "attachment",
+      "syllables": "at·tach·ment",
+      "phonetic": "/əˈtætʃmənt/",
+      "phoneticUk": "/əˈtætʃ.mənt/",
+      "pos": "n.",
+      "meaning": "電子郵件附件",
+      "definitionEn": "A document, photo, or file sent along with an email message.",
+      "collocations": [
+        "email attachment",
+        "open an attachment",
+        "see attachment"
+      ],
+      "synonyms": [
+        "file",
+        "enclosure"
+      ],
+      "etymology": "由 attach（附加、附上）演變，商務電郵結尾必寫 Please see the attachment（請參閱附件）。",
+      "example": "Please review the quarterly chart in the email attachment.",
+      "exampleZh": "請查閱電子郵件附件中的季度圖表。"
+    },
+    {
+      "id": "biz-023",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B2",
+      "word": "recipient",
+      "syllables": "re·cip·i·ent",
+      "phonetic": "/rɪˈsɪpɪənt/",
+      "phoneticUk": "/rɪˈsɪp.i.ənt/",
+      "pos": "n.",
+      "meaning": "收件人；受獎者",
+      "definitionEn": "The person who receives an email, parcel, or award.",
+      "collocations": [
+        "email recipient",
+        "award recipient"
+      ],
+      "synonyms": [
+        "receiver"
+      ],
+      "etymology": "源自拉丁文 recipere（接收），與 sender（寄件人）成對記憶。",
+      "example": "Double-check every recipient address before sending confidential files.",
+      "exampleZh": "寄送機密檔案前請再次核對每一位收件人信箱。",
+      "antonyms": [
+        "sender"
+      ]
+    },
+    {
+      "id": "biz-024",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B2",
+      "word": "inquiry",
+      "syllables": "in·quir·y",
+      "phonetic": "/ɪnˈkwaɪrɪ/",
+      "phoneticUk": "/ɪnˈkwaɪə.ri/",
+      "pos": "n.",
+      "meaning": "詢問；詢價；調查",
+      "definitionEn": "A formal request for information, prices, or support.",
+      "collocations": [
+        "customer inquiry",
+        "sales inquiry",
+        "respond to an inquiry"
+      ],
+      "synonyms": [
+        "question",
+        "request"
+      ],
+      "etymology": "美式常拼 inquiry，英式常見 enquiry，客服與業務信箱天天收到的客戶詢問函。",
+      "example": "Our support desk replies to every customer inquiry within four hours.",
+      "exampleZh": "我們的客服團隊在四小時內回覆每一筆客戶詢問。"
+    },
+    {
+      "id": "biz-025",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B1",
+      "word": "confirmation",
+      "syllables": "con·fir·ma·tion",
+      "phonetic": "/ˌkɑnfɚˈmeʃən/",
+      "phoneticUk": "/ˌkɒn.fəˈmeɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "確認函；證實",
+      "definitionEn": "A written statement verifying that a booking, order, or meeting is set.",
+      "collocations": [
+        "booking confirmation",
+        "email confirmation",
+        "written confirmation"
+      ],
+      "synonyms": [
+        "verification"
+      ],
+      "etymology": "由 con-（強化）+ firm（穩固）組成，意為把約定「敲定確認」。",
+      "example": "You will receive an email confirmation right after submitting the form.",
+      "exampleZh": "提交表單後您會立刻收到一封電子郵件確認函。"
+    },
+    {
+      "id": "biz-026",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B2",
+      "word": "courtesy",
+      "syllables": "cour·te·sy",
+      "phonetic": "/ˈkɝtəsɪ/",
+      "phoneticUk": "/ˈkɜː.tə.si/",
+      "pos": "n.",
+      "meaning": "禮貌；禮遇",
+      "definitionEn": "Polite, considerate behavior that shows respect in professional life.",
+      "collocations": [
+        "common courtesy",
+        "courtesy call",
+        "out of courtesy"
+      ],
+      "synonyms": [
+        "politeness",
+        "civility"
+      ],
+      "etymology": "源自古法語 corteisie（宮廷禮儀），職場中提前通知行程異動就是一種 common courtesy。",
+      "example": "Notifying colleagues early when running late is simple workplace courtesy.",
+      "exampleZh": "快遲到時提早通知同事是基本的職場禮貌。",
+      "antonyms": [
+        "rudeness"
+      ]
+    },
+    {
+      "id": "biz-027",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B1",
+      "word": "memo",
+      "syllables": "mem·o",
+      "phonetic": "/ˈmɛmo/",
+      "phoneticUk": "/ˈmem.əʊ/",
+      "pos": "n.",
+      "meaning": "內部備忘錄；公告",
+      "definitionEn": "A brief official written notice shared among employees inside a company.",
+      "collocations": [
+        "office memo",
+        "internal memo",
+        "send a memo"
+      ],
+      "synonyms": [
+        "note",
+        "bulletin"
+      ],
+      "etymology": "是 memorandum（拉丁文「須牢記之事」）的簡稱，多益閱讀 Part 7 最常見的文體之一！",
+      "example": "Human resources sent a brief memo explaining the holiday schedule.",
+      "exampleZh": "人資部門寄發了一封簡短內部備忘錄說明連假排班。"
+    },
+    {
+      "id": "biz-028",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B2",
+      "word": "prompt",
+      "syllables": "prompt",
+      "phonetic": "/prɑmpt/",
+      "phoneticUk": "/prɒmpt/",
+      "pos": "adj.",
+      "meaning": "迅速的；及時的",
+      "definitionEn": "Done immediately without unnecessary delay.",
+      "collocations": [
+        "prompt reply",
+        "prompt action",
+        "prompt delivery"
+      ],
+      "synonyms": [
+        "quick",
+        "timely"
+      ],
+      "etymology": "商務信件道謝超高頻句：Thank you for your prompt reply（感謝您迅速的回覆）。",
+      "example": "Thank you for your prompt reply and helpful guidance.",
+      "exampleZh": "感謝您及時的回覆與寶貴協助。",
+      "antonyms": [
+        "slow",
+        "delayed"
+      ]
+    },
+    {
+      "id": "biz-029",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B2",
+      "word": "clarify",
+      "syllables": "clar·i·fy",
+      "phonetic": "/ˈklærəˌfaɪ/",
+      "phoneticUk": "/ˈklær.ə.faɪ/",
+      "pos": "v.",
+      "meaning": "釐清；說明清楚",
+      "definitionEn": "To make a confusing point or instruction easier to understand.",
+      "collocations": [
+        "clarify a point",
+        "clarify expectations"
+      ],
+      "synonyms": [
+        "explain",
+        "clear up"
+      ],
+      "etymology": "源自拉丁文 clarus（清晰明亮，同 clear）+ -fy（使成為）。",
+      "example": "Could you please clarify the shipping timeline for international orders?",
+      "exampleZh": "請問您能否進一步釐清國際訂單的出貨時程？",
+      "antonyms": [
+        "confuse"
+      ]
+    },
+    {
+      "id": "biz-030",
+      "unit": "Unit 3：商務書信與專業往來",
+      "cefr": "B2",
+      "word": "acknowledge",
+      "syllables": "ac·knowl·edge",
+      "phonetic": "/əkˈnɑlɪdʒ/",
+      "phoneticUk": "/əkˈnɒl.ɪdʒ/",
+      "pos": "v.",
+      "meaning": "確認收到；承認致謝",
+      "definitionEn": "To confirm receipt of a message, or publicly recognize someone's contribution.",
+      "collocations": [
+        "acknowledge receipt",
+        "acknowledge effort"
+      ],
+      "synonyms": [
+        "confirm",
+        "recognize"
+      ],
+      "etymology": "由 ac- + knowledge（知曉）組成，收到重要郵件時回信 acknowledge receipt 是專業好習慣。",
+      "example": "Please reply briefly to acknowledge receipt of the signed contract.",
+      "exampleZh": "請簡短回覆以確認已收到簽署完成的合約。",
+      "antonyms": [
+        "ignore"
+      ]
+    },
+    {
+      "id": "biz-031",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "B2",
+      "word": "contract",
+      "syllables": "con·tract",
+      "phonetic": "/ˈkɑntrækt/",
+      "phoneticUk": "/ˈkɒn.trækt/",
+      "pos": "n.",
+      "meaning": "合約；契約",
+      "definitionEn": "A legally binding written agreement between two or more parties.",
+      "collocations": [
+        "sign a contract",
+        "service contract",
+        "renew a contract"
+      ],
+      "synonyms": [
+        "agreement",
+        "deal"
+      ],
+      "etymology": "源自拉丁文 con-（一起）+ trahere（拉近），把雙方權利義務緊密綁定的正式法律文件。",
+      "example": "Both companies reviewed every section before signing the contract.",
+      "exampleZh": "雙方公司在簽署合約前仔細審閱了每一條款。"
+    },
+    {
+      "id": "biz-032",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "C1",
+      "word": "clause",
+      "syllables": "clause",
+      "phonetic": "/klɔz/",
+      "phoneticUk": "/klɔːz/",
+      "pos": "n.",
+      "meaning": "合約條款；子句",
+      "definitionEn": "A specific numbered section or rule inside a legal contract.",
+      "collocations": [
+        "termination clause",
+        "confidentiality clause"
+      ],
+      "synonyms": [
+        "provision",
+        "article"
+      ],
+      "etymology": "源自拉丁文 clausula（結尾、完整段落），法律英文指條款，文法中則指子句。",
+      "example": "Read the cancellation clause carefully before signing any lease.",
+      "exampleZh": "簽署任何租約前請仔細閱讀解約條款。"
+    },
+    {
+      "id": "biz-033",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "C1",
+      "word": "concession",
+      "syllables": "con·ces·sion",
+      "phonetic": "/kənˈsɛʃən/",
+      "phoneticUk": "/kənˈseʃ.ən/",
+      "pos": "n.",
+      "meaning": "讓步；特許經營權",
+      "definitionEn": "Something you agree to give up in order to reach a fair compromise.",
+      "collocations": [
+        "make a concession",
+        "price concession"
+      ],
+      "synonyms": [
+        "compromise"
+      ],
+      "etymology": "由 con-（完全）+ cedere（退讓）構成，談判中雙方適度讓步才能達成雙贏。",
+      "example": "Both sides made a small concession to close the partnership deal.",
+      "exampleZh": "雙方各自做了一點讓步，順利敲定這筆合作案。",
+      "antonyms": [
+        "insistence"
+      ]
+    },
+    {
+      "id": "biz-034",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "C1",
+      "word": "arbitration",
+      "syllables": "ar·bi·tra·tion",
+      "phonetic": "/ˌɑrbəˈtreʃən/",
+      "phoneticUk": "/ˌɑː.bɪˈtreɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "仲裁",
+      "definitionEn": "The official settling of a business dispute by an independent third party outside court.",
+      "collocations": [
+        "binding arbitration",
+        "commercial arbitration"
+      ],
+      "synonyms": [
+        "mediation"
+      ],
+      "etymology": "源自拉丁文 arbiter（公斷人），跨國合約常用仲裁取代曠日廢時的跨國官司。",
+      "example": "The supplier agreement routes disputes to neutral commercial arbitration.",
+      "exampleZh": "該供應商協議約定爭議交由中立的商業仲裁處理。",
+      "antonyms": [
+        "litigation"
+      ]
+    },
+    {
+      "id": "biz-035",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "B2",
+      "word": "alliance",
+      "syllables": "al·li·ance",
+      "phonetic": "/əˈlaɪəns/",
+      "phoneticUk": "/əˈlaɪ.əns/",
+      "pos": "n.",
+      "meaning": "聯盟；策略結盟",
+      "definitionEn": "A formal partnership formed by companies or nations for mutual benefit.",
+      "collocations": [
+        "strategic alliance",
+        "form an alliance"
+      ],
+      "synonyms": [
+        "partnership",
+        "coalition"
+      ],
+      "etymology": "源自古法語 alier（綁在一起，同 ally 盟友），商業界常見「策略聯盟（strategic alliance）」。",
+      "example": "Two renewable energy firms formed a strategic alliance in Asia.",
+      "exampleZh": "兩家再生能源企業在亞洲結成了策略聯盟。",
+      "antonyms": [
+        "rivalry"
+      ]
+    },
+    {
+      "id": "biz-036",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "C1",
+      "word": "breach",
+      "syllables": "breach",
+      "phonetic": "/britʃ/",
+      "phoneticUk": "/briːtʃ/",
+      "pos": "n.",
+      "meaning": "違約；資安外洩",
+      "definitionEn": "An act of breaking a contract, law, or security barrier.",
+      "collocations": [
+        "breach of contract",
+        "data breach"
+      ],
+      "synonyms": [
+        "violation",
+        "infringement"
+      ],
+      "etymology": "與 break（打破）同源，法律上「違約」說 breach of contract，資安外洩說 data breach。",
+      "example": "Strong encryption dramatically reduces the risk of a data breach.",
+      "exampleZh": "高強度加密能大幅降低資料外洩的風險。",
+      "antonyms": [
+        "compliance"
+      ]
+    },
+    {
+      "id": "biz-037",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "B2",
+      "word": "renewal",
+      "syllables": "re·new·al",
+      "phonetic": "/rɪˈnjuəl/",
+      "phoneticUk": "/rɪˈnjuː.əl/",
+      "pos": "n.",
+      "meaning": "續約；更新",
+      "definitionEn": "The extension of a contract, license, or subscription for another period.",
+      "collocations": [
+        "contract renewal",
+        "automatic renewal"
+      ],
+      "synonyms": [
+        "extension"
+      ],
+      "etymology": "由 re-（再次）+ new（新的）構成，SaaS 軟體業最重視客戶續約率（renewal rate）。",
+      "example": "Our enterprise subscription renewal is scheduled for next month.",
+      "exampleZh": "我們的企業版訂閱續約排定在下個月進行。",
+      "antonyms": [
+        "expiration"
+      ]
+    },
+    {
+      "id": "biz-038",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "C1",
+      "word": "confidentiality",
+      "syllables": "con·fi·den·ti·al·i·ty",
+      "phonetic": "/ˌkɑnfəˌdɛnʃɪˈælətɪ/",
+      "phoneticUk": "/ˌkɒn.fɪ.den.ʃiˈæl.ə.ti/",
+      "pos": "n.",
+      "meaning": "保密義務；機密性",
+      "definitionEn": "The duty to keep private or sensitive business information strictly secret.",
+      "collocations": [
+        "confidentiality agreement",
+        "strict confidentiality"
+      ],
+      "synonyms": [
+        "privacy",
+        "secrecy"
+      ],
+      "etymology": "源自拉丁文 con- + fidere（信任），商場簽署的 NDA 保密協議核心就在 confidentiality。",
+      "example": "All survey responses are handled under strict confidentiality.",
+      "exampleZh": "所有問卷回覆皆依嚴格保密原則處理。",
+      "antonyms": [
+        "disclosure"
+      ]
+    },
+    {
+      "id": "biz-039",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "B2",
+      "word": "vendor",
+      "syllables": "ven·dor",
+      "phonetic": "/ˈvɛndɚ/",
+      "phoneticUk": "/ˈven.dər/",
+      "pos": "n.",
+      "meaning": "供應商；廠商；攤販",
+      "definitionEn": "A company or individual that supplies products or services.",
+      "collocations": [
+        "software vendor",
+        "approved vendor",
+        "street vendor"
+      ],
+      "synonyms": [
+        "supplier",
+        "seller"
+      ],
+      "etymology": "源自拉丁文 vendere（販售），企業採購部門常以 vendor 統稱合作外部廠商。",
+      "example": "Compare reliability and support terms before selecting a cloud vendor.",
+      "exampleZh": "挑選雲端供應商前請先比較穩定度與技術支援條款。",
+      "antonyms": [
+        "buyer"
+      ]
+    },
+    {
+      "id": "biz-040",
+      "unit": "Unit 4：談判簽約與合作夥伴",
+      "cefr": "B2",
+      "word": "mutual",
+      "syllables": "mu·tu·al",
+      "phonetic": "/ˈmjutʃuəl/",
+      "phoneticUk": "/ˈmjuː.tʃu.əl/",
+      "pos": "adj.",
+      "meaning": "相互的；共同的",
+      "definitionEn": "Shared or felt equally by two or more people or partners.",
+      "collocations": [
+        "mutual benefit",
+        "mutual respect",
+        "mutual agreement"
+      ],
+      "synonyms": [
+        "shared",
+        "reciprocal"
+      ],
+      "etymology": "源自拉丁文 mutuus（交換的），談判追求最高境界就是 mutual benefit（互惠共贏）。",
+      "example": "Long-term partnerships thrive on transparency and mutual benefit.",
+      "exampleZh": "長遠的合作夥伴關係建立在透明與互惠共贏之上。",
+      "antonyms": [
+        "one-sided"
+      ]
+    },
+    {
+      "id": "biz-041",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "campaign",
+      "syllables": "cam·paign",
+      "phonetic": "/kæmˈpen/",
+      "phoneticUk": "/kæmˈpeɪn/",
+      "pos": "n.",
+      "meaning": "行銷活動；宣傳戰役",
+      "definitionEn": "A coordinated series of ads and events designed to promote a product or cause.",
+      "collocations": [
+        "marketing campaign",
+        "launch a campaign",
+        "ad campaign"
+      ],
+      "synonyms": [
+        "drive",
+        "initiative"
+      ],
+      "etymology": "源自拉丁文 campus（田野、戰場），原指軍事戰役，現代商業廣泛指有計畫的品牌行銷活動。",
+      "example": "The summer video campaign doubled website traffic in two weeks.",
+      "exampleZh": "這波夏季影音行銷活動在兩週內讓網站流量翻倍。"
+    },
+    {
+      "id": "biz-042",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "C1",
+      "word": "demographic",
+      "syllables": "dem·o·graph·ic",
+      "phonetic": "/ˌdɛməˈgræfɪk/",
+      "phoneticUk": "/ˌdem.əˈɡræf.ɪk/",
+      "pos": "n.",
+      "meaning": "目標客群人口特徵",
+      "definitionEn": "A specific segment of the population grouped by age, location, or income.",
+      "collocations": [
+        "target demographic",
+        "key demographic"
+      ],
+      "synonyms": [
+        "audience segment"
+      ],
+      "etymology": "由希臘文 dēmos（人民，同 democracy）+ graph（描繪）組成，行銷分析目標受眾必備詞。",
+      "example": "Short podcasts resonate strongly with the young commuter demographic.",
+      "exampleZh": "短篇 Podcast 在年輕通勤族客群間引起強烈共鳴。"
+    },
+    {
+      "id": "biz-043",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "outreach",
+      "syllables": "out·reach",
+      "phonetic": "/ˈaʊtˌritʃ/",
+      "phoneticUk": "/ˈaʊt.riːtʃ/",
+      "pos": "n.",
+      "meaning": "對外推廣；社區觸及",
+      "definitionEn": "Proactive efforts by an organization to connect with new customers or communities.",
+      "collocations": [
+        "community outreach",
+        "customer outreach"
+      ],
+      "synonyms": [
+        "engagement"
+      ],
+      "etymology": "由 out（向外）+ reach（觸及）合成，指主動走出去接觸潛在用戶或合作夥伴。",
+      "example": "Campus outreach workshops introduced our free learning app to teachers.",
+      "exampleZh": "校園推廣工作坊向老師們介紹了我們的免費學習 App。"
+    },
+    {
+      "id": "biz-044",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "conversion",
+      "syllables": "con·ver·sion",
+      "phonetic": "/kənˈvɝʒən/",
+      "phoneticUk": "/kənˈvɜː.ʒən/",
+      "pos": "n.",
+      "meaning": "轉換率；轉化",
+      "definitionEn": "The process of turning website visitors into active users or paying buyers.",
+      "collocations": [
+        "conversion rate",
+        "improve conversion"
+      ],
+      "synonyms": [
+        "transformation"
+      ],
+      "etymology": "源自拉丁文 con- + vertere（轉向），電商與數位行銷天天緊盯的指標就是 conversion rate。",
+      "example": "Faster checkout pages noticeably lifted mobile conversion rates.",
+      "exampleZh": "更流暢的結帳頁面顯著提升了手機端轉換率。"
+    },
+    {
+      "id": "biz-045",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "retention",
+      "syllables": "re·ten·tion",
+      "phonetic": "/rɪˈtɛnʃən/",
+      "phoneticUk": "/rɪˈten.ʃən/",
+      "pos": "n.",
+      "meaning": "留存率；留任",
+      "definitionEn": "The ability to keep customers using a service or employees staying at a firm.",
+      "collocations": [
+        "customer retention",
+        "talent retention",
+        "retention rate"
+      ],
+      "synonyms": [
+        "keeping"
+      ],
+      "etymology": "由 retain（留住）演變，產品開發重視「新客成長」更重視「用戶留存率（retention rate）」。",
+      "example": "Helpful customer service drives strong long-term user retention.",
+      "exampleZh": "貼心的客戶服務能帶動穩健的長期用戶留存。",
+      "antonyms": [
+        "churn",
+        "attrition"
+      ]
+    },
+    {
+      "id": "biz-046",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "niche",
+      "syllables": "niche",
+      "phonetic": "/nɪtʃ/",
+      "phoneticUk": "/niːʃ/",
+      "pos": "n.",
+      "meaning": "利基市場；專屬定位",
+      "definitionEn": "A specialized, focused market segment with distinct needs.",
+      "collocations": [
+        "niche market",
+        "find your niche"
+      ],
+      "synonyms": [
+        "segment",
+        "specialty"
+      ],
+      "etymology": "源自法文 niche（牆上擺放雕像的小壁龕），商場比喻避開紅海、精準深耕的小眾高價值市場！",
+      "example": "Their ergonomic keyboards carved out a loyal niche among writers.",
+      "exampleZh": "他們的人體工學鍵盤在文字工作者間開闢出忠實的利基市場。",
+      "antonyms": [
+        "mainstream"
+      ]
+    },
+    {
+      "id": "biz-047",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "endorsement",
+      "syllables": "en·dorse·ment",
+      "phonetic": "/ɪnˈdɔrsmənt/",
+      "phoneticUk": "/ɪnˈdɔːs.mənt/",
+      "pos": "n.",
+      "meaning": "代言；公開背書",
+      "definitionEn": "Public approval or support for a product, service, or idea.",
+      "collocations": [
+        "brand endorsement",
+        "celebrity endorsement"
+      ],
+      "synonyms": [
+        "backing",
+        "support"
+      ],
+      "etymology": "源自拉丁文 in- + dorsum（背部），原指在支票「背面」簽名背書，後引申為品牌代言推薦。",
+      "example": "Genuine reviews from teachers carry more weight than paid endorsement.",
+      "exampleZh": "老師們的真實好評比付費代言更有份量。"
+    },
+    {
+      "id": "biz-048",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "traction",
+      "syllables": "trac·tion",
+      "phonetic": "/ˈtrækʃən/",
+      "phoneticUk": "/ˈtræk.ʃən/",
+      "pos": "n.",
+      "meaning": "市場動能；成長牽引力",
+      "definitionEn": "Growing real-world popularity and adoption of a new product or idea.",
+      "collocations": [
+        "gain traction",
+        "early traction"
+      ],
+      "synonyms": [
+        "momentum"
+      ],
+      "etymology": "源自拉丁文 trahere（拉動，輪胎抓地力），新創界說 gain traction 代表產品終於抓到市場脈動起飛了！",
+      "example": "The bilingual word game quickly gained traction in high school clubs.",
+      "exampleZh": "這款雙語單字遊戲迅速在高中社團間打開知名度。"
+    },
+    {
+      "id": "biz-049",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "viral",
+      "syllables": "vi·ral",
+      "phonetic": "/ˈvaɪrəl/",
+      "phoneticUk": "/ˈvaɪə.rəl/",
+      "pos": "adj.",
+      "meaning": "病毒式爆紅的",
+      "definitionEn": "Spreading extremely fast across social networks through user sharing.",
+      "collocations": [
+        "go viral",
+        "viral video",
+        "viral post"
+      ],
+      "synonyms": [
+        "trending"
+      ],
+      "etymology": "源自 virus（病毒），社群時代形容貼文或短片像病毒般幾何級數擴散爆紅（go viral）。",
+      "example": "A short clip explaining English word origins went viral overnight.",
+      "exampleZh": "一支講解英文字源的短片在一夜之間爆紅。"
+    },
+    {
+      "id": "biz-050",
+      "unit": "Unit 5：行銷品牌與業務拓展",
+      "cefr": "B2",
+      "word": "pitch",
+      "syllables": "pitch",
+      "phonetic": "/pɪtʃ/",
+      "phoneticUk": "/pɪtʃ/",
+      "pos": "n.",
+      "meaning": "提案簡報；推銷演說",
+      "definitionEn": "A persuasive short presentation aimed at winning clients or investors.",
+      "collocations": [
+        "elevator pitch",
+        "sales pitch",
+        "pitch deck"
+      ],
+      "synonyms": [
+        "presentation",
+        "proposal"
+      ],
+      "etymology": "電梯簡報（elevator pitch）指「搭一趟電梯 60 秒內就能講完的精煉提案」。",
+      "example": "Practice your sixty-second elevator pitch before meeting investors.",
+      "exampleZh": "見投資人前先熟練你六十秒的電梯提案簡報。"
+    },
+    {
+      "id": "biz-051",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "B2",
+      "word": "invoice",
+      "syllables": "in·voice",
+      "phonetic": "/ˈɪnvɔɪs/",
+      "phoneticUk": "/ˈɪn.vɔɪs/",
+      "pos": "n.",
+      "meaning": "請款單；發票",
+      "definitionEn": "An itemized commercial bill listing goods delivered and the amount due.",
+      "collocations": [
+        "issue an invoice",
+        "pay an invoice",
+        "invoice number"
+      ],
+      "synonyms": [
+        "bill",
+        "statement"
+      ],
+      "etymology": "源自古法語 envois（寄送出去的貨物清單），B2B 商務收款必備的正式請款單。",
+      "example": "Please include the purchase order number on your monthly invoice.",
+      "exampleZh": "請在每月的請款單上註明採購單編號。"
+    },
+    {
+      "id": "biz-052",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "B2",
+      "word": "audit",
+      "syllables": "au·dit",
+      "phonetic": "/ˈɔdɪt/",
+      "phoneticUk": "/ˈɔː.dɪt/",
+      "pos": "n.",
+      "meaning": "稽核；財務審計",
+      "definitionEn": "An official independent inspection of financial records or security systems.",
+      "collocations": [
+        "financial audit",
+        "security audit",
+        "pass an audit"
+      ],
+      "synonyms": [
+        "inspection",
+        "review"
+      ],
+      "etymology": "源自拉丁文 audire（聽，同 audio 音訊），古代查帳是聽會計師大聲朗讀帳冊核對！",
+      "example": "An external security audit confirmed the platform meets strict standards.",
+      "exampleZh": "外部資安稽核確認此平台符合嚴格標準。"
+    },
+    {
+      "id": "biz-053",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "B2",
+      "word": "quarterly",
+      "syllables": "quar·ter·ly",
+      "phonetic": "/ˈkwɔrtɚlɪ/",
+      "phoneticUk": "/ˈkwɔː.təl.i/",
+      "pos": "adj.",
+      "meaning": "每季的；季度的",
+      "definitionEn": "Happening or published once every three months.",
+      "collocations": [
+        "quarterly report",
+        "quarterly earnings",
+        "quarterly review"
+      ],
+      "synonyms": [
+        "seasonal"
+      ],
+      "etymology": "由 quarter（四分之一，一年四季）+ -ly 構成，財報 Q1–Q4 即為 quarterly reports。",
+      "example": "Shareholders joined the livestream for the quarterly earnings update.",
+      "exampleZh": "股東們收看直播了解最新季度財報更新。",
+      "antonyms": [
+        "annual"
+      ]
+    },
+    {
+      "id": "biz-054",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "C1",
+      "word": "dividend",
+      "syllables": "div·i·dend",
+      "phonetic": "/ˈdɪvəˌdɛnd/",
+      "phoneticUk": "/ˈdɪv.ɪ.dend/",
+      "pos": "n.",
+      "meaning": "股利；紅利",
+      "definitionEn": "A share of a company's profits distributed regularly to stockholders.",
+      "collocations": [
+        "pay a dividend",
+        "dividend yield",
+        "cash dividend"
+      ],
+      "synonyms": [
+        "payout"
+      ],
+      "etymology": "源自拉丁文 dividendum（將被分配之物，同 divide），公司將盈餘分給股東即為股利。",
+      "example": "Steady cash flow enabled the company to raise its annual dividend.",
+      "exampleZh": "穩健的現金流讓公司得以提高年度股利。"
+    },
+    {
+      "id": "biz-055",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "C1",
+      "word": "equity",
+      "syllables": "eq·ui·ty",
+      "phonetic": "/ˈɛkwətɪ/",
+      "phoneticUk": "/ˈek.wɪ.ti/",
+      "pos": "n.",
+      "meaning": "股權；股東權益；公平性",
+      "definitionEn": "Ownership value in a business, or the principle of fairness.",
+      "collocations": [
+        "private equity",
+        "brand equity",
+        "home equity"
+      ],
+      "synonyms": [
+        "ownership",
+        "fairness"
+      ],
+      "etymology": "源自拉丁文 aequitas（平等、公正），金融領域指扣除負債後的股東淨值股權。",
+      "example": "Early employees received stock options granting long-term equity.",
+      "exampleZh": "早期員工獲得了賦予長期股權的認股選擇權。"
+    },
+    {
+      "id": "biz-056",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "C1",
+      "word": "overhead",
+      "syllables": "o·ver·head",
+      "phonetic": "/ˈovɚˌhɛd/",
+      "phoneticUk": "/ˌəʊ.vəˈhed/",
+      "pos": "n.",
+      "meaning": "管銷費用；固定營運成本",
+      "definitionEn": "Ongoing business expenses such as rent, utilities, and insurance.",
+      "collocations": [
+        "cut overhead",
+        "overhead costs",
+        "low overhead"
+      ],
+      "synonyms": [
+        "operating costs"
+      ],
+      "etymology": "原指「頭頂上方（屋頂租金水電）」的開支，企業控管成本常說 keeping overhead low。",
+      "example": "Remote work allowed the young studio to keep monthly overhead low.",
+      "exampleZh": "遠距工作讓這家年輕工作室維持很低的每月固定營運成本。"
+    },
+    {
+      "id": "biz-057",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "B2",
+      "word": "compliance",
+      "syllables": "com·pli·ance",
+      "phonetic": "/kəmˈplaɪəns/",
+      "phoneticUk": "/kəmˈplaɪ.əns/",
+      "pos": "n.",
+      "meaning": "法遵；合規",
+      "definitionEn": "The practice of obeying all laws, industry regulations, and safety standards.",
+      "collocations": [
+        "regulatory compliance",
+        "in compliance with"
+      ],
+      "synonyms": [
+        "adherence",
+        "conformity"
+      ],
+      "etymology": "由 comply（遵守）演變，銀行與科技大廠必設的法遵部門就是 Compliance。",
+      "example": "Strict privacy compliance builds lasting confidence among global users.",
+      "exampleZh": "嚴格的隱私法遵為全球用戶建立持久信心。",
+      "antonyms": [
+        "violation"
+      ]
+    },
+    {
+      "id": "biz-058",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "C1",
+      "word": "subsidy",
+      "syllables": "sub·si·dy",
+      "phonetic": "/ˈsʌbsədɪ/",
+      "phoneticUk": "/ˈsʌb.sɪ.di/",
+      "pos": "n.",
+      "meaning": "補助；政府津貼",
+      "definitionEn": "Financial support granted by a government to encourage a public benefit.",
+      "collocations": [
+        "government subsidy",
+        "green subsidy"
+      ],
+      "synonyms": [
+        "grant",
+        "aid"
+      ],
+      "etymology": "源自拉丁文 subsidium（後備援軍／支援），政府鼓勵電動車或再生能源常提供補助。",
+      "example": "A solar subsidy encouraged more schools to install rooftop panels.",
+      "exampleZh": "太陽能補助鼓勵了更多學校加裝屋頂光電板。"
+    },
+    {
+      "id": "biz-059",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "C1",
+      "word": "valuation",
+      "syllables": "val·u·a·tion",
+      "phonetic": "/ˌvæljʊˈeʃən/",
+      "phoneticUk": "/ˌvæl.juˈeɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "估值；資產評估",
+      "definitionEn": "A professional estimate of how much a business or property is worth.",
+      "collocations": [
+        "company valuation",
+        "market valuation"
+      ],
+      "synonyms": [
+        "appraisal",
+        "assessment"
+      ],
+      "etymology": "由 value（價值）衍生，創投新聞最常見「新創公司估值（startup valuation）」。",
+      "example": "Strong subscription growth lifted the startup's latest valuation.",
+      "exampleZh": "強勁的訂閱成長推升了這家新創公司的最新估值。"
+    },
+    {
+      "id": "biz-060",
+      "unit": "Unit 6：財務報表與公司治理",
+      "cefr": "B2",
+      "word": "inventory",
+      "syllables": "in·ven·to·ry",
+      "phonetic": "/ˈɪnvənˌtɔrɪ/",
+      "phoneticUk": "/ˈɪn.vən.tər.i/",
+      "pos": "n.",
+      "meaning": "庫存；存貨清單",
+      "definitionEn": "A detailed list of all goods currently stocked in a store or warehouse.",
+      "collocations": [
+        "manage inventory",
+        "inventory check",
+        "out of inventory"
+      ],
+      "synonyms": [
+        "stock",
+        "supply"
+      ],
+      "etymology": "源自拉丁文 invenire（清點發現，同 invent），零售與物流管理的核心控管項目。",
+      "example": "Real-time sensors help warehouses track inventory automatically.",
+      "exampleZh": "即時感測器協助倉儲自動追蹤庫存狀況。"
+    }
+  ]
+}

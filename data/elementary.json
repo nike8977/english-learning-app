@@ -1,0 +1,2534 @@
+{
+  "level": "elementary",
+  "title": "國小英文",
+  "description": "精選 150 個國小多元主題與劍橋 A1–A2 核心單字（15 大單元），新增小小廚神、音樂攝影嗜好與運動健康。",
+  "words": [
+    {
+      "id": "elem-001",
+      "unit": "Unit 1：校園與學習",
+      "word": "pencil",
+      "phonetic": "/ˈpɛnsəl/",
+      "pos": "n.",
+      "meaning": "鉛筆",
+      "example": "I write my name with a pencil.",
+      "exampleZh": "我用鉛筆寫我的名字。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-002",
+      "unit": "Unit 1：校園與學習",
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "pos": "n.",
+      "meaning": "書本",
+      "example": "This picture book is very fun to read.",
+      "exampleZh": "這本圖畫書讀起來非常有趣。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-003",
+      "unit": "Unit 1：校園與學習",
+      "word": "teacher",
+      "phonetic": "/ˈtitʃɚ/",
+      "pos": "n.",
+      "meaning": "老師",
+      "example": "Our English teacher is very kind.",
+      "exampleZh": "我們的英文老師非常親切。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-004",
+      "unit": "Unit 1：校園與學習",
+      "word": "desk",
+      "phonetic": "/dɛsk/",
+      "pos": "n.",
+      "meaning": "書桌",
+      "example": "Please put your bag under the desk.",
+      "exampleZh": "請把你的書包放在書桌下面。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-005",
+      "unit": "Unit 1：校園與學習",
+      "word": "ruler",
+      "phonetic": "/ˈrulɚ/",
+      "pos": "n.",
+      "meaning": "尺",
+      "example": "Can I borrow your ruler to draw a line?",
+      "exampleZh": "我可以借你的尺畫一條線嗎？",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-006",
+      "unit": "Unit 1：校園與學習",
+      "word": "eraser",
+      "phonetic": "/ɪˈresɚ/",
+      "pos": "n.",
+      "meaning": "橡皮擦",
+      "example": "Use an eraser when you make a mistake.",
+      "exampleZh": "當你寫錯時，用橡皮擦擦掉。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-007",
+      "unit": "Unit 1：校園與學習",
+      "word": "school",
+      "phonetic": "/skul/",
+      "pos": "n.",
+      "meaning": "學校",
+      "example": "I walk to school with my sister every day.",
+      "exampleZh": "我每天和姊姊一起走路去學校。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-008",
+      "unit": "Unit 1：校園與學習",
+      "word": "read",
+      "phonetic": "/rid/",
+      "pos": "v.",
+      "meaning": "閱讀",
+      "example": "We read a short story after lunch.",
+      "exampleZh": "我們午餐後會閱讀一篇短篇故事。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-009",
+      "unit": "Unit 1：校園與學習",
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "pos": "v.",
+      "meaning": "寫",
+      "example": "Please write the new word in your notebook.",
+      "exampleZh": "請把這個新單字寫在你的筆記本裡。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-010",
+      "unit": "Unit 1：校園與學習",
+      "word": "friend",
+      "phonetic": "/frɛnd/",
+      "pos": "n.",
+      "meaning": "朋友",
+      "example": "Tom is my best friend in class.",
+      "exampleZh": "湯姆是我班上最好的朋友。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-011",
+      "unit": "Unit 2：食物與日常",
+      "word": "apple",
+      "phonetic": "/ˈæpəl/",
+      "pos": "n.",
+      "meaning": "蘋果",
+      "example": "She eats a red apple every morning.",
+      "exampleZh": "她每天早上吃一顆紅蘋果。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-012",
+      "unit": "Unit 2：食物與日常",
+      "word": "bread",
+      "phonetic": "/brɛd/",
+      "pos": "n.",
+      "meaning": "麵包",
+      "example": "My dad buys fresh bread from the bakery.",
+      "exampleZh": "我爸爸從麵包店買新鮮的麵包。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-013",
+      "unit": "Unit 2：食物與日常",
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "pos": "n.",
+      "meaning": "牛奶",
+      "example": "I drink a warm glass of milk before bed.",
+      "exampleZh": "我睡前會喝一杯溫牛奶。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-014",
+      "unit": "Unit 2：食物與日常",
+      "word": "water",
+      "phonetic": "/ˈwɔtɚ/",
+      "pos": "n.",
+      "meaning": "水",
+      "example": "Remember to drink plenty of water today.",
+      "exampleZh": "今天記得要多喝水。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-015",
+      "unit": "Unit 2：食物與日常",
+      "word": "breakfast",
+      "phonetic": "/ˈbrɛkfəst/",
+      "pos": "n.",
+      "meaning": "早餐",
+      "example": "We have eggs and toast for breakfast.",
+      "exampleZh": "我們早餐吃雞蛋和吐司。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-016",
+      "unit": "Unit 2：食物與日常",
+      "word": "banana",
+      "phonetic": "/bəˈnænə/",
+      "pos": "n.",
+      "meaning": "香蕉",
+      "example": "A yellow banana is a sweet snack.",
+      "exampleZh": "黃色的香蕉是很甜的點心。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-017",
+      "unit": "Unit 2：食物與日常",
+      "word": "happy",
+      "phonetic": "/ˈhæpɪ/",
+      "pos": "adj.",
+      "meaning": "快樂的",
+      "example": "The children feel happy at the park.",
+      "exampleZh": "孩子們在公園裡感到很快樂。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-018",
+      "unit": "Unit 2：食物與日常",
+      "word": "sleep",
+      "phonetic": "/slip/",
+      "pos": "v.",
+      "meaning": "睡覺",
+      "example": "I go to sleep at nine o'clock.",
+      "exampleZh": "我九點鐘去睡覺。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-019",
+      "unit": "Unit 2：食物與日常",
+      "word": "wash",
+      "phonetic": "/wɑʃ/",
+      "pos": "v.",
+      "meaning": "清洗",
+      "example": "Please wash your hands before dinner.",
+      "exampleZh": "晚餐前請先洗手。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-020",
+      "unit": "Unit 2：食物與日常",
+      "word": "family",
+      "phonetic": "/ˈfæməlɪ/",
+      "pos": "n.",
+      "meaning": "家庭；家人",
+      "example": "I love spending Sunday with my family.",
+      "exampleZh": "我喜歡和家人一起度過星期天。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-021",
+      "unit": "Unit 3：動物與自然",
+      "word": "rabbit",
+      "phonetic": "/ˈræbɪt/",
+      "pos": "n.",
+      "meaning": "兔子",
+      "example": "The white rabbit likes to eat carrots.",
+      "exampleZh": "這隻白兔子喜歡吃紅蘿蔔。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-022",
+      "unit": "Unit 3：動物與自然",
+      "word": "elephant",
+      "phonetic": "/ˈɛləfənt/",
+      "pos": "n.",
+      "meaning": "大象",
+      "example": "An elephant has a very long nose.",
+      "exampleZh": "大象有一條非常長的鼻子。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-023",
+      "unit": "Unit 3：動物與自然",
+      "word": "bird",
+      "phonetic": "/bɝd/",
+      "pos": "n.",
+      "meaning": "鳥",
+      "example": "A little bird is singing in the tree.",
+      "exampleZh": "一隻小鳥正在樹上唱歌。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-024",
+      "unit": "Unit 3：動物與自然",
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "pos": "n.",
+      "meaning": "魚",
+      "example": "Look at the orange fish swimming in the pond.",
+      "exampleZh": "看那條在池塘裡游泳的橘色魚。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-025",
+      "unit": "Unit 3：動物與自然",
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "pos": "n.",
+      "meaning": "貓",
+      "example": "The sleepy cat sits near the window.",
+      "exampleZh": "那隻愛睏的貓坐在窗戶旁邊。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-026",
+      "unit": "Unit 3：動物與自然",
+      "word": "sunny",
+      "phonetic": "/ˈsʌnɪ/",
+      "pos": "adj.",
+      "meaning": "晴朗的",
+      "example": "It is a bright and sunny afternoon.",
+      "exampleZh": "這是一個明亮又晴朗的下午。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-027",
+      "unit": "Unit 3：動物與自然",
+      "word": "rain",
+      "phonetic": "/ren/",
+      "pos": "n.",
+      "meaning": "雨",
+      "example": "Take an umbrella because the rain is heavy.",
+      "exampleZh": "帶把傘吧，因為雨下得很大。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-028",
+      "unit": "Unit 3：動物與自然",
+      "word": "flower",
+      "phonetic": "/ˈflaʊɚ/",
+      "pos": "n.",
+      "meaning": "花朵",
+      "example": "A pink flower blooms in our garden.",
+      "exampleZh": "一朵粉紅色的花在我們花園裡盛開。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-029",
+      "unit": "Unit 3：動物與自然",
+      "word": "tree",
+      "phonetic": "/tri/",
+      "pos": "n.",
+      "meaning": "樹",
+      "example": "We rest under the tall green tree.",
+      "exampleZh": "我們在高大的綠樹下休息。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-030",
+      "unit": "Unit 3：動物與自然",
+      "word": "river",
+      "phonetic": "/ˈrɪvɚ/",
+      "pos": "n.",
+      "meaning": "河流",
+      "example": "The clear river flows down the mountain.",
+      "exampleZh": "清澈的河流從山上流下來。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-031",
+      "unit": "Unit 4：身體與服裝",
+      "word": "head",
+      "phonetic": "/hɛd/",
+      "pos": "n.",
+      "meaning": "頭",
+      "example": "Wear a helmet to keep your head safe.",
+      "exampleZh": "戴上安全帽保護你的頭安全。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-032",
+      "unit": "Unit 4：身體與服裝",
+      "word": "hand",
+      "phonetic": "/hænd/",
+      "pos": "n.",
+      "meaning": "手",
+      "example": "Raise your hand if you know the answer.",
+      "exampleZh": "如果你知道答案，請舉起你的手。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-033",
+      "unit": "Unit 4：身體與服裝",
+      "word": "eye",
+      "phonetic": "/aɪ/",
+      "pos": "n.",
+      "meaning": "眼睛",
+      "example": "Close one eye and look at the chart.",
+      "exampleZh": "閉上一隻眼睛看這張視力表。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-034",
+      "unit": "Unit 4：身體與服裝",
+      "word": "mouth",
+      "phonetic": "/maʊθ/",
+      "pos": "n.",
+      "meaning": "嘴巴",
+      "example": "Open your mouth and say ah.",
+      "exampleZh": "張開你的嘴巴說「啊」。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-035",
+      "unit": "Unit 4：身體與服裝",
+      "word": "shirt",
+      "phonetic": "/ʃɝt/",
+      "pos": "n.",
+      "meaning": "襯衫；上衣",
+      "example": "He wears a clean white shirt today.",
+      "exampleZh": "他今天穿了一件乾淨的白襯衫。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-036",
+      "unit": "Unit 4：身體與服裝",
+      "word": "jacket",
+      "phonetic": "/ˈdʒækɪt/",
+      "pos": "n.",
+      "meaning": "外套",
+      "example": "Put on your jacket because it is cold.",
+      "exampleZh": "穿上你的外套，因為天氣很冷。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-037",
+      "unit": "Unit 4：身體與服裝",
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "pos": "n.",
+      "meaning": "帽子",
+      "example": "My sister bought a yellow hat for summer.",
+      "exampleZh": "我姊姊買了一頂黃色帽子迎接夏天。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-038",
+      "unit": "Unit 4：身體與服裝",
+      "word": "shoe",
+      "phonetic": "/ʃu/",
+      "pos": "n.",
+      "meaning": "鞋子",
+      "example": "My left shoe is wet from the rain.",
+      "exampleZh": "我的左腳鞋子被雨淋濕了。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-039",
+      "unit": "Unit 4：身體與服裝",
+      "word": "smile",
+      "phonetic": "/smaɪl/",
+      "pos": "v.",
+      "meaning": "微笑",
+      "example": "We always smile when we take a photo.",
+      "exampleZh": "我們拍照的時候總是會微笑。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-040",
+      "unit": "Unit 4：身體與服裝",
+      "word": "strong",
+      "phonetic": "/strɔŋ/",
+      "pos": "adj.",
+      "meaning": "強壯的",
+      "example": "Daily exercise helps you grow strong.",
+      "exampleZh": "每天運動可以幫助你變得強壯。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-041",
+      "unit": "Unit 5：居家與交通",
+      "word": "house",
+      "phonetic": "/haʊs/",
+      "pos": "n.",
+      "meaning": "房子",
+      "example": "Our house has a small front yard.",
+      "exampleZh": "我們的房子有一個小小的庭院。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-042",
+      "unit": "Unit 5：居家與交通",
+      "word": "room",
+      "phonetic": "/rum/",
+      "pos": "n.",
+      "meaning": "房間",
+      "example": "Please keep your room neat and tidy.",
+      "exampleZh": "請保持你的房間乾淨整齊。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-043",
+      "unit": "Unit 5：居家與交通",
+      "word": "bed",
+      "phonetic": "/bɛd/",
+      "pos": "n.",
+      "meaning": "床",
+      "example": "I make my bed right after I wake up.",
+      "exampleZh": "我一醒來就會整理我的床鋪。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-044",
+      "unit": "Unit 5：居家與交通",
+      "word": "chair",
+      "phonetic": "/tʃɛr/",
+      "pos": "n.",
+      "meaning": "椅子",
+      "example": "Please sit on this wooden chair.",
+      "exampleZh": "請坐這張木頭椅子。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-045",
+      "unit": "Unit 5：居家與交通",
+      "word": "clock",
+      "phonetic": "/klɑk/",
+      "pos": "n.",
+      "meaning": "時鐘",
+      "example": "The wall clock shows it is eight o'clock.",
+      "exampleZh": "牆上的時鐘顯示現在是八點鐘。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-046",
+      "unit": "Unit 5：居家與交通",
+      "word": "bus",
+      "phonetic": "/bʌs/",
+      "pos": "n.",
+      "meaning": "公車",
+      "example": "We wait for the school bus at the corner.",
+      "exampleZh": "我們在轉角等校車。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-047",
+      "unit": "Unit 5：居家與交通",
+      "word": "bike",
+      "phonetic": "/baɪk/",
+      "pos": "n.",
+      "meaning": "腳踏車",
+      "example": "Amy rides her blue bike in the park.",
+      "exampleZh": "艾咪在公園裡騎她的藍色腳踏車。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-048",
+      "unit": "Unit 5：居家與交通",
+      "word": "train",
+      "phonetic": "/tren/",
+      "pos": "n.",
+      "meaning": "火車",
+      "example": "The fast train arrives at the station on time.",
+      "exampleZh": "這班快車準時抵達車站。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-049",
+      "unit": "Unit 5：居家與交通",
+      "word": "road",
+      "phonetic": "/rod/",
+      "pos": "n.",
+      "meaning": "馬路；道路",
+      "example": "Look both ways before you cross the road.",
+      "exampleZh": "過馬路前要先左右看清楚。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-050",
+      "unit": "Unit 5：居家與交通",
+      "word": "park",
+      "phonetic": "/pɑrk/",
+      "pos": "n.",
+      "meaning": "公園",
+      "example": "Many families walk their dogs in the park.",
+      "exampleZh": "許多家庭在公園裡遛狗。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-051",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "blue",
+      "phonetic": "/blu/",
+      "pos": "adj.",
+      "meaning": "藍色的",
+      "example": "The sky looks clear and blue today.",
+      "exampleZh": "今天的天空看起來清澈又蔚藍。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-052",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "green",
+      "phonetic": "/grin/",
+      "pos": "adj.",
+      "meaning": "綠色的",
+      "example": "Fresh green leaves grow in spring.",
+      "exampleZh": "春天會長出新鮮的綠葉。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-053",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "yellow",
+      "phonetic": "/ˈjɛlo/",
+      "pos": "adj.",
+      "meaning": "黃色的",
+      "example": "I drew a big yellow sun on the paper.",
+      "exampleZh": "我在紙上畫了一顆大大的黃色太陽。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-054",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "morning",
+      "phonetic": "/ˈmɔrnɪŋ/",
+      "pos": "n.",
+      "meaning": "早上",
+      "example": "The sun rises in the east every morning.",
+      "exampleZh": "太陽每天早上從東方升起。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-055",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "night",
+      "phonetic": "/naɪt/",
+      "pos": "n.",
+      "meaning": "夜晚",
+      "example": "We can see bright stars at night.",
+      "exampleZh": "我們在夜晚可以看到明亮的星星。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-056",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "today",
+      "phonetic": "/təˈde/",
+      "pos": "n.",
+      "meaning": "今天",
+      "example": "We have music class today.",
+      "exampleZh": "我們今天有音樂課。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-057",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "pos": "v.",
+      "meaning": "跳躍",
+      "example": "Frogs can jump very high.",
+      "exampleZh": "青蛙可以跳得非常高。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-058",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "swim",
+      "phonetic": "/swɪm/",
+      "pos": "v.",
+      "meaning": "游泳",
+      "example": "My brother learned to swim last summer.",
+      "exampleZh": "我哥哥去年夏天學會了游泳。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-059",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "pos": "v.",
+      "meaning": "唱歌",
+      "example": "Let us sing a birthday song for Mom.",
+      "exampleZh": "我們一起為媽媽唱一首生日快樂歌吧。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-060",
+      "unit": "Unit 6：顏色、時間與動作",
+      "word": "draw",
+      "phonetic": "/drɔ/",
+      "pos": "v.",
+      "meaning": "畫畫",
+      "example": "I like to draw cute animals with crayons.",
+      "exampleZh": "我喜歡用蠟筆畫可愛的動物。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-061",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "spring",
+      "phonetic": "/sprɪŋ/",
+      "pos": "n.",
+      "meaning": "春天",
+      "example": "Colorful flowers bloom everywhere in spring.",
+      "exampleZh": "春天時五彩繽紛的花朵處處盛開。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-062",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "summer",
+      "phonetic": "/ˈsʌmɚ/",
+      "pos": "n.",
+      "meaning": "夏天",
+      "example": "We eat cold watermelon in summer.",
+      "exampleZh": "我們在夏天吃冰涼的西瓜。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-063",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "autumn",
+      "phonetic": "/ˈɔtəm/",
+      "pos": "n.",
+      "meaning": "秋天",
+      "example": "Cool breezes blow during autumn.",
+      "exampleZh": "秋天時會吹起涼爽的微風。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-064",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "winter",
+      "phonetic": "/ˈwɪntɚ/",
+      "pos": "n.",
+      "meaning": "冬天",
+      "example": "Wear a warm scarf in winter.",
+      "exampleZh": "冬天時要戴上保暖的圍巾。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-065",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "weekend",
+      "phonetic": "/ˈwikˌɛnd/",
+      "pos": "n.",
+      "meaning": "週末",
+      "example": "My family visits Grandma every weekend.",
+      "exampleZh": "我們家每個週末都會去探望奶奶。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-066",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "holiday",
+      "phonetic": "/ˈhɑləˌde/",
+      "pos": "n.",
+      "meaning": "假日；節日",
+      "example": "Lunar New Year is an important holiday.",
+      "exampleZh": "農曆新年是一個重要的節日。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-067",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "birthday",
+      "phonetic": "/ˈbɝθˌde/",
+      "pos": "n.",
+      "meaning": "生日",
+      "example": "Happy birthday to my little sister!",
+      "exampleZh": "祝我的小妹妹生日快樂！",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-068",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "party",
+      "phonetic": "/ˈpɑrtɪ/",
+      "pos": "n.",
+      "meaning": "派對；聚會",
+      "example": "We decorated the room for the party.",
+      "exampleZh": "我們為了派對布置了房間。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-069",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "gift",
+      "phonetic": "/gɪft/",
+      "pos": "n.",
+      "meaning": "禮物",
+      "example": "Thank you for this thoughtful gift.",
+      "exampleZh": "謝謝你送的這份貼心禮物。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-070",
+      "unit": "Unit 7：季節、時間與節慶",
+      "word": "candle",
+      "phonetic": "/ˈkændəl/",
+      "pos": "n.",
+      "meaning": "蠟燭",
+      "example": "Make a wish and blow out the candle.",
+      "exampleZh": "許個願然後吹熄蠟燭。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-071",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "music",
+      "phonetic": "/ˈmjuzɪk/",
+      "pos": "n.",
+      "meaning": "音樂",
+      "example": "Listening to soft music helps me relax.",
+      "exampleZh": "聽輕柔的音樂能幫助我放鬆。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-072",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "movie",
+      "phonetic": "/ˈmuvɪ/",
+      "pos": "n.",
+      "meaning": "電影",
+      "example": "We watched a funny cartoon movie.",
+      "exampleZh": "我們看了一部有趣的卡通電影。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-073",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "sport",
+      "phonetic": "/spɔrt/",
+      "pos": "n.",
+      "meaning": "運動",
+      "example": "Swimming is my favorite summer sport.",
+      "exampleZh": "游泳是我最喜歡的夏季運動。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-074",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "soccer",
+      "phonetic": "/ˈsɑkɚ/",
+      "pos": "n.",
+      "meaning": "足球",
+      "example": "The boys play soccer after school.",
+      "exampleZh": "男孩們放學後會踢足球。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-075",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "tennis",
+      "phonetic": "/ˈtɛnɪs/",
+      "pos": "n.",
+      "meaning": "網球",
+      "example": "My uncle teaches me how to play tennis.",
+      "exampleZh": "我叔叔教我怎麼打網球。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-076",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "dance",
+      "phonetic": "/dæns/",
+      "pos": "v.",
+      "meaning": "跳舞",
+      "example": "They love to dance to cheerful songs.",
+      "exampleZh": "他們喜歡跟著歡快的歌曲跳舞。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-077",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "kitchen",
+      "phonetic": "/ˈkɪtʃən/",
+      "pos": "n.",
+      "meaning": "廚房",
+      "example": "Something smells great in the kitchen.",
+      "exampleZh": "廚房裡飄出好香的味道。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-078",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "garden",
+      "phonetic": "/ˈgɑrdən/",
+      "pos": "n.",
+      "meaning": "花園",
+      "example": "Grandpa waters the plants in the garden.",
+      "exampleZh": "爺爺在花園裡幫植物澆水。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-079",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "market",
+      "phonetic": "/ˈmɑrkɪt/",
+      "pos": "n.",
+      "meaning": "市場",
+      "example": "We buy fresh fruit at the morning market.",
+      "exampleZh": "我們在早市買新鮮的水果。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-080",
+      "unit": "Unit 8：興趣、運動與地點",
+      "word": "hospital",
+      "phonetic": "/ˈhɑspɪtəl/",
+      "pos": "n.",
+      "meaning": "醫院",
+      "example": "Doctors and nurses work at the hospital.",
+      "exampleZh": "醫生和護理師在醫院工作。",
+      "cefr": "A2"
+    },
+    {
+      "id": "elem-081",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "neighbor",
+      "phonetic": "/ˈnebɚ/",
+      "phoneticUk": "/ˈneɪ.bər/",
+      "pos": "n.",
+      "meaning": "鄰居",
+      "definitionEn": "Someone who lives very close to you.",
+      "collocations": [
+        "next-door neighbor",
+        "friendly neighbor"
+      ],
+      "synonyms": [
+        "resident"
+      ],
+      "example": "Our kind neighbor shared sweet oranges with us.",
+      "exampleZh": "我們親切的鄰居分了甜橘子給我們。",
+      "syllables": "neigh·bor",
+      "antonyms": [
+        "stranger"
+      ],
+      "etymology": "源自古英語 nēah（附近）+ gebūr（農夫／居民），字面意思是「住在附近的居民」。"
+    },
+    {
+      "id": "elem-082",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "bridge",
+      "phonetic": "/brɪdʒ/",
+      "phoneticUk": "/brɪdʒ/",
+      "pos": "n.",
+      "meaning": "橋樑",
+      "definitionEn": "A structure built over a river or road so people can cross.",
+      "collocations": [
+        "cross the bridge",
+        "stone bridge",
+        "wooden bridge"
+      ],
+      "synonyms": [
+        "overpass"
+      ],
+      "example": "We walked across the wooden bridge over the stream.",
+      "exampleZh": "我們走過小溪上的木橋。",
+      "syllables": "bridge",
+      "etymology": "源自古英語 brycg，指橫跨河流或道路的通道，也常比喻連結人與人之間的橋樑。"
+    },
+    {
+      "id": "elem-083",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "corner",
+      "phonetic": "/ˈkɔrnɚ/",
+      "phoneticUk": "/ˈkɔː.nər/",
+      "pos": "n.",
+      "meaning": "轉角；角落",
+      "definitionEn": "The point or area where two lines, walls, or roads meet.",
+      "collocations": [
+        "around the corner",
+        "street corner",
+        "in the corner"
+      ],
+      "synonyms": [
+        "angle",
+        "bend"
+      ],
+      "example": "There is a cozy bakery at the street corner.",
+      "exampleZh": "街角有一家溫馨的麵包店。",
+      "syllables": "cor·ner",
+      "antonyms": [
+        "center"
+      ],
+      "etymology": "源自古法語 cornier（角），與拉丁文 cornu（角、號角）同源，指兩條邊線交會處。"
+    },
+    {
+      "id": "elem-084",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "pocket",
+      "phonetic": "/ˈpɑkɪt/",
+      "phoneticUk": "/ˈpɒk.ɪt/",
+      "pos": "n.",
+      "meaning": "口袋",
+      "definitionEn": "A small bag sewn into clothing for carrying small objects.",
+      "collocations": [
+        "coat pocket",
+        "pocket money",
+        "front pocket"
+      ],
+      "synonyms": [
+        "pouch"
+      ],
+      "example": "He found a shiny coin inside his jacket pocket.",
+      "exampleZh": "他在外套口袋裡找到一枚亮晶晶的硬幣。",
+      "syllables": "pock·et",
+      "etymology": "源自古法語 poquet（小袋子），是 poke（大布袋）的小型形式，後來專指衣服上的口袋。"
+    },
+    {
+      "id": "elem-085",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "blanket",
+      "phonetic": "/ˈblæŋkɪt/",
+      "phoneticUk": "/ˈblæŋ.kɪt/",
+      "pos": "n.",
+      "meaning": "毛毯；毯子",
+      "definitionEn": "A thick, soft cover used on a bed to keep warm.",
+      "collocations": [
+        "warm blanket",
+        "picnic blanket",
+        "soft blanket"
+      ],
+      "synonyms": [
+        "quilt",
+        "cover"
+      ],
+      "example": "She wrapped herself in a warm blanket on the sofa.",
+      "exampleZh": "她在沙發上用溫暖的毯子裹住自己。",
+      "syllables": "blan·ket",
+      "etymology": "源自古法語 blanchet（白色羊毛織物），與 blanc（白色）同源，原指淺色保暖毛毯。"
+    },
+    {
+      "id": "elem-086",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "mirror",
+      "phonetic": "/ˈmɪrɚ/",
+      "phoneticUk": "/ˈmɪr.ər/",
+      "pos": "n.",
+      "meaning": "鏡子",
+      "definitionEn": "A piece of glass with a shiny surface that shows your reflection.",
+      "collocations": [
+        "look in the mirror",
+        "wall mirror"
+      ],
+      "synonyms": [
+        "looking glass"
+      ],
+      "example": "I checked my hair in the bathroom mirror.",
+      "exampleZh": "我在浴室的鏡子裡整理了一下頭髮。",
+      "syllables": "mir·ror",
+      "etymology": "源自拉丁文 mirari（觀看、驚嘆），透過古法語進入英語，原意為「用來照看的器具」。"
+    },
+    {
+      "id": "elem-087",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "umbrella",
+      "phonetic": "/ʌmˈbrɛlə/",
+      "phoneticUk": "/ʌmˈbrel.ə/",
+      "pos": "n.",
+      "meaning": "雨傘",
+      "definitionEn": "A folding object you hold over your head to stay dry in the rain.",
+      "collocations": [
+        "open an umbrella",
+        "folding umbrella",
+        "take an umbrella"
+      ],
+      "synonyms": [
+        "parasol"
+      ],
+      "example": "Bring a folding umbrella when the sky looks gray.",
+      "exampleZh": "天空灰濛濛的時候記得帶把摺疊傘。",
+      "syllables": "um·brel·la",
+      "etymology": "源自義大利文 ombrella（小陰影），來自拉丁文 umbra（影子），最早其實是用來遮陽而非擋雨！"
+    },
+    {
+      "id": "elem-088",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "lantern",
+      "phonetic": "/ˈlæntɚn/",
+      "phoneticUk": "/ˈlæn.tən/",
+      "pos": "n.",
+      "meaning": "燈籠",
+      "definitionEn": "A light inside a container with a handle that you can carry.",
+      "collocations": [
+        "paper lantern",
+        "sky lantern",
+        "Lantern Festival"
+      ],
+      "synonyms": [
+        "lamp"
+      ],
+      "example": "Each child carries a glowing paper lantern during the festival.",
+      "exampleZh": "每個孩子在節慶時都提著一個發亮的紙燈籠。",
+      "syllables": "lan·tern",
+      "etymology": "源自希臘文 lampter（火炬、燈），經拉丁文與古法語演變，指有外罩保護火焰的手提燈。"
+    },
+    {
+      "id": "elem-089",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "journey",
+      "phonetic": "/ˈdʒɝnɪ/",
+      "phoneticUk": "/ˈdʒɜː.ni/",
+      "pos": "n.",
+      "meaning": "旅程；旅行",
+      "definitionEn": "The act of travelling from one place to another.",
+      "collocations": [
+        "long journey",
+        "safe journey",
+        "begin a journey"
+      ],
+      "synonyms": [
+        "trip",
+        "voyage"
+      ],
+      "example": "Our train journey along the east coast was unforgettable.",
+      "exampleZh": "我們沿著東海岸的火車旅程令人難忘。",
+      "syllables": "jour·ney",
+      "antonyms": [
+        "stay"
+      ],
+      "etymology": "源自古法語 journee（一天、一天的路程），與 journal（日記）同源，原指「一日的行程」。"
+    },
+    {
+      "id": "elem-090",
+      "unit": "Unit 9：劍橋 A2 日常探索詞彙",
+      "cefr": "A2",
+      "word": "adventure",
+      "phonetic": "/ædˈvɛntʃɚ/",
+      "phoneticUk": "/ədˈven.tʃər/",
+      "pos": "n.",
+      "meaning": "冒險；奇遇",
+      "definitionEn": "An unusual, exciting, and possibly daring experience.",
+      "collocations": [
+        "exciting adventure",
+        "go on an adventure",
+        "adventure story"
+      ],
+      "synonyms": [
+        "quest",
+        "expedition"
+      ],
+      "example": "Every new book takes readers on a fun adventure.",
+      "exampleZh": "每一本新書都帶讀者踏上一場有趣的冒險。",
+      "syllables": "ad·ven·ture",
+      "antonyms": [
+        "routine"
+      ],
+      "etymology": "源自拉丁文 adventurus（即將發生的事），由 ad-（朝向）+ venire（來到）組成，引申為未知的冒險。"
+    },
+    {
+      "id": "elem-091",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A1",
+      "word": "doctor",
+      "syllables": "doc·tor",
+      "phonetic": "/ˈdɑktɚ/",
+      "phoneticUk": "/ˈdɒk.tər/",
+      "pos": "n.",
+      "meaning": "醫生；博士",
+      "definitionEn": "A person trained to treat people who are ill or injured.",
+      "collocations": [
+        "see a doctor",
+        "family doctor",
+        "animal doctor"
+      ],
+      "synonyms": [
+        "physician"
+      ],
+      "etymology": "源自拉丁文 docēre（教導），原本指學問淵博的「老師／博士」，後來也尊稱專業醫師。",
+      "example": "The kind doctor checked my temperature carefully.",
+      "exampleZh": "親切的醫生仔細幫我量了體溫。"
+    },
+    {
+      "id": "elem-092",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A1",
+      "word": "nurse",
+      "syllables": "nurse",
+      "phonetic": "/nɝs/",
+      "phoneticUk": "/nɜːs/",
+      "pos": "n.",
+      "meaning": "護理師",
+      "definitionEn": "A trained medical worker who cares for sick or injured people.",
+      "collocations": [
+        "school nurse",
+        "hospital nurse"
+      ],
+      "synonyms": [
+        "caregiver"
+      ],
+      "etymology": "源自拉丁文 nutrire（滋養、照護，同 nutrition 營養），指細心照護病患的醫療專業人員。",
+      "example": "The school nurse put a bandage on my knee.",
+      "exampleZh": "學校護理師幫我的膝蓋貼上OK繃。"
+    },
+    {
+      "id": "elem-093",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A2",
+      "word": "pilot",
+      "syllables": "pi·lot",
+      "phonetic": "/ˈpaɪlət/",
+      "phoneticUk": "/ˈpaɪ.lət/",
+      "pos": "n.",
+      "meaning": "機師；飛行員",
+      "definitionEn": "A person who flies an aircraft.",
+      "collocations": [
+        "airline pilot",
+        "pilot license"
+      ],
+      "synonyms": [
+        "aviator"
+      ],
+      "etymology": "源自義大利文 pilota（領航舵手），原本指帶領船隻進出港口的領港員，航空時代指飛機駕駛員。",
+      "example": "My cousin dreams of becoming an airline pilot.",
+      "exampleZh": "我表哥夢想成為一名航空機師。"
+    },
+    {
+      "id": "elem-094",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A2",
+      "word": "chef",
+      "syllables": "chef",
+      "phonetic": "/ʃɛf/",
+      "phoneticUk": "/ʃef/",
+      "pos": "n.",
+      "meaning": "主廚；廚師",
+      "definitionEn": "A skilled professional cook, especially the head cook in a restaurant.",
+      "collocations": [
+        "head chef",
+        "pastry chef",
+        "famous chef"
+      ],
+      "synonyms": [
+        "cook"
+      ],
+      "etymology": "源自法文 chef de cuisine（廚房之首），與英文 chief（首領）同源，專指專業主廚。",
+      "example": "The chef prepared fresh pasta for all the guests.",
+      "exampleZh": "主廚為所有客人準備了新鮮義大利麵。"
+    },
+    {
+      "id": "elem-095",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A2",
+      "word": "baker",
+      "syllables": "bak·er",
+      "phonetic": "/ˈbekɚ/",
+      "phoneticUk": "/ˈbeɪ.kər/",
+      "pos": "n.",
+      "meaning": "烘焙師；麵包師",
+      "definitionEn": "A person whose job is making and selling bread and cakes.",
+      "collocations": [
+        "local baker",
+        "pastry baker"
+      ],
+      "synonyms": [],
+      "etymology": "由動詞 bake（烘焙）加上表示「從事者」的字尾 -er 構成。",
+      "example": "The friendly baker wakes up at dawn to make bread.",
+      "exampleZh": "親切的麵包師黎明就起床做麵包。"
+    },
+    {
+      "id": "elem-096",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A1",
+      "word": "farmer",
+      "syllables": "farm·er",
+      "phonetic": "/ˈfɑrmɚ/",
+      "phoneticUk": "/ˈfɑː.mər/",
+      "pos": "n.",
+      "meaning": "農夫",
+      "definitionEn": "A person who owns or works on a farm growing food or raising animals.",
+      "collocations": [
+        "rice farmer",
+        "dairy farmer",
+        "local farmer"
+      ],
+      "synonyms": [
+        "grower"
+      ],
+      "etymology": "由 farm（農場）+ -er（人）組成，指辛勤耕作農田的農夫。",
+      "example": "The farmer harvests golden rice in autumn.",
+      "exampleZh": "農夫在秋天收割金黃色的稻米。"
+    },
+    {
+      "id": "elem-097",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A2",
+      "word": "artist",
+      "syllables": "art·ist",
+      "phonetic": "/ˈɑrtɪst/",
+      "phoneticUk": "/ˈɑː.tɪst/",
+      "pos": "n.",
+      "meaning": "藝術家；畫家",
+      "definitionEn": "Someone who creates paintings, drawings, music, or other art.",
+      "collocations": [
+        "talented artist",
+        "street artist",
+        "comic artist"
+      ],
+      "synonyms": [
+        "painter",
+        "creator"
+      ],
+      "etymology": "由 art（藝術）加上表示「專家」的字尾 -ist 構成。",
+      "example": "The young artist painted a bright mural on the wall.",
+      "exampleZh": "這位年輕藝術家在牆上畫了一幅明亮的壁畫。"
+    },
+    {
+      "id": "elem-098",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A2",
+      "word": "singer",
+      "syllables": "sing·er",
+      "phonetic": "/ˈsɪŋɚ/",
+      "phoneticUk": "/ˈsɪŋ.ər/",
+      "pos": "n.",
+      "meaning": "歌手",
+      "definitionEn": "A person who sings, especially as a profession.",
+      "collocations": [
+        "pop singer",
+        "lead singer",
+        "famous singer"
+      ],
+      "synonyms": [
+        "vocalist"
+      ],
+      "etymology": "由動詞 sing（唱歌）+ -er 構成，指擅長唱歌的歌手。",
+      "example": "Everyone clapped loudly for the talented singer.",
+      "exampleZh": "每個人都為這位才華洋溢的歌手大聲鼓掌。"
+    },
+    {
+      "id": "elem-099",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A1",
+      "word": "driver",
+      "syllables": "driv·er",
+      "phonetic": "/ˈdraɪvɚ/",
+      "phoneticUk": "/ˈdraɪ.vər/",
+      "pos": "n.",
+      "meaning": "司機；駕駛員",
+      "definitionEn": "Someone who drives a bus, car, train, or taxi.",
+      "collocations": [
+        "bus driver",
+        "taxi driver",
+        "safe driver"
+      ],
+      "synonyms": [
+        "motorist"
+      ],
+      "etymology": "由動詞 drive（駕駛）+ -er 構成，日常上學常遇到 bus driver（公車司機）。",
+      "example": "Say thank you to the bus driver when getting off.",
+      "exampleZh": "下車時記得向公車司機說聲謝謝。",
+      "antonyms": [
+        "pedestrian"
+      ]
+    },
+    {
+      "id": "elem-100",
+      "unit": "Unit 10：職業與夢想人物",
+      "cefr": "A2",
+      "word": "firefighter",
+      "syllables": "fire·fight·er",
+      "phonetic": "/ˈfaɪrˌfaɪtɚ/",
+      "phoneticUk": "/ˈfaɪəˌfaɪ.tər/",
+      "pos": "n.",
+      "meaning": "消防員",
+      "definitionEn": "A brave person whose job is to stop fires and rescue people.",
+      "collocations": [
+        "brave firefighter",
+        "volunteer firefighter"
+      ],
+      "synonyms": [
+        "rescuer"
+      ],
+      "etymology": "由 fire（火）+ fighter（戰鬥者）組成的複合字，展現衝入火場救人的英勇形象。",
+      "example": "The brave firefighter rescued the kitten from the roof.",
+      "exampleZh": "勇敢的消防員從屋頂救下了那隻小貓。"
+    },
+    {
+      "id": "elem-101",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "rainbow",
+      "syllables": "rain·bow",
+      "phonetic": "/ˈrenˌbo/",
+      "phoneticUk": "/ˈreɪn.bəʊ/",
+      "pos": "n.",
+      "meaning": "彩虹",
+      "definitionEn": "A curved band of seven colors that appears in the sky after rain.",
+      "collocations": [
+        "bright rainbow",
+        "double rainbow",
+        "rainbow colors"
+      ],
+      "synonyms": [],
+      "etymology": "由 rain（雨）+ bow（弓）組成，生動描繪雨後天際如彩弓般的弧形光帶。",
+      "example": "We spotted a bright rainbow after the summer shower.",
+      "exampleZh": "午後陣雨過後，我們看到一道明亮的彩虹。"
+    },
+    {
+      "id": "elem-102",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "thunder",
+      "syllables": "thun·der",
+      "phonetic": "/ˈθʌndɚ/",
+      "phoneticUk": "/ˈθʌn.dər/",
+      "pos": "n.",
+      "meaning": "雷聲",
+      "definitionEn": "The loud rumbling sound heard in the sky during a storm.",
+      "collocations": [
+        "loud thunder",
+        "thunder and lightning",
+        "roll of thunder"
+      ],
+      "synonyms": [],
+      "etymology": "源自古英語 þunor，與北歐雷神索爾（Thor）及星期四（Thursday）有著共同詞源！",
+      "example": "Our puppy hid under the bed during the loud thunder.",
+      "exampleZh": "響雷轟鳴時，我們的小狗躲到了床底下。"
+    },
+    {
+      "id": "elem-103",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "storm",
+      "syllables": "storm",
+      "phonetic": "/stɔrm/",
+      "phoneticUk": "/stɔːm/",
+      "pos": "n.",
+      "meaning": "暴風雨",
+      "definitionEn": "Very bad weather with strong wind and heavy rain or snow.",
+      "collocations": [
+        "heavy storm",
+        "summer storm",
+        "weather the storm"
+      ],
+      "synonyms": [
+        "tempest"
+      ],
+      "etymology": "源自古英語 storm，除了指惡劣天候，也常比喻人生遇到的風浪挑戰。",
+      "example": "Stay indoors safely until the storm passes.",
+      "exampleZh": "在暴風雨過去前請安全地待在室內。",
+      "antonyms": [
+        "calm"
+      ]
+    },
+    {
+      "id": "elem-104",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "breeze",
+      "syllables": "breeze",
+      "phonetic": "/briz/",
+      "phoneticUk": "/briːz/",
+      "pos": "n.",
+      "meaning": "微風",
+      "definitionEn": "A light and pleasant wind.",
+      "collocations": [
+        "cool breeze",
+        "sea breeze",
+        "gentle breeze"
+      ],
+      "synonyms": [
+        "gentle wind"
+      ],
+      "etymology": "源自西班牙文 brisa（東北季風），在英文裡特指令人感到涼爽舒適的微風。",
+      "example": "A gentle sea breeze cooled us down at the harbor.",
+      "exampleZh": "一陣輕柔的海風讓在港口的我們涼快起來。",
+      "antonyms": [
+        "gale"
+      ]
+    },
+    {
+      "id": "elem-105",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "planet",
+      "syllables": "plan·et",
+      "phonetic": "/ˈplænɪt/",
+      "phoneticUk": "/ˈplæn.ɪt/",
+      "pos": "n.",
+      "meaning": "行星",
+      "definitionEn": "A large round object in space that moves around a star like the sun.",
+      "collocations": [
+        "blue planet",
+        "solar planet",
+        "protect our planet"
+      ],
+      "synonyms": [
+        "world"
+      ],
+      "etymology": "源自希臘文 planētēs（漫遊者），古人觀察行星在夜空中的位置會緩慢移動而如此命名！",
+      "example": "Mars is the fourth planet from the sun.",
+      "exampleZh": "火星是距離太陽第四近的行星。"
+    },
+    {
+      "id": "elem-106",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "earth",
+      "syllables": "earth",
+      "phonetic": "/ɝθ/",
+      "phoneticUk": "/ɜːθ/",
+      "pos": "n.",
+      "meaning": "地球；泥土",
+      "definitionEn": "The planet we live on, or the soil where plants grow.",
+      "collocations": [
+        "planet earth",
+        "save the earth",
+        "on earth"
+      ],
+      "synonyms": [
+        "globe",
+        "world"
+      ],
+      "etymology": "源自古英語 eorþe（大地、土壤），是太陽系唯一名稱不源自希臘羅馬神話的行星。",
+      "example": "Water covers most of the surface of the earth.",
+      "exampleZh": "水覆蓋了地球大部分的表面。"
+    },
+    {
+      "id": "elem-107",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "rocket",
+      "syllables": "rock·et",
+      "phonetic": "/ˈrɑkɪt/",
+      "phoneticUk": "/ˈrɒk.ɪt/",
+      "pos": "n.",
+      "meaning": "火箭",
+      "definitionEn": "A tall tube-shaped spacecraft pushed into space by powerful engines.",
+      "collocations": [
+        "space rocket",
+        "launch a rocket",
+        "rocket ship"
+      ],
+      "synonyms": [
+        "spacecraft"
+      ],
+      "etymology": "源自義大利文 rocchetta（小紡錘），因為早期煙火與火箭的長條形狀像紡織用的線軸。",
+      "example": "The space rocket lifted off smoothly into the sky.",
+      "exampleZh": "太空火箭順利升空飛向天際。"
+    },
+    {
+      "id": "elem-108",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "mountain",
+      "syllables": "moun·tain",
+      "phonetic": "/ˈmaʊntən/",
+      "phoneticUk": "/ˈmaʊn.tɪn/",
+      "pos": "n.",
+      "meaning": "高山；山脈",
+      "definitionEn": "A very high hill rising steeply above the surrounding land.",
+      "collocations": [
+        "climb a mountain",
+        "high mountain",
+        "mountain peak"
+      ],
+      "synonyms": [
+        "peak"
+      ],
+      "etymology": "源自拉丁文 mons / montis（山），台灣擁有超過兩百座海拔三千公尺以上的高山。",
+      "example": "Fresh snow covered the top of the high mountain.",
+      "exampleZh": "新雪覆蓋了高山的山頂。",
+      "antonyms": [
+        "valley"
+      ]
+    },
+    {
+      "id": "elem-109",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "volcano",
+      "syllables": "vol·ca·no",
+      "phonetic": "/vɑlˈkeno/",
+      "phoneticUk": "/vɒlˈkeɪ.nəʊ/",
+      "pos": "n.",
+      "meaning": "火山",
+      "definitionEn": "A mountain with a hole at the top through which hot lava can erupt.",
+      "collocations": [
+        "active volcano",
+        "sleeping volcano"
+      ],
+      "synonyms": [],
+      "etymology": "源自羅馬火神與鍛造之神 Vulcan（伏爾甘），古羅馬人相信火山口下方就是他的鐵匠鋪！",
+      "example": "We learned how a volcano forms in science class.",
+      "exampleZh": "我們在自然課學習了火山是如何形成的。"
+    },
+    {
+      "id": "elem-110",
+      "unit": "Unit 11：自然奇觀與宇宙探索",
+      "cefr": "A2",
+      "word": "waterfall",
+      "syllables": "wa·ter·fall",
+      "phonetic": "/ˈwɔtɚˌfɔl/",
+      "phoneticUk": "/ˈwɔː.tə.fɔːl/",
+      "pos": "n.",
+      "meaning": "瀑布",
+      "definitionEn": "A place where water from a river drops straight down over steep rocks.",
+      "collocations": [
+        "tall waterfall",
+        "hidden waterfall"
+      ],
+      "synonyms": [
+        "cascade"
+      ],
+      "etymology": "由 water（水）+ fall（落下）組成的直覺複合字，描繪河水從高處飛瀉而下的壯麗景觀。",
+      "example": "Hikers rested beside the cool waterfall in the hills.",
+      "exampleZh": "登山客在山裡清涼的瀑布旁休息。"
+    },
+    {
+      "id": "elem-111",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A1",
+      "word": "classroom",
+      "syllables": "class·room",
+      "phonetic": "/ˈklæsˌrum/",
+      "phoneticUk": "/ˈklɑːs.ruːm/",
+      "pos": "n.",
+      "meaning": "教室",
+      "definitionEn": "A room in a school where students have lessons.",
+      "collocations": [
+        "clean classroom",
+        "in the classroom",
+        "classroom rules"
+      ],
+      "synonyms": [],
+      "etymology": "由 class（班級／課程）+ room（房間）合成，是學生每天最熟悉的學習空間。",
+      "example": "Our classroom has bright windows and colorful posters.",
+      "exampleZh": "我們的教室有明亮的窗戶和彩色海報。"
+    },
+    {
+      "id": "elem-112",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "notebook",
+      "syllables": "note·book",
+      "phonetic": "/ˈnotˌbʊk/",
+      "phoneticUk": "/ˈnəʊt.bʊk/",
+      "pos": "n.",
+      "meaning": "筆記本",
+      "definitionEn": "A small book of blank or lined pages for writing notes.",
+      "collocations": [
+        "write in a notebook",
+        "science notebook"
+      ],
+      "synonyms": [
+        "notepad",
+        "journal"
+      ],
+      "etymology": "由 note（筆記）+ book（書本）組成，用來隨手記錄課堂重點與靈感。",
+      "example": "I draw vocabulary doodles in my English notebook.",
+      "exampleZh": "我在我的英文筆記本裡畫單字小塗鴉。"
+    },
+    {
+      "id": "elem-113",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "backpack",
+      "syllables": "back·pack",
+      "phonetic": "/ˈbækˌpæk/",
+      "phoneticUk": "/ˈbæk.pæk/",
+      "pos": "n.",
+      "meaning": "後背包；書包",
+      "definitionEn": "A bag carried on the back with two shoulder straps.",
+      "collocations": [
+        "school backpack",
+        "pack a backpack",
+        "light backpack"
+      ],
+      "synonyms": [
+        "rucksack",
+        "schoolbag"
+      ],
+      "etymology": "由 back（背部）+ pack（包裹）合成，是美式英語最常用的書包／雙肩包說法。",
+      "example": "Pack your pencil case inside your backpack tonight.",
+      "exampleZh": "今晚記得把鉛筆盒收進書包裡。"
+    },
+    {
+      "id": "elem-114",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "crayon",
+      "syllables": "cray·on",
+      "phonetic": "/ˈkreɑn/",
+      "phoneticUk": "/ˈkreɪ.ɒn/",
+      "pos": "n.",
+      "meaning": "蠟筆",
+      "definitionEn": "A small stick of colored wax used for drawing.",
+      "collocations": [
+        "box of crayons",
+        "wax crayon",
+        "blue crayon"
+      ],
+      "synonyms": [],
+      "etymology": "源自法文 crayon（鉛筆／粉筆），字根與拉丁文 creta（白堊土）同源。",
+      "example": "May I borrow your green crayon to color this leaf?",
+      "exampleZh": "我可以借你的綠色蠟筆來幫葉子上色嗎？"
+    },
+    {
+      "id": "elem-115",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "uniform",
+      "syllables": "u·ni·form",
+      "phonetic": "/ˈjunəˌfɔrm/",
+      "phoneticUk": "/ˈjuː.nɪ.fɔːm/",
+      "pos": "n.",
+      "meaning": "制服",
+      "definitionEn": "Special clothes worn by all members of a school or group.",
+      "collocations": [
+        "school uniform",
+        "wear a uniform",
+        "sports uniform"
+      ],
+      "synonyms": [],
+      "etymology": "源自拉丁文 uni-（單一、統一）+ forma（樣式），字面意思就是「統一樣式的服裝」。",
+      "example": "Students wear their neat school uniform on Mondays.",
+      "exampleZh": "學生們星期一會穿著整齊的學校制服。"
+    },
+    {
+      "id": "elem-116",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "recess",
+      "syllables": "re·cess",
+      "phonetic": "/ˈrisɛs/",
+      "phoneticUk": "/rɪˈses/",
+      "pos": "n.",
+      "meaning": "下課休息時間",
+      "definitionEn": "A short break between school lessons when children can play outside.",
+      "collocations": [
+        "during recess",
+        "recess bell",
+        "play at recess"
+      ],
+      "synonyms": [
+        "break",
+        "playtime"
+      ],
+      "etymology": "源自拉丁文 recedere（退後、暫停），在美式校園中專指最受期待的下課遊戲時間！",
+      "example": "We play jump rope on the playground during recess.",
+      "exampleZh": "我們下課休息時間在操場上玩跳繩。"
+    },
+    {
+      "id": "elem-117",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "share",
+      "syllables": "share",
+      "phonetic": "/ʃɛr/",
+      "phoneticUk": "/ʃeər/",
+      "pos": "v.",
+      "meaning": "分享；共用",
+      "definitionEn": "To divide something with others or let someone else use it too.",
+      "collocations": [
+        "share with friends",
+        "share ideas",
+        "fair share"
+      ],
+      "synonyms": [
+        "divide"
+      ],
+      "etymology": "源自古英語 scearu（切分的部分），強調把美好的東西分給大家一起享用。",
+      "example": "Good friends always share snacks and funny stories.",
+      "exampleZh": "好朋友總是會分享點心和有趣的故事。",
+      "antonyms": [
+        "hoard"
+      ]
+    },
+    {
+      "id": "elem-118",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "honest",
+      "syllables": "hon·est",
+      "phonetic": "/ˈɑnɪst/",
+      "phoneticUk": "/ˈɒn.ɪst/",
+      "pos": "adj.",
+      "meaning": "誠實的",
+      "definitionEn": "Always telling the truth and never cheating or stealing.",
+      "collocations": [
+        "be honest",
+        "honest answer",
+        "honest person"
+      ],
+      "synonyms": [
+        "truthful",
+        "sincere"
+      ],
+      "etymology": "源自拉丁文 honestus（受尊敬的、光榮的），注意字首 h 不發音（an honest boy）。",
+      "example": "Everyone trusts Mia because she is always honest.",
+      "exampleZh": "每個人都信任米亞，因為她總是非常誠實。",
+      "antonyms": [
+        "dishonest"
+      ]
+    },
+    {
+      "id": "elem-119",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "brave",
+      "syllables": "brave",
+      "phonetic": "/brev/",
+      "phoneticUk": "/breɪv/",
+      "pos": "adj.",
+      "meaning": "勇敢的",
+      "definitionEn": "Showing courage and not being afraid to face difficult things.",
+      "collocations": [
+        "be brave",
+        "brave heart",
+        "brave act"
+      ],
+      "synonyms": [
+        "courageous",
+        "bold"
+      ],
+      "etymology": "源自義大利文 bravo（英勇、太棒了！），形容面對挑戰依然不退縮的勇氣。",
+      "example": "It was brave of him to speak in front of the class.",
+      "exampleZh": "他敢在全班面前發表演說非常勇敢。",
+      "antonyms": [
+        "cowardly",
+        "timid"
+      ]
+    },
+    {
+      "id": "elem-120",
+      "unit": "Unit 12：校園生活與好品格",
+      "cefr": "A2",
+      "word": "tidy",
+      "syllables": "ti·dy",
+      "phonetic": "/ˈtaɪdɪ/",
+      "phoneticUk": "/ˈtaɪ.di/",
+      "pos": "adj.",
+      "meaning": "整潔的；整齊的",
+      "definitionEn": "Arranged neatly with everything in its proper place.",
+      "collocations": [
+        "neat and tidy",
+        "tidy room",
+        "keep tidy"
+      ],
+      "synonyms": [
+        "neat",
+        "orderly"
+      ],
+      "etymology": "源自中古英語 tidy（合時宜的、狀況良好的），與 tide（潮汐／時間）同源，引申為井然有序。",
+      "example": "Keep your study desk tidy so you can find things fast.",
+      "exampleZh": "保持書桌整潔，這樣你就能快速找到東西。",
+      "antonyms": [
+        "messy",
+        "untidy"
+      ]
+    },
+    {
+      "id": "elem-121",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "recipe",
+      "syllables": "rec·i·pe",
+      "phonetic": "/ˈrɛsəpɪ/",
+      "phoneticUk": "/ˈres.ɪ.pi/",
+      "pos": "n.",
+      "meaning": "食譜；秘訣",
+      "definitionEn": "A set of instructions telling you how to prepare and cook a dish.",
+      "collocations": [
+        "family recipe",
+        "follow a recipe",
+        "simple recipe"
+      ],
+      "synonyms": [
+        "instructions"
+      ],
+      "etymology": "源自拉丁文 recipere（拿取、採用），古代原本寫在藥方開頭「請取以下藥材」，後成為食譜名稱！",
+      "example": "Grandma wrote down her secret pancake recipe for me.",
+      "exampleZh": "奶奶把她的私房鬆餅食譜寫下來給我。"
+    },
+    {
+      "id": "elem-122",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "ingredient",
+      "syllables": "in·gre·di·ent",
+      "phonetic": "/ɪnˈgridɪənt/",
+      "phoneticUk": "/ɪnˈɡriː.di.ənt/",
+      "pos": "n.",
+      "meaning": "食材；原料",
+      "definitionEn": "One of the foods or items combined to make a particular dish.",
+      "collocations": [
+        "fresh ingredient",
+        "main ingredient",
+        "secret ingredient"
+      ],
+      "synonyms": [
+        "component"
+      ],
+      "etymology": "源自拉丁文 in-（進入）+ gradi（走進），字面意思是「走進這道料理裡的元素」。",
+      "example": "Fresh ginger is the key ingredient in this warm soup.",
+      "exampleZh": "新鮮老薑是這道暖胃湯品的關鍵食材。"
+    },
+    {
+      "id": "elem-123",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "oven",
+      "syllables": "ov·en",
+      "phonetic": "/ˈʌvən/",
+      "phoneticUk": "/ˈʌv.ən/",
+      "pos": "n.",
+      "meaning": "烤箱",
+      "definitionEn": "An enclosed kitchen box that gets hot for baking and roasting food.",
+      "collocations": [
+        "preheat the oven",
+        "bake in the oven",
+        "pizza oven"
+      ],
+      "synonyms": [],
+      "etymology": "源自古英語 ofen，用來烘焙蛋糕、餅乾與披薩的必備廚房電器。",
+      "example": "Use thick mitts when taking hot trays from the oven.",
+      "exampleZh": "從烤箱拿熱烤盤時務必戴上厚隔熱手套。"
+    },
+    {
+      "id": "elem-124",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "flavor",
+      "syllables": "fla·vor",
+      "phonetic": "/ˈflevɚ/",
+      "phoneticUk": "/ˈfleɪ.vər/",
+      "pos": "n.",
+      "meaning": "風味；口味",
+      "definitionEn": "The particular taste of a food or drink.",
+      "collocations": [
+        "rich flavor",
+        "favorite flavor",
+        "natural flavor"
+      ],
+      "synonyms": [
+        "taste"
+      ],
+      "etymology": "源自古法語 flaur（香氣），美式拼為 flavor，英式拼為 flavour。",
+      "example": "Strawberry is my favorite ice cream flavor.",
+      "exampleZh": "草莓是我最喜歡的冰淇淋口味。"
+    },
+    {
+      "id": "elem-125",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "slice",
+      "syllables": "slice",
+      "phonetic": "/slaɪs/",
+      "phoneticUk": "/slaɪs/",
+      "pos": "n.",
+      "meaning": "薄片；一片",
+      "definitionEn": "A thin flat piece cut from bread, cake, fruit, or pizza.",
+      "collocations": [
+        "slice of bread",
+        "slice of pizza",
+        "thin slice"
+      ],
+      "synonyms": [
+        "piece"
+      ],
+      "etymology": "源自古法語 esclice（薄木片），形容切得平薄均勻的食物片。",
+      "example": "Would you like another warm slice of pizza?",
+      "exampleZh": "你還想再來一片熱騰騰的披薩嗎？"
+    },
+    {
+      "id": "elem-126",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "stir",
+      "syllables": "stir",
+      "phonetic": "/stɝ/",
+      "phoneticUk": "/stɜːr/",
+      "pos": "v.",
+      "meaning": "攪拌",
+      "definitionEn": "To move a spoon around in a liquid or mixture to blend it.",
+      "collocations": [
+        "stir well",
+        "stir fry",
+        "stir the soup"
+      ],
+      "synonyms": [
+        "mix",
+        "blend"
+      ],
+      "etymology": "源自古英語 styrian（移動、攪動），中式「快炒」在英文裡就叫 stir-fry！",
+      "example": "Please stir the cocoa gently until the sugar melts.",
+      "exampleZh": "請輕輕攪拌可可直到糖融化。"
+    },
+    {
+      "id": "elem-127",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "chop",
+      "syllables": "chop",
+      "phonetic": "/tʃɑp/",
+      "phoneticUk": "/tʃɒp/",
+      "pos": "v.",
+      "meaning": "切碎；剁",
+      "definitionEn": "To cut food into small pieces using a knife.",
+      "collocations": [
+        "chop vegetables",
+        "chop onions",
+        "finely chop"
+      ],
+      "synonyms": [
+        "dice",
+        "cut"
+      ],
+      "etymology": "源自中古英語 choppen，生動描繪菜刀落在砧板上切菜的俐落動作。",
+      "example": "Help me wash the carrots before Dad starts to chop them.",
+      "exampleZh": "在爸爸開始切紅蘿蔔前，幫我把它們洗乾淨。"
+    },
+    {
+      "id": "elem-128",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "butter",
+      "syllables": "but·ter",
+      "phonetic": "/ˈbʌtɚ/",
+      "phoneticUk": "/ˈbʌt.ər/",
+      "pos": "n.",
+      "meaning": "奶油",
+      "definitionEn": "A soft yellow food made from cream, used for spreading or baking.",
+      "collocations": [
+        "peanut butter",
+        "melted butter",
+        "bread and butter"
+      ],
+      "synonyms": [],
+      "etymology": "源自希臘文 boutyron（牛的乳酪），bread and butter 也常比喻「謀生的主要收入」。",
+      "example": "Warm toast with a little butter smells wonderful.",
+      "exampleZh": "溫熱吐司抹上一點奶油聞起來好香。"
+    },
+    {
+      "id": "elem-129",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "cheese",
+      "syllables": "cheese",
+      "phonetic": "/tʃiz/",
+      "phoneticUk": "/tʃiːz/",
+      "pos": "n.",
+      "meaning": "起司；乳酪",
+      "definitionEn": "A solid food made from milk, often yellow or white.",
+      "collocations": [
+        "cream cheese",
+        "cheese sandwich",
+        "say cheese"
+      ],
+      "synonyms": [],
+      "etymology": "源自拉丁文 caseus，拍照時大家說 Say cheese! 是因為發 /iː/ 的音嘴角會自然上揚！",
+      "example": "I made a yummy egg and cheese sandwich for lunch.",
+      "exampleZh": "我做了一份美味的起司蛋三明治當午餐。"
+    },
+    {
+      "id": "elem-130",
+      "unit": "Unit 13：小小廚神與料理食材",
+      "cefr": "A2",
+      "word": "salad",
+      "syllables": "sal·ad",
+      "phonetic": "/ˈsæləd/",
+      "phoneticUk": "/ˈsæl.əd/",
+      "pos": "n.",
+      "meaning": "沙拉",
+      "definitionEn": "A cold dish of mixed raw vegetables or fruits.",
+      "collocations": [
+        "fruit salad",
+        "green salad",
+        "fresh salad"
+      ],
+      "synonyms": [],
+      "etymology": "源自拉丁文 salata（加鹽調味的蔬菜），與 salt（鹽）同源。",
+      "example": "We prepared a colorful fruit salad for the picnic.",
+      "exampleZh": "我們為野餐準備了一碗五彩繽紛的水果沙拉。"
+    },
+    {
+      "id": "elem-131",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "melody",
+      "syllables": "mel·o·dy",
+      "phonetic": "/ˈmɛlədɪ/",
+      "phoneticUk": "/ˈmel.ə.di/",
+      "pos": "n.",
+      "meaning": "旋律；曲調",
+      "definitionEn": "A tune or sequence of musical notes that sounds pleasant.",
+      "collocations": [
+        "sweet melody",
+        "catchy melody",
+        "hum a melody"
+      ],
+      "synonyms": [
+        "tune"
+      ],
+      "etymology": "源自希臘文 melos（歌曲）+ ōidē（吟唱），指一首歌最容易哼唱的主旋律。",
+      "example": "That gentle piano melody makes everyone feel peaceful.",
+      "exampleZh": "那段輕柔的鋼琴旋律讓每個人都感到平靜。"
+    },
+    {
+      "id": "elem-132",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "rhythm",
+      "syllables": "rhy·thm",
+      "phonetic": "/ˈrɪðəm/",
+      "phoneticUk": "/ˈrɪð.əm/",
+      "pos": "n.",
+      "meaning": "節奏；韻律",
+      "definitionEn": "A regular repeated pattern of beats or sounds in music.",
+      "collocations": [
+        "keep the rhythm",
+        "fast rhythm",
+        "sense of rhythm"
+      ],
+      "synonyms": [
+        "beat",
+        "tempo"
+      ],
+      "etymology": "源自希臘文 rhythmos（有規律的流動），是英文裡少見不含傳統母音 a/e/i/o/u 的單字！",
+      "example": "Clap your hands to follow the lively drum rhythm.",
+      "exampleZh": "拍拍手跟著輕快的鼓聲節奏打拍子。"
+    },
+    {
+      "id": "elem-133",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "instrument",
+      "syllables": "in·stru·ment",
+      "phonetic": "/ˈɪnstrəmənt/",
+      "phoneticUk": "/ˈɪn.strə.mənt/",
+      "pos": "n.",
+      "meaning": "樂器；儀器",
+      "definitionEn": "An object such as a piano, violin, or flute used for playing music.",
+      "collocations": [
+        "musical instrument",
+        "play an instrument"
+      ],
+      "synonyms": [
+        "tool"
+      ],
+      "etymology": "源自拉丁文 instruere（裝備、建造），在音樂課泛指各種樂器。",
+      "example": "Which musical instrument would you like to learn?",
+      "exampleZh": "你想學習哪一種樂器呢？"
+    },
+    {
+      "id": "elem-134",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "choir",
+      "syllables": "choir",
+      "phonetic": "/kwaɪr/",
+      "phoneticUk": "/kwaɪər/",
+      "pos": "n.",
+      "meaning": "合唱團",
+      "definitionEn": "An organized group of people who sing together.",
+      "collocations": [
+        "school choir",
+        "join the choir",
+        "choir practice"
+      ],
+      "synonyms": [
+        "chorus"
+      ],
+      "etymology": "源自希臘文 khoros（載歌載舞的隊伍），注意發音念 /kwaɪr/ 而非字面直拚！",
+      "example": "Our school choir won first place at the city contest.",
+      "exampleZh": "我們學校的合唱團在全市比賽獲得第一名。"
+    },
+    {
+      "id": "elem-135",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "album",
+      "syllables": "al·bum",
+      "phonetic": "/ˈælbəm/",
+      "phoneticUk": "/ˈæl.bəm/",
+      "pos": "n.",
+      "meaning": "相簿；音樂專輯",
+      "definitionEn": "A book for keeping photographs, or a collection of recorded songs.",
+      "collocations": [
+        "photo album",
+        "music album",
+        "new album"
+      ],
+      "synonyms": [
+        "collection"
+      ],
+      "etymology": "源自拉丁文 albus（白色的），原本指古羅馬用來記錄公告的「白色空白冊子」。",
+      "example": "We looked through Grandpa's old family photo album.",
+      "exampleZh": "我們翻看了爺爺珍藏的舊家庭相簿。"
+    },
+    {
+      "id": "elem-136",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "snapshot",
+      "syllables": "snap·shot",
+      "phonetic": "/ˈsnæpˌʃɑt/",
+      "phoneticUk": "/ˈsnæp.ʃɒt/",
+      "pos": "n.",
+      "meaning": "快拍照片；快照",
+      "definitionEn": "An informal photograph taken quickly with a camera or phone.",
+      "collocations": [
+        "take a snapshot",
+        "travel snapshot"
+      ],
+      "synonyms": [
+        "photo"
+      ],
+      "etymology": "由 snap（咔嚓快響）+ shot（拍攝）合成，形容隨手捕捉自然瞬間的照片。",
+      "example": "She took a cute snapshot of the sleeping cat.",
+      "exampleZh": "她隨手拍了一張睡著小貓的可愛快照。"
+    },
+    {
+      "id": "elem-137",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "zoom",
+      "syllables": "zoom",
+      "phonetic": "/zum/",
+      "phoneticUk": "/zuːm/",
+      "pos": "v.",
+      "meaning": "縮放；快速移動",
+      "definitionEn": "To make an image look closer or farther away using a camera lens.",
+      "collocations": [
+        "zoom in",
+        "zoom out",
+        "zoom lens"
+      ],
+      "synonyms": [
+        "magnify"
+      ],
+      "etymology": "原為模擬飛機呼嘯爬升的擬聲詞，攝影中引申為迅速拉近（zoom in）或拉遠鏡頭。",
+      "example": "Zoom in carefully to photograph the tiny butterfly.",
+      "exampleZh": "小心拉近鏡頭拍下這隻小蝴蝶。"
+    },
+    {
+      "id": "elem-138",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "craft",
+      "syllables": "craft",
+      "phonetic": "/kræft/",
+      "phoneticUk": "/krɑːft/",
+      "pos": "n.",
+      "meaning": "手工藝；技藝",
+      "definitionEn": "An activity involving special skill in making things by hand.",
+      "collocations": [
+        "arts and crafts",
+        "paper craft",
+        "handicraft"
+      ],
+      "synonyms": [
+        "skill",
+        "handiwork"
+      ],
+      "etymology": "源自古英語 cræft（力量、巧藝），學校美術手作課常合稱 arts and crafts。",
+      "example": "Paper folding is a creative craft anyone can enjoy.",
+      "exampleZh": "摺紙是每個人都能享受的創意手工藝。"
+    },
+    {
+      "id": "elem-139",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "puzzle",
+      "syllables": "puz·zle",
+      "phonetic": "/ˈpʌzəl/",
+      "phoneticUk": "/ˈpʌz.əl/",
+      "pos": "n.",
+      "meaning": "拼圖；謎題",
+      "definitionEn": "A game or problem that tests your cleverness and patience.",
+      "collocations": [
+        "jigsaw puzzle",
+        "solve a puzzle",
+        "word puzzle"
+      ],
+      "synonyms": [
+        "riddle",
+        "brainteaser"
+      ],
+      "etymology": "16世紀起用於形容讓人絞盡腦汁思索的謎題，拼圖遊戲稱為 jigsaw puzzle。",
+      "example": "My sister finished a five-hundred-piece puzzle today.",
+      "exampleZh": "我姊姊今天完成了一幅五百片拼圖。"
+    },
+    {
+      "id": "elem-140",
+      "unit": "Unit 14：音樂、攝影與課外嗜好",
+      "cefr": "A2",
+      "word": "collect",
+      "syllables": "col·lect",
+      "phonetic": "/kəˈlɛkt/",
+      "phoneticUk": "/kəˈlekt/",
+      "pos": "v.",
+      "meaning": "收集；蒐集",
+      "definitionEn": "To gather and keep things of a particular type as a hobby.",
+      "collocations": [
+        "collect stamps",
+        "collect shells",
+        "collect cards"
+      ],
+      "synonyms": [
+        "gather"
+      ],
+      "etymology": "源自拉丁文 col-（一起）+ legere（挑選、採集），指把心愛的物品集結珍藏。",
+      "example": "Many kids love to collect pretty seashells at the beach.",
+      "exampleZh": "許多孩子喜歡在海邊收集漂亮的貝殼。",
+      "antonyms": [
+        "scatter"
+      ]
+    },
+    {
+      "id": "elem-141",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "pharmacy",
+      "syllables": "phar·ma·cy",
+      "phonetic": "/ˈfɑrməsɪ/",
+      "phoneticUk": "/ˈfɑː.mə.si/",
+      "pos": "n.",
+      "meaning": "藥局",
+      "definitionEn": "A shop where medicines are prepared and sold.",
+      "collocations": [
+        "local pharmacy",
+        "go to the pharmacy"
+      ],
+      "synonyms": [
+        "drugstore",
+        "chemist"
+      ],
+      "etymology": "源自希臘文 pharmakon（藥方、療癒草藥），在街頭常看到標示藥局的綠色十字招牌。",
+      "example": "Dad stopped by the pharmacy to pick up cough drops.",
+      "exampleZh": "爸爸順路去藥局買了喉糖。"
+    },
+    {
+      "id": "elem-142",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "clinic",
+      "syllables": "clin·ic",
+      "phonetic": "/ˈklɪnɪk/",
+      "phoneticUk": "/ˈklɪn.ɪk/",
+      "pos": "n.",
+      "meaning": "診所",
+      "definitionEn": "A small medical center where patients visit doctors without staying overnight.",
+      "collocations": [
+        "dental clinic",
+        "eye clinic",
+        "local clinic"
+      ],
+      "synonyms": [
+        "health center"
+      ],
+      "etymology": "源自希臘文 klinē（床榻），指規模比大醫院精巧、社區常見的門診診所。",
+      "example": "There is a friendly eye clinic near the subway exit.",
+      "exampleZh": "捷運出口附近有一家親切的眼科診所。"
+    },
+    {
+      "id": "elem-143",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "bandage",
+      "syllables": "band·age",
+      "phonetic": "/ˈbændɪdʒ/",
+      "phoneticUk": "/ˈbæn.dɪdʒ/",
+      "pos": "n.",
+      "meaning": "繃帶；OK繃",
+      "definitionEn": "A strip of clean cloth or tape wrapped around a cut to protect it.",
+      "collocations": [
+        "put on a bandage",
+        "adhesive bandage"
+      ],
+      "synonyms": [
+        "dressing"
+      ],
+      "etymology": "由 band（長條帶子）演變而來，指包紮保護傷口的繃帶或絆創膏。",
+      "example": "Wash the scrape gently before putting on a clean bandage.",
+      "exampleZh": "貼上乾淨的OK繃前，先輕輕洗淨擦傷處。"
+    },
+    {
+      "id": "elem-144",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "gym",
+      "syllables": "gym",
+      "phonetic": "/dʒɪm/",
+      "phoneticUk": "/dʒɪm/",
+      "pos": "n.",
+      "meaning": "體育館；健身房",
+      "definitionEn": "A large indoor hall or room with equipment for sports and exercise.",
+      "collocations": [
+        "school gym",
+        "go to the gym",
+        "gym class"
+      ],
+      "synonyms": [
+        "gymnasium"
+      ],
+      "etymology": "是 gymnasium 的簡稱，源自希臘文 gymnasion（古希臘青年鍛鍊體魄的運動場所）。",
+      "example": "When it rains, we play basketball inside the school gym.",
+      "exampleZh": "下雨時，我們就在學校體育館裡打籃球。"
+    },
+    {
+      "id": "elem-145",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "race",
+      "syllables": "race",
+      "phonetic": "/res/",
+      "phoneticUk": "/reɪs/",
+      "pos": "n.",
+      "meaning": "賽跑；競速比賽",
+      "definitionEn": "A competition to see who can run, swim, or ride the fastest.",
+      "collocations": [
+        "relay race",
+        "win a race",
+        "bike race"
+      ],
+      "synonyms": [
+        "contest",
+        "sprint"
+      ],
+      "etymology": "源自古諾斯語 rās（疾奔、急流），學校運動會最刺激的大隊接力就是 relay race！",
+      "example": "Our class cheered loudly during the final relay race.",
+      "exampleZh": "壓軸的大隊接力賽時，我們全班大聲歡呼加油。"
+    },
+    {
+      "id": "elem-146",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "score",
+      "syllables": "score",
+      "phonetic": "/skɔr/",
+      "phoneticUk": "/skɔːr/",
+      "pos": "n.",
+      "meaning": "分數；得分",
+      "definitionEn": "The number of points won in a game, sport, or test.",
+      "collocations": [
+        "high score",
+        "final score",
+        "keep score"
+      ],
+      "synonyms": [
+        "points",
+        "tally"
+      ],
+      "etymology": "源自古諾斯語 skor（刻痕），古人在木棒上刻一道痕代表 20 或記錄比賽得分。",
+      "example": "The scoreboard showed a close final score of five to four.",
+      "exampleZh": "記分板顯示五比四的緊張最終比數。"
+    },
+    {
+      "id": "elem-147",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "match",
+      "syllables": "match",
+      "phonetic": "/mætʃ/",
+      "phoneticUk": "/mætʃ/",
+      "pos": "n.",
+      "meaning": "比賽；火柴",
+      "definitionEn": "An organized sports game between two players or teams.",
+      "collocations": [
+        "tennis match",
+        "soccer match",
+        "friendly match"
+      ],
+      "synonyms": [
+        "game",
+        "contest"
+      ],
+      "etymology": "源自古英語 gemæcca（勢均力敵的對手／伴侶），引申為雙方較勁的體育競賽。",
+      "example": "We watched an exciting tennis match on Sunday.",
+      "exampleZh": "我們星期天看了一場精彩的網球比賽。"
+    },
+    {
+      "id": "elem-148",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "player",
+      "syllables": "play·er",
+      "phonetic": "/ˈpleɚ/",
+      "phoneticUk": "/ˈpleɪ.ər/",
+      "pos": "n.",
+      "meaning": "選手；球員",
+      "definitionEn": "Someone who takes part in a sport or game.",
+      "collocations": [
+        "team player",
+        "chess player",
+        "star player"
+      ],
+      "synonyms": [
+        "athlete",
+        "competitor"
+      ],
+      "etymology": "由 play + -er 構成，team player 也常用來稱讚「懂得團隊合作的人」。",
+      "example": "Every player shook hands politely after the soccer game.",
+      "exampleZh": "足球賽結束後，每位球員都有禮貌地握手致意。"
+    },
+    {
+      "id": "elem-149",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "active",
+      "syllables": "ac·tive",
+      "phonetic": "/ˈæktɪv/",
+      "phoneticUk": "/ˈæk.tɪv/",
+      "pos": "adj.",
+      "meaning": "活躍的；積極的",
+      "definitionEn": "Always busy doing physical activities or participating energetically.",
+      "collocations": [
+        "stay active",
+        "active lifestyle",
+        "active member"
+      ],
+      "synonyms": [
+        "energetic",
+        "lively"
+      ],
+      "etymology": "源自拉丁文 agere（行動、驅動），形容充滿活力、熱愛運動或積極參與。",
+      "example": "Outdoor games help growing children stay active and strong.",
+      "exampleZh": "戶外遊戲幫助成長中的孩子保持活力與強健。",
+      "antonyms": [
+        "passive",
+        "lazy"
+      ]
+    },
+    {
+      "id": "elem-150",
+      "unit": "Unit 15：健康照護與運動場",
+      "cefr": "A2",
+      "word": "relax",
+      "syllables": "re·lax",
+      "phonetic": "/rɪˈlæks/",
+      "phoneticUk": "/rɪˈlæks/",
+      "pos": "v.",
+      "meaning": "放鬆；舒緩",
+      "definitionEn": "To rest and become calm after working or studying hard.",
+      "collocations": [
+        "relax and unwind",
+        "help you relax"
+      ],
+      "synonyms": [
+        "rest",
+        "calm down"
+      ],
+      "etymology": "由字首 re-（再次）+ 拉丁文 laxus（鬆開、寬鬆）組成，意為把緊繃的身心鬆開。",
+      "example": "Taking a slow walk after dinner helps me relax.",
+      "exampleZh": "晚餐後慢慢散步能幫助我放鬆心情。",
+      "antonyms": [
+        "tense",
+        "stress"
+      ]
+    }
+  ]
+}

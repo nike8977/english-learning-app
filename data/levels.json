@@ -1,0 +1,92 @@
+[
+  {
+    "id": "starter",
+    "group": "academic",
+    "name": "初入門",
+    "badge": "Level 0・A1",
+    "subtitle": "15 大多元單元：居家、蔬果、烹飪味道、音樂攝影與健康安全",
+    "icon": "🌱",
+    "enabled": true,
+    "dataFile": "./data/starter.json"
+  },
+  {
+    "id": "elementary",
+    "group": "academic",
+    "name": "國小",
+    "badge": "Level 1・A1–A2",
+    "subtitle": "15 大多元單元：校園、料理廚神、音樂嗜好、自然奇觀與運動",
+    "icon": "🎒",
+    "enabled": true,
+    "dataFile": "./data/elementary.json"
+  },
+  {
+    "id": "junior",
+    "group": "academic",
+    "name": "國中",
+    "badge": "Level 2・B1",
+    "subtitle": "15 大多元單元：多益旅遊飯店、攝影音樂、醫法常識與科技生活",
+    "icon": "📚",
+    "enabled": true,
+    "dataFile": "./data/junior.json"
+  },
+  {
+    "id": "senior",
+    "group": "academic",
+    "name": "高中",
+    "badge": "Level 3・B2",
+    "subtitle": "15 大多元單元：多益商務、永續氣候、美食美學、醫療與司法",
+    "icon": "🎓",
+    "enabled": true,
+    "dataFile": "./data/senior.json"
+  },
+  {
+    "id": "college",
+    "group": "academic",
+    "name": "大學",
+    "badge": "Level 4・C1–C2",
+    "subtitle": "15 大多元單元：2025–2026 年度趨勢字、學術研究、醫法與美學",
+    "icon": "🏛️",
+    "enabled": true,
+    "dataFile": "./data/college.json"
+  },
+  {
+    "id": "travel",
+    "group": "practical",
+    "name": "旅遊生活",
+    "badge": "實戰・A2–B2",
+    "subtitle": "6 大情境單元：機場通關、飯店入住、餐廳點餐、交通與退稅應變",
+    "icon": "✈️",
+    "enabled": true,
+    "dataFile": "./data/travel.json"
+  },
+  {
+    "id": "business",
+    "group": "practical",
+    "name": "職場商務",
+    "badge": "實戰・B2–C1",
+    "subtitle": "6 大實戰單元：會議簡報、敏捷專案、商務書信、談判與財務治理",
+    "icon": "💼",
+    "enabled": true,
+    "dataFile": "./data/business.json"
+  },
+  {
+    "id": "academic",
+    "group": "practical",
+    "name": "學術檢定",
+    "badge": "檢定・C1–C2",
+    "subtitle": "6 大考科單元：TOEFL／IELTS／GRE 論文論證、圖表趨勢與地科考古",
+    "icon": "🔬",
+    "enabled": true,
+    "dataFile": "./data/academic.json"
+  },
+  {
+    "id": "mastery",
+    "group": "practical",
+    "name": "母語精通",
+    "badge": "大師・C2",
+    "subtitle": "6 大高階單元：外媒深度評論、細膩情緒、道地生活字與極致修辭",
+    "icon": "👑",
+    "enabled": true,
+    "dataFile": "./data/mastery.json"
+  }
+]

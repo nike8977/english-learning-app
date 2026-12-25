@@ -1,0 +1,2958 @@
+{
+  "level": "college",
+  "title": "大學英文",
+  "description": "精選 150 個大學學術詞彙（AWL）、劍橋／韋氏 2025–2026 年度趨勢字與醫法美學高階單字（15 大單元）。",
+  "words": [
+    {
+      "id": "col-001",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "hypothesis",
+      "phonetic": "/haɪˈpɑθəsɪs/",
+      "pos": "n.",
+      "meaning": "假說；假設",
+      "example": "The researchers designed an experiment to test their hypothesis.",
+      "exampleZh": "研究人員設計了一項實驗來檢驗他們的假說。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-002",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "methodology",
+      "phonetic": "/ˌmɛθəˈdɑlədʒɪ/",
+      "pos": "n.",
+      "meaning": "研究方法；方法論",
+      "example": "Section two explains the survey methodology in detail.",
+      "exampleZh": "第二節詳細說明了問卷調查的研究方法。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-003",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "empirical",
+      "phonetic": "/ɪmˈpɪrɪkəl/",
+      "pos": "adj.",
+      "meaning": "實證的；經驗的",
+      "example": "Their claim is backed by strong empirical observations.",
+      "exampleZh": "他們的主張有強而有力的實證觀察作為後盾。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-004",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "paradigm",
+      "phonetic": "/ˈpærəˌdaɪm/",
+      "pos": "n.",
+      "meaning": "典範；思維模式",
+      "example": "Remote work created a new paradigm for modern offices.",
+      "exampleZh": "遠距工作為現代辦公室建立了新的典範。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-005",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "synthesis",
+      "phonetic": "/ˈsɪnθəsɪs/",
+      "pos": "n.",
+      "meaning": "綜合；統整",
+      "example": "Her paper offers a clear synthesis of recent climate studies.",
+      "exampleZh": "她的論文對近期氣候研究提供了清晰的統整。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-006",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "coherent",
+      "phonetic": "/koˈhɪrənt/",
+      "pos": "adj.",
+      "meaning": "連貫的；條理分明的",
+      "example": "A coherent essay guides the reader smoothly from point to point.",
+      "exampleZh": "一篇條理分明的文章能順暢地引導讀者理解各個論點。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-007",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "validate",
+      "phonetic": "/ˈvæləˌdet/",
+      "pos": "v.",
+      "meaning": "驗證；證實",
+      "example": "Further trials are needed to validate the initial findings.",
+      "exampleZh": "需要進一步的試驗來驗證初步的發現。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-008",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "citation",
+      "phonetic": "/saɪˈteʃən/",
+      "pos": "n.",
+      "meaning": "引用；引文出處",
+      "example": "Include a proper citation whenever you quote an author.",
+      "exampleZh": "每當你引用作者的文字時，請附上正確的引用出處。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-009",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "pos": "n.",
+      "meaning": "論文摘要",
+      "example": "Read the abstract first to grasp the main contribution of the paper.",
+      "exampleZh": "先閱讀論文摘要以掌握文章的主要貢獻。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-010",
+      "unit": "Unit 1：學術研究與論證",
+      "word": "criterion",
+      "phonetic": "/kraɪˈtɪrɪən/",
+      "pos": "n.",
+      "meaning": "標準；準則",
+      "example": "Accuracy is the primary criterion for evaluating this model.",
+      "exampleZh": "準確度是評估這個模型的首要標準。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-011",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "legislation",
+      "phonetic": "/ˌlɛdʒɪsˈleʃən/",
+      "pos": "n.",
+      "meaning": "立法；法規",
+      "example": "New legislation was passed to strengthen consumer protection.",
+      "exampleZh": "當局通過了新法規以加強消費者保護。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-012",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "fiscal",
+      "phonetic": "/ˈfɪskəl/",
+      "pos": "adj.",
+      "meaning": "財政的；會計的",
+      "example": "The committee reviewed the annual fiscal budget yesterday.",
+      "exampleZh": "委員會昨天審查了年度財政預算。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-013",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "inflation",
+      "phonetic": "/ɪnˈfleʃən/",
+      "pos": "n.",
+      "meaning": "通貨膨脹",
+      "example": "Rising inflation reduces the purchasing power of households.",
+      "exampleZh": "上升的通貨膨脹會降低家庭的購買力。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-014",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "monopoly",
+      "phonetic": "/məˈnɑpəlɪ/",
+      "pos": "n.",
+      "meaning": "壟斷；獨占",
+      "example": "Fair competition laws prevent a single firm from forming a monopoly.",
+      "exampleZh": "公平競爭法防止單一企業形成市場壟斷。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-015",
+      "unit": "Unit 2：經濟、法律與治理",
+      "cefr": "C1",
+      "word": "regulatory",
+      "syllables": "reg·u·la·to·ry",
+      "phonetic": "/ˈrɛɡjələˌtɔri/",
+      "phoneticUk": "/ˌreɡ.jə.ləˈtɔː.ri/",
+      "pos": "adj.",
+      "meaning": "監管的；法規的",
+      "definitionEn": "Relating to official rules and government oversight of industries or public safety.",
+      "collocations": [
+        "regulatory framework",
+        "regulatory approval"
+      ],
+      "synonyms": [
+        "supervisory",
+        "statutory"
+      ],
+      "etymology": "源自拉丁文 regula（尺規、準則），財經與法律新聞高頻字，如 regulatory approval（主管機關核准）。",
+      "example": "New financial products must pass strict regulatory review before launch.",
+      "exampleZh": "新金融商品在上市前必須通過嚴格的法規監管審查。"
+    },
+    {
+      "id": "col-016",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "transparency",
+      "phonetic": "/trænsˈpærənsɪ/",
+      "pos": "n.",
+      "meaning": "透明度",
+      "example": "Open data builds public trust through greater transparency.",
+      "exampleZh": "開放資料透過更高的透明度建立公眾信任。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-017",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "consensus",
+      "phonetic": "/kənˈsɛnsəs/",
+      "pos": "n.",
+      "meaning": "共識",
+      "example": "After hours of debate, the board finally reached a consensus.",
+      "exampleZh": "經過數小時辯論後，董事會終於達成共識。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-018",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "diplomacy",
+      "phonetic": "/dɪˈploməsɪ/",
+      "pos": "n.",
+      "meaning": "外交；交際手腕",
+      "example": "Trade disputes are best resolved through patient diplomacy.",
+      "exampleZh": "貿易爭端最好透過耐心的外交協商來解決。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-019",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "jurisdiction",
+      "phonetic": "/ˌdʒʊrɪsˈdɪkʃən/",
+      "pos": "n.",
+      "meaning": "管轄權；司法權",
+      "example": "That regulatory issue falls outside the local agency's jurisdiction.",
+      "exampleZh": "該監管議題超出地方機關的管轄權範圍。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-020",
+      "unit": "Unit 2：經濟、法律與治理",
+      "word": "ethics",
+      "phonetic": "/ˈɛθɪks/",
+      "pos": "n.",
+      "meaning": "倫理；道德準則",
+      "example": "Medical students take a mandatory course on professional ethics.",
+      "exampleZh": "醫學生必須修習專業倫理的必修課。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-021",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "negotiate",
+      "phonetic": "/nɪˈgoʃɪˌet/",
+      "pos": "v.",
+      "meaning": "協商；談判",
+      "example": "Both partners met to negotiate a fair delivery schedule.",
+      "exampleZh": "雙方合作夥伴會面協商公平的交貨時程。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-022",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "collaborate",
+      "phonetic": "/kəˈlæbəˌret/",
+      "pos": "v.",
+      "meaning": "合作；協作",
+      "example": "Engineers and designers collaborate closely on every product.",
+      "exampleZh": "工程師與設計師在每項產品上密切合作。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-023",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "delegate",
+      "phonetic": "/ˈdɛləˌget/",
+      "pos": "v.",
+      "meaning": "委派；授權",
+      "example": "Effective managers know when to delegate routine tasks.",
+      "exampleZh": "有效率的管理者知道何時該委派例行工作。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-024",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "initiative",
+      "phonetic": "/ɪˈnɪʃətɪv/",
+      "pos": "n.",
+      "meaning": "主動性；倡議計畫",
+      "example": "The company launched a green initiative to cut paper waste.",
+      "exampleZh": "公司啟動了一項綠色倡議計畫來減少紙張浪費。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-025",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "benchmark",
+      "phonetic": "/ˈbɛntʃˌmɑrk/",
+      "pos": "n.",
+      "meaning": "基準；標竿",
+      "example": "This battery life sets a new benchmark for portable devices.",
+      "exampleZh": "這項電池續航力為可攜式裝置樹立了新標竿。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-026",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "resilience",
+      "phonetic": "/rɪˈzɪljəns/",
+      "pos": "n.",
+      "meaning": "韌性；復原力",
+      "example": "The startup showed remarkable resilience during market shifts.",
+      "exampleZh": "這家新創公司在市場變動中展現了驚人的韌性。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-027",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "articulate",
+      "phonetic": "/ɑrˈtɪkjəˌlet/",
+      "pos": "v.",
+      "meaning": "清楚表達",
+      "example": "Practice helped her articulate complex ideas with clarity.",
+      "exampleZh": "練習幫助她清晰地表達複雜的想法。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-028",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "pragmatic",
+      "phonetic": "/prægˈmætɪk/",
+      "pos": "adj.",
+      "meaning": "務實的；實用的",
+      "example": "We need a pragmatic timeline that fits our current budget.",
+      "exampleZh": "我們需要一份符合目前預算的務實時程表。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-029",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "implement",
+      "phonetic": "/ˈɪmpləˌmɛnt/",
+      "pos": "v.",
+      "meaning": "執行；落實",
+      "example": "The team will implement the new workflow next quarter.",
+      "exampleZh": "團隊將在下一季落實新的工作流程。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-030",
+      "unit": "Unit 3：高階職場與溝通",
+      "word": "leverage",
+      "phonetic": "/ˈlɛvərɪdʒ/",
+      "pos": "v.",
+      "meaning": "善用；發揮槓桿效益",
+      "example": "Small teams can leverage automation to scale their impact.",
+      "exampleZh": "小型團隊可以善用自動化工具來擴大影響力。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-031",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "variable",
+      "phonetic": "/ˈvɛrɪəbəl/",
+      "pos": "n.",
+      "meaning": "變數；變項",
+      "example": "Control each variable carefully during the lab trial.",
+      "exampleZh": "在實驗過程中請仔細控制每一個變項。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-032",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "correlation",
+      "phonetic": "/ˌkɔrəˈleʃən/",
+      "pos": "n.",
+      "meaning": "相關性",
+      "example": "Remember that correlation does not always prove causation.",
+      "exampleZh": "請記得相關性並不一定代表因果關係。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-033",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "sample",
+      "phonetic": "/ˈsæmpəl/",
+      "pos": "n.",
+      "meaning": "樣本",
+      "example": "A larger random sample improves survey accuracy.",
+      "exampleZh": "較大的隨機樣本能提高調查準確度。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-034",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "deviation",
+      "phonetic": "/ˌdivɪˈeʃən/",
+      "pos": "n.",
+      "meaning": "偏差；標準差",
+      "example": "Standard deviation measures how widely scores spread out.",
+      "exampleZh": "標準差用來衡量分數分布的離散程度。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-035",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "inference",
+      "phonetic": "/ˈɪnfərəns/",
+      "pos": "n.",
+      "meaning": "推論",
+      "example": "Statistical inference lets us generalize from sample data.",
+      "exampleZh": "統計推論讓我們能從樣本資料推估母體。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-036",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "quantitative",
+      "phonetic": "/ˈkwɑntəˌtetɪv/",
+      "pos": "adj.",
+      "meaning": "量化的；定量的",
+      "example": "The study combines interviews with quantitative metrics.",
+      "exampleZh": "這項研究結合了訪談與量化指標。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-037",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "qualitative",
+      "phonetic": "/ˈkwɑləˌtetɪv/",
+      "pos": "adj.",
+      "meaning": "質性的；定性的",
+      "example": "Qualitative feedback revealed why users left the page.",
+      "exampleZh": "質性回饋揭示了使用者離開頁面的原因。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-038",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "anomaly",
+      "phonetic": "/əˈnɑməlɪ/",
+      "pos": "n.",
+      "meaning": "異常值；反常現象",
+      "example": "The monitoring system flagged a sudden traffic anomaly.",
+      "exampleZh": "監控系統標記了一起突發的流量異常。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-039",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "threshold",
+      "phonetic": "/ˈθrɛʃhold/",
+      "pos": "n.",
+      "meaning": "門檻；臨界值",
+      "example": "Alerts trigger whenever latency exceeds the threshold.",
+      "exampleZh": "每當延遲超過臨界值時就會觸發警報。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-040",
+      "unit": "Unit 4：資料科學與實證統計",
+      "word": "algorithmic",
+      "phonetic": "/ˌælgəˈrɪðmɪk/",
+      "pos": "adj.",
+      "meaning": "演算法的",
+      "example": "Auditors examined the model for algorithmic fairness.",
+      "exampleZh": "稽核人員檢視了該模型的演算法公平性。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-041",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "cognition",
+      "phonetic": "/kɑgˈnɪʃən/",
+      "pos": "n.",
+      "meaning": "認知",
+      "example": "Sleep deprivation directly impairs human cognition.",
+      "exampleZh": "睡眠不足會直接損害人類的認知功能。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-042",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "perception",
+      "phonetic": "/pɚˈsɛpʃən/",
+      "pos": "n.",
+      "meaning": "知覺；觀感",
+      "example": "Framing a question differently shifts public perception.",
+      "exampleZh": "改變提問方式會影響大眾的觀感。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-043",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "conformity",
+      "phonetic": "/kənˈfɔrmətɪ/",
+      "pos": "n.",
+      "meaning": "從眾；順從",
+      "example": "Peer pressure often drives conformity in large groups.",
+      "exampleZh": "同儕壓力常在大型群體中引發從眾行為。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-044",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "altruism",
+      "phonetic": "/ˈæltruˌɪzəm/",
+      "pos": "n.",
+      "meaning": "利他主義",
+      "example": "Helping strangers without reward reflects genuine altruism.",
+      "exampleZh": "不求回報地幫助陌生人展現了真正的利他精神。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-045",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "stereotype",
+      "phonetic": "/ˈstɛrɪəˌtaɪp/",
+      "pos": "n.",
+      "meaning": "刻板印象",
+      "example": "Cross-cultural dialogue helps dismantle a harmful stereotype.",
+      "exampleZh": "跨文化對話有助於打破有害的刻板印象。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-046",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "incentive",
+      "phonetic": "/ɪnˈsɛntɪv/",
+      "pos": "n.",
+      "meaning": "誘因；激勵措施",
+      "example": "Tax rebates offer a strong incentive for clean transport.",
+      "exampleZh": "退稅優惠為綠色交通提供了強大誘因。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-047",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "alienation",
+      "phonetic": "/ˌeljəˈneʃən/",
+      "pos": "n.",
+      "meaning": "疏離感",
+      "example": "Urban planners design parks to reduce social alienation.",
+      "exampleZh": "都市規劃師設計公園以減少社會疏離感。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-048",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "hierarchy",
+      "phonetic": "/ˈhaɪəˌrɑrkɪ/",
+      "pos": "n.",
+      "meaning": "階層制度",
+      "example": "Flat startups operate with less rigid hierarchy.",
+      "exampleZh": "扁平化新創企業的階層制度較不僵化。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-049",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "ideology",
+      "phonetic": "/ˌaɪdɪˈɑlədʒɪ/",
+      "pos": "n.",
+      "meaning": "意識形態",
+      "example": "Historians examine how ideology shapes public debates.",
+      "exampleZh": "歷史學家探討意識形態如何形塑公共辯論。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-050",
+      "unit": "Unit 5：心理學與社會現象",
+      "word": "phenomenon",
+      "phonetic": "/fəˈnɑməˌnɑn/",
+      "pos": "n.",
+      "meaning": "現象",
+      "example": "Viral short videos have become a worldwide phenomenon.",
+      "exampleZh": "爆紅短影音已成為一種全球現象。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-051",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "premise",
+      "phonetic": "/ˈprɛmɪs/",
+      "pos": "n.",
+      "meaning": "前提",
+      "example": "A sound conclusion depends on a valid initial premise.",
+      "exampleZh": "穩固的結論取決於正確的初始前提。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-052",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "fallacy",
+      "phonetic": "/ˈfæləsɪ/",
+      "pos": "n.",
+      "meaning": "謬誤",
+      "example": "Attacking the speaker instead of the idea is a fallacy.",
+      "exampleZh": "攻擊發言者而非論點本身是一種邏輯謬誤。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-053",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "nuance",
+      "phonetic": "/ˈnjuɑns/",
+      "pos": "n.",
+      "meaning": "細微差別",
+      "example": "Careful translation preserves every subtle nuance.",
+      "exampleZh": "細心的翻譯能保留每一個細微差別。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-054",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "ambiguous",
+      "phonetic": "/æmˈbɪgjuəs/",
+      "pos": "adj.",
+      "meaning": "模稜兩可的；含糊的",
+      "example": "Rewrite any ambiguous clause in the service contract.",
+      "exampleZh": "請改寫服務合約中任何模稜兩可的條款。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-055",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "refute",
+      "phonetic": "/rɪˈfjut/",
+      "pos": "v.",
+      "meaning": "反駁；駁斥",
+      "example": "New fossils helped scientists refute the older theory.",
+      "exampleZh": "新出土的化石幫助科學家反駁了舊理論。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-056",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "substantiate",
+      "phonetic": "/səbˈstænʃɪˌet/",
+      "pos": "v.",
+      "meaning": "證實；提出佐證",
+      "example": "Please substantiate every figure with primary sources.",
+      "exampleZh": "請以一手資料佐證每一項數據。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-057",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "concise",
+      "phonetic": "/kənˈsaɪs/",
+      "pos": "adj.",
+      "meaning": "簡潔的",
+      "example": "Executive summaries should be accurate and concise.",
+      "exampleZh": "高階摘要應該既準確又簡潔。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-058",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "rigorous",
+      "phonetic": "/ˈrɪgərəs/",
+      "pos": "adj.",
+      "meaning": "嚴謹的",
+      "example": "Peer review ensures rigorous academic standards.",
+      "exampleZh": "同儕審查確保嚴謹的學術標準。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-059",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "implication",
+      "phonetic": "/ˌɪmpləˈkeʃən/",
+      "pos": "n.",
+      "meaning": "含意；深遠影響",
+      "example": "Consider the ethical implication of automated hiring.",
+      "exampleZh": "請思考自動化招募背後的倫理影響。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-060",
+      "unit": "Unit 6：批判思維與學術修辭",
+      "word": "discourse",
+      "phonetic": "/ˈdɪskɔrs/",
+      "pos": "n.",
+      "meaning": "論述；公共對話",
+      "example": "Constructive discourse thrives when citizens listen first.",
+      "exampleZh": "當公民願意先傾聽時，具建設性的公共對話才能蓬勃發展。",
+      "cefr": "C1"
+    },
+    {
+      "id": "col-061",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "scrutiny",
+      "phonetic": "/ˈskrutənɪ/",
+      "phoneticUk": "/ˈskruː.tɪ.ni/",
+      "pos": "n.",
+      "meaning": "嚴密審查；仔細檢視",
+      "definitionEn": "Careful and detailed examination of someone or something.",
+      "collocations": [
+        "under close scrutiny",
+        "public scrutiny",
+        "withstand scrutiny"
+      ],
+      "synonyms": [
+        "inspection",
+        "examination"
+      ],
+      "example": "The agency's new financial policy came under close scrutiny.",
+      "exampleZh": "該機構的新財政政策受到了嚴密審查。",
+      "syllables": "scru·ti·ny",
+      "antonyms": [
+        "neglect",
+        "oversight"
+      ],
+      "etymology": "源自拉丁文 scrutari（翻找、仔細搜查），原指仔細檢視選票或帳目，現指嚴格細緻的審查。"
+    },
+    {
+      "id": "col-062",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "ubiquitous",
+      "phonetic": "/juˈbɪkwətəs/",
+      "phoneticUk": "/juːˈbɪk.wɪ.təs/",
+      "pos": "adj.",
+      "meaning": "無所不在的；隨處可見的",
+      "definitionEn": "Seeming to be everywhere or in several places at the same time.",
+      "collocations": [
+        "ubiquitous technology",
+        "become ubiquitous"
+      ],
+      "synonyms": [
+        "omnipresent",
+        "pervasive"
+      ],
+      "example": "Contactless payments have become ubiquitous across modern cities.",
+      "exampleZh": "感應式支付在現代城市中已變得無所不在。",
+      "syllables": "u·biq·ui·tous",
+      "antonyms": [
+        "rare",
+        "scarce"
+      ],
+      "etymology": "源自拉丁文 ubique（處處、無處不在），形容某項科技或現象在生活中隨處可見。"
+    },
+    {
+      "id": "col-063",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "unprecedented",
+      "phonetic": "/ʌnˈprɛsəˌdɛntɪd/",
+      "phoneticUk": "/ʌnˈpres.ɪ.den.tɪd/",
+      "pos": "adj.",
+      "meaning": "前所未有的；史無前例的",
+      "definitionEn": "Never having happened or existed in the past.",
+      "collocations": [
+        "unprecedented scale",
+        "unprecedented growth",
+        "unprecedented speed"
+      ],
+      "synonyms": [
+        "unparalleled",
+        "novel"
+      ],
+      "example": "Global data traffic grew at an unprecedented pace this decade.",
+      "exampleZh": "這十年來全球資料流量以前所未有的速度成長。",
+      "syllables": "un·prec·e·dent·ed",
+      "antonyms": [
+        "common",
+        "familiar"
+      ],
+      "etymology": "由 un-（不）+ precedent（先例）構成，字面是「過去從無先例可循的」。"
+    },
+    {
+      "id": "col-064",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "mitigate",
+      "phonetic": "/ˈmɪtəˌget/",
+      "phoneticUk": "/ˈmɪt.ɪ.ɡeɪt/",
+      "pos": "v.",
+      "meaning": "減緩；減輕",
+      "definitionEn": "To make something less harmful, unpleasant, or bad.",
+      "collocations": [
+        "mitigate risk",
+        "mitigate climate impact",
+        "mitigate damage"
+      ],
+      "synonyms": [
+        "alleviate",
+        "ease",
+        "reduce"
+      ],
+      "example": "Coastal wetlands help mitigate flood damage during severe storms.",
+      "exampleZh": "沿海濕地有助於在強烈風暴期間減輕洪災損害。",
+      "syllables": "mit·i·gate",
+      "antonyms": [
+        "aggravate",
+        "exacerbate"
+      ],
+      "etymology": "源自拉丁文 mitis（溫和的、柔軟的），意為讓風險、災情或痛苦變得較溫和、得以減緩。"
+    },
+    {
+      "id": "col-065",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "exacerbate",
+      "phonetic": "/ɪgˈzæsɚˌbet/",
+      "phoneticUk": "/ɪɡˈzæs.ə.beɪt/",
+      "pos": "v.",
+      "meaning": "使惡化；加劇",
+      "definitionEn": "To make something that is already bad even worse.",
+      "collocations": [
+        "exacerbate the crisis",
+        "exacerbate inequality"
+      ],
+      "synonyms": [
+        "worsen",
+        "aggravate"
+      ],
+      "example": "Prolonged drought can exacerbate regional food shortages.",
+      "exampleZh": "長期乾旱可能會加劇區域糧食短缺。",
+      "syllables": "ex·ac·er·bate",
+      "antonyms": [
+        "mitigate",
+        "alleviate"
+      ],
+      "etymology": "源自拉丁文 ex-（強化）+ acerbus（苦澀、尖銳的），意為讓原本就不好的情況更加惡化。"
+    },
+    {
+      "id": "col-066",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "corroborate",
+      "phonetic": "/kəˈrɑbəˌret/",
+      "phoneticUk": "/kəˈrɒb.ə.reɪt/",
+      "pos": "v.",
+      "meaning": "證實；佐證",
+      "definitionEn": "To add proof to an account, statement, or theory with new information.",
+      "collocations": [
+        "corroborate evidence",
+        "corroborate a claim"
+      ],
+      "synonyms": [
+        "confirm",
+        "verify",
+        "back up"
+      ],
+      "example": "Independent lab tests corroborate the original clinical report.",
+      "exampleZh": "獨立實驗室的測試佐證了最初的臨床報告。",
+      "syllables": "cor·rob·o·rate",
+      "antonyms": [
+        "contradict",
+        "refute"
+      ],
+      "etymology": "由拉丁文 cor-（共同）+ roborare（使強壯，同 robust）組成，指用額外證據讓論點更堅實可信。"
+    },
+    {
+      "id": "col-067",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "discrepancy",
+      "phonetic": "/dɪˈskrɛpənsɪ/",
+      "phoneticUk": "/dɪˈskrep.ən.si/",
+      "pos": "n.",
+      "meaning": "差異；不一致",
+      "definitionEn": "A difference between two things that should be the same.",
+      "collocations": [
+        "significant discrepancy",
+        "explain a discrepancy"
+      ],
+      "synonyms": [
+        "inconsistency",
+        "gap",
+        "mismatch"
+      ],
+      "example": "Auditors noticed a small discrepancy between the two quarterly ledgers.",
+      "exampleZh": "稽核人員注意到兩份季度帳冊之間存在細微差異。",
+      "syllables": "dis·crep·an·cy",
+      "antonyms": [
+        "consistency",
+        "agreement"
+      ],
+      "etymology": "源自拉丁文 dis-（分開）+ crepare（發出響聲），原指樂器音調不和諧，引申為帳目或陳述間的不一致。"
+    },
+    {
+      "id": "col-068",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "trajectory",
+      "phonetic": "/trəˈdʒɛktərɪ/",
+      "phoneticUk": "/trəˈdʒek.tər.i/",
+      "pos": "n.",
+      "meaning": "軌跡；發展走勢",
+      "definitionEn": "The curved path of a moving object, or the direction of future development.",
+      "collocations": [
+        "upward trajectory",
+        "career trajectory",
+        "growth trajectory"
+      ],
+      "synonyms": [
+        "path",
+        "course",
+        "trend"
+      ],
+      "example": "Clean energy adoption is now on a steep upward trajectory.",
+      "exampleZh": "潔淨能源的普及目前正處於快速上升的發展軌跡。",
+      "syllables": "tra·jec·to·ry",
+      "etymology": "源自拉丁文 trans-（跨越）+ jacere（投擲），原指拋體在空中劃出的拋物線軌跡，亦指職涯或經濟走勢。"
+    },
+    {
+      "id": "col-069",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "prevalent",
+      "phonetic": "/ˈprɛvələnt/",
+      "phoneticUk": "/ˈprev.əl.ənt/",
+      "pos": "adj.",
+      "meaning": "普遍存在的；盛行的",
+      "definitionEn": "Existing very commonly or happening frequently.",
+      "collocations": [
+        "widely prevalent",
+        "prevalent view",
+        "become prevalent"
+      ],
+      "synonyms": [
+        "widespread",
+        "common"
+      ],
+      "example": "Hybrid schedules have become prevalent among software teams.",
+      "exampleZh": "混合辦公排班在軟體團隊間已變得相當普遍。",
+      "syllables": "prev·a·lent",
+      "antonyms": [
+        "rare",
+        "uncommon"
+      ],
+      "etymology": "源自拉丁文 praevalēre（佔優勢、盛行），形容某種現象或觀點在群體中極為普遍。"
+    },
+    {
+      "id": "col-070",
+      "unit": "Unit 7：劍橋 C1 學術與深度評論",
+      "cefr": "C1",
+      "word": "plausible",
+      "phonetic": "/ˈplɔzəbəl/",
+      "phoneticUk": "/ˈplɔː.zə.bəl/",
+      "pos": "adj.",
+      "meaning": "看似合理的；言之成理的",
+      "definitionEn": "Seeming likely to be true, or able to be believed.",
+      "collocations": [
+        "plausible explanation",
+        "plausible scenario"
+      ],
+      "synonyms": [
+        "credible",
+        "believable",
+        "reasonable"
+      ],
+      "example": "The historian offered a plausible explanation for the trade shift.",
+      "exampleZh": "歷史學家針對這場貿易轉變提出了言之成理的解釋。",
+      "syllables": "plau·si·ble",
+      "antonyms": [
+        "implausible",
+        "unlikely"
+      ],
+      "etymology": "源自拉丁文 plausibilis（值得鼓掌的，同 applause），從「聽起來值得拍手認同」演變為「看似合理的」。"
+    },
+    {
+      "id": "col-071",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C2",
+      "word": "ephemeral",
+      "phonetic": "/ɪˈfɛmərəl/",
+      "phoneticUk": "/ɪˈfem.ər.əl/",
+      "pos": "adj.",
+      "meaning": "短暫的；轉瞬即逝的",
+      "definitionEn": "Lasting for only a very short time.",
+      "collocations": [
+        "ephemeral trend",
+        "ephemeral beauty"
+      ],
+      "synonyms": [
+        "fleeting",
+        "transient",
+        "brief"
+      ],
+      "example": "Internet memes are often witty yet remarkably ephemeral.",
+      "exampleZh": "網路迷因往往風趣幽默，但卻極為轉瞬即逝。",
+      "syllables": "e·phem·er·al",
+      "antonyms": [
+        "permanent",
+        "enduring"
+      ],
+      "etymology": "源自希臘文 ephēmeros（只持續一天的），原指朝生暮死的蜉蝣或花朵，形容極為短暫的事物。"
+    },
+    {
+      "id": "col-072",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C1",
+      "word": "meticulous",
+      "phonetic": "/məˈtɪkjələs/",
+      "phoneticUk": "/məˈtɪk.jə.ləs/",
+      "pos": "adj.",
+      "meaning": "一絲不苟的；極為細心的",
+      "definitionEn": "Very careful and paying close attention to every small detail.",
+      "collocations": [
+        "meticulous planning",
+        "meticulous research",
+        "meticulous attention"
+      ],
+      "synonyms": [
+        "thorough",
+        "precise",
+        "scrupulous"
+      ],
+      "example": "Restoring the ancient painting required months of meticulous work.",
+      "exampleZh": "修復那幅古畫需要數個月一絲不苟的細心工序。",
+      "syllables": "me·tic·u·lous",
+      "antonyms": [
+        "careless",
+        "sloppy"
+      ],
+      "etymology": "源自拉丁文 metus（恐懼），原本形容因怕出錯而過度謹慎，現代轉為正面讚美「極度細心、一絲不苟」。"
+    },
+    {
+      "id": "col-073",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C2",
+      "word": "quintessential",
+      "phonetic": "/ˌkwɪntəˈsɛnʃəl/",
+      "phoneticUk": "/ˌkwɪn.tɪˈsen.ʃəl/",
+      "pos": "adj.",
+      "meaning": "最典型的；精髓的",
+      "definitionEn": "Being the most typical or perfect example of a quality or class.",
+      "collocations": [
+        "quintessential example",
+        "quintessential classic"
+      ],
+      "synonyms": [
+        "classic",
+        "archetypal",
+        "definitive"
+      ],
+      "example": "Bubble tea has become a quintessential symbol of Taiwanese street food.",
+      "exampleZh": "珍珠奶茶已成為台灣街頭美食最具代表性的象徵。",
+      "syllables": "quin·tes·sen·tial",
+      "antonyms": [
+        "atypical"
+      ],
+      "etymology": "源自中世紀拉丁文 quinta essentia（第五元素——超越土水氣火的最純粹精華），意為「最典型、最能代表精髓的」。"
+    },
+    {
+      "id": "col-074",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C2",
+      "word": "ambivalent",
+      "phonetic": "/æmˈbɪvələnt/",
+      "phoneticUk": "/æmˈbɪv.ə.lənt/",
+      "pos": "adj.",
+      "meaning": "矛盾的；猶豫不決的",
+      "definitionEn": "Having two opposing feelings at the same time, or being uncertain how you feel.",
+      "collocations": [
+        "feel ambivalent about",
+        "ambivalent attitude"
+      ],
+      "synonyms": [
+        "conflicted",
+        "uncertain"
+      ],
+      "example": "Many readers remain ambivalent about replacing printed books with tablets.",
+      "exampleZh": "許多讀者對於用平板取代紙本書仍抱持矛盾心情。",
+      "syllables": "am·biv·a·lent",
+      "antonyms": [
+        "decisive",
+        "certain"
+      ],
+      "etymology": "字根 ambi-（兩邊）+ valent（力量，同 value），指內心同時被兩種相反情緒拉扯的矛盾感。"
+    },
+    {
+      "id": "col-075",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C1",
+      "word": "bolster",
+      "phonetic": "/ˈbolstɚ/",
+      "phoneticUk": "/ˈbəʊl.stər/",
+      "pos": "v.",
+      "meaning": "強化；支撐；提振",
+      "definitionEn": "To support, improve, or make something stronger.",
+      "collocations": [
+        "bolster confidence",
+        "bolster an argument",
+        "bolster security"
+      ],
+      "synonyms": [
+        "strengthen",
+        "reinforce",
+        "boost"
+      ],
+      "example": "New case studies helped bolster the committee's final proposal.",
+      "exampleZh": "新的案例研究強化了委員會的最終提案。",
+      "syllables": "bol·ster",
+      "antonyms": [
+        "undermine",
+        "weaken"
+      ],
+      "etymology": "原本指墊在枕頭下的長條支撐軟墊（名詞），後來轉作動詞，比喻強力支撐、強化信心或論點。"
+    },
+    {
+      "id": "col-076",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C1",
+      "word": "candid",
+      "phonetic": "/ˈkændɪd/",
+      "phoneticUk": "/ˈkæn.dɪd/",
+      "pos": "adj.",
+      "meaning": "坦率的；直言不諱的",
+      "definitionEn": "Honest and telling the truth, especially about something difficult.",
+      "collocations": [
+        "candid feedback",
+        "candid conversation",
+        "candid photo"
+      ],
+      "synonyms": [
+        "frank",
+        "honest",
+        "straightforward"
+      ],
+      "example": "We appreciated her candid review of the prototype's flaws.",
+      "exampleZh": "我們很感謝她對原型機缺點所提出的坦率評論。",
+      "syllables": "can·did",
+      "antonyms": [
+        "evasive",
+        "guarded"
+      ],
+      "etymology": "源自拉丁文 candidus（純白的、發亮的），比喻說話毫無掩飾、純粹坦率。"
+    },
+    {
+      "id": "col-077",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C2",
+      "word": "expedite",
+      "phonetic": "/ˈɛkspəˌdaɪt/",
+      "phoneticUk": "/ˈek.spə.daɪt/",
+      "pos": "v.",
+      "meaning": "加速辦理；促進",
+      "definitionEn": "To make something happen more quickly.",
+      "collocations": [
+        "expedite delivery",
+        "expedite the approval process"
+      ],
+      "synonyms": [
+        "accelerate",
+        "speed up",
+        "hasten"
+      ],
+      "example": "Online forms significantly expedite passport renewals.",
+      "exampleZh": "線上申請表單大幅加速了護照換發流程。",
+      "syllables": "ex·pe·dite",
+      "antonyms": [
+        "delay",
+        "hinder"
+      ],
+      "etymology": "源自拉丁文 ex-（解開）+ ped-（腳），字面意思是「解開雙腳的束縛」，引申為加速流程辦理！"
+    },
+    {
+      "id": "col-078",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C2",
+      "word": "proliferate",
+      "phonetic": "/prəˈlɪfəˌret/",
+      "phoneticUk": "/prəˈlɪf.ər.eɪt/",
+      "pos": "v.",
+      "meaning": "激增；迅速蔓延",
+      "definitionEn": "To increase a lot and suddenly in number.",
+      "collocations": [
+        "proliferate rapidly",
+        "proliferate across"
+      ],
+      "synonyms": [
+        "multiply",
+        "mushroom",
+        "expand"
+      ],
+      "example": "Specialty coffee shops continue to proliferate across urban neighborhoods.",
+      "exampleZh": "精品咖啡店持續在都市街區間迅速激增。",
+      "syllables": "pro·lif·er·ate",
+      "antonyms": [
+        "decline",
+        "dwindle"
+      ],
+      "etymology": "源自拉丁文 proles（後代）+ ferre（產生），原為生物學「細胞快速增生」，現常用於形容店面或資訊激增。"
+    },
+    {
+      "id": "col-079",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C2",
+      "word": "tenacious",
+      "phonetic": "/təˈneʃəs/",
+      "phoneticUk": "/təˈneɪ.ʃəs/",
+      "pos": "adj.",
+      "meaning": "堅韌不拔的；堅持不懈的",
+      "definitionEn": "Holding tightly onto something, or not giving up easily.",
+      "collocations": [
+        "tenacious spirit",
+        "tenacious effort"
+      ],
+      "synonyms": [
+        "persistent",
+        "determined",
+        "resolute"
+      ],
+      "example": "Her tenacious curiosity drove her to solve the century-old puzzle.",
+      "exampleZh": "她堅持不懈的好奇心驅使她解開了這道百年謎題。",
+      "syllables": "te·na·cious",
+      "antonyms": [
+        "yielding",
+        "irresolute"
+      ],
+      "etymology": "源自拉丁文 tenax（抓得很緊的，同 retain 保持），形容面對困難絕不輕言放棄的堅韌精神。"
+    },
+    {
+      "id": "col-080",
+      "unit": "Unit 8：劍橋 C1–C2 每日一詞進階精選",
+      "cefr": "C1",
+      "word": "eloquent",
+      "phonetic": "/ˈɛləkwənt/",
+      "phoneticUk": "/ˈel.ə.kwənt/",
+      "pos": "adj.",
+      "meaning": "雄辯的；流暢動人的",
+      "definitionEn": "Giving a clear, strong, and persuasive message in speech or writing.",
+      "collocations": [
+        "eloquent speaker",
+        "eloquent speech"
+      ],
+      "synonyms": [
+        "articulate",
+        "expressive",
+        "fluent"
+      ],
+      "example": "The keynote speaker delivered an eloquent plea for ocean conservation.",
+      "exampleZh": "主講人發表了一場針對海洋保育的動人演說。",
+      "syllables": "el·o·quent",
+      "antonyms": [
+        "inarticulate",
+        "hesitant"
+      ],
+      "etymology": "由拉丁文 e-（向外）+ loqui（說話）組成，形容演說或文筆流暢有力、極具感染力。"
+    },
+    {
+      "id": "col-081",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "sovereignty",
+      "syllables": "sov·er·eign·ty",
+      "phonetic": "/ˈsɑvrəntɪ/",
+      "phoneticUk": "/ˈsɒv.rɪn.ti/",
+      "pos": "n.",
+      "meaning": "主權；自主統治權",
+      "definitionEn": "The supreme authority of a state to govern itself independently.",
+      "collocations": [
+        "national sovereignty",
+        "digital sovereignty",
+        "respect sovereignty"
+      ],
+      "synonyms": [
+        "autonomy",
+        "independence"
+      ],
+      "etymology": "源自古法語 soverain（至高無上的），透過拉丁文 superanus（在最上方）演變而來。",
+      "example": "International treaties emphasize mutual respect for national sovereignty.",
+      "exampleZh": "國際條約強調相互尊重國家主權。",
+      "antonyms": [
+        "subjugation"
+      ]
+    },
+    {
+      "id": "col-082",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "referendum",
+      "syllables": "ref·er·en·dum",
+      "phonetic": "/ˌrɛfəˈrɛndəm/",
+      "phoneticUk": "/ˌref.əˈren.dəm/",
+      "pos": "n.",
+      "meaning": "公民投票；公投",
+      "definitionEn": "A direct vote in which all citizens decide on an important public question.",
+      "collocations": [
+        "hold a referendum",
+        "national referendum",
+        "referendum result"
+      ],
+      "synonyms": [
+        "plebiscite",
+        "ballot"
+      ],
+      "etymology": "源自拉丁文 referre（交回、呈請決定），指將重大公共議案交回給全體公民直接表決。",
+      "example": "Voters cast ballots in a local referendum on transit funding.",
+      "exampleZh": "選民在一場地方公投中針對大眾運輸經費投票。"
+    },
+    {
+      "id": "col-083",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "bureaucracy",
+      "syllables": "bu·reau·cra·cy",
+      "phonetic": "/bjʊˈrɑkrəsɪ/",
+      "phoneticUk": "/bjʊəˈrɒk.rə.si/",
+      "pos": "n.",
+      "meaning": "官僚體制；繁複行政程序",
+      "definitionEn": "A system of administration with many official rules and layers of departments.",
+      "collocations": [
+        "cut bureaucracy",
+        "government bureaucracy",
+        "red tape and bureaucracy"
+      ],
+      "synonyms": [
+        "administration"
+      ],
+      "etymology": "由法文 bureau（辦公桌／局處）+ 希臘文 -kratia（統治）構成，原意為「辦公桌的統治」。",
+      "example": "Digital portals helped streamline paperwork and reduce bureaucracy.",
+      "exampleZh": "數位申辦入口網站協助簡化文件並減少繁瑣行政程序。"
+    },
+    {
+      "id": "col-084",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "geopolitical",
+      "syllables": "ge·o·po·lit·i·cal",
+      "phonetic": "/ˌdʒiopəˈlɪtɪkəl/",
+      "phoneticUk": "/ˌdʒiː.əʊ.pəˈlɪt.ɪ.kəl/",
+      "pos": "adj.",
+      "meaning": "地緣政治的",
+      "definitionEn": "Relating to how geography affects international politics and trade.",
+      "collocations": [
+        "geopolitical tension",
+        "geopolitical landscape",
+        "geopolitical risk"
+      ],
+      "synonyms": [],
+      "etymology": "由 geo-（地球、地理）+ political（政治的）合成，分析地理位置如何牽動國際局勢與供應鏈。",
+      "example": "Semiconductor supply chains are highly sensitive to geopolitical shifts.",
+      "exampleZh": "半導體供應鏈對地緣政治變動高度敏感。"
+    },
+    {
+      "id": "col-085",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "bipartisan",
+      "syllables": "bi·par·ti·san",
+      "phonetic": "/baɪˈpɑrtəzən/",
+      "phoneticUk": "/ˌbaɪ.pɑː.tɪˈzæn/",
+      "pos": "adj.",
+      "meaning": "跨黨派的；兩黨合作的",
+      "definitionEn": "Supported by or involving two opposing political parties.",
+      "collocations": [
+        "bipartisan support",
+        "bipartisan bill",
+        "bipartisan committee"
+      ],
+      "synonyms": [
+        "cross-party"
+      ],
+      "etymology": "字首 bi-（二）+ partisan（黨派的），在民主議會中形容超越黨派立場的共同合作。",
+      "example": "The clean-water bill passed with rare bipartisan support.",
+      "exampleZh": "這項潔淨水資源法案獲得了難得的跨黨派支持而通過。",
+      "antonyms": [
+        "partisan"
+      ]
+    },
+    {
+      "id": "col-086",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "multilateral",
+      "syllables": "mul·ti·lat·er·al",
+      "phonetic": "/ˌmʌltɪˈlætərəl/",
+      "phoneticUk": "/ˌmʌl.tiˈlæt.ər.əl/",
+      "pos": "adj.",
+      "meaning": "多邊的；多方參與的",
+      "definitionEn": "Involving three or more countries or organizations working together.",
+      "collocations": [
+        "multilateral treaty",
+        "multilateral trade",
+        "multilateral dialogue"
+      ],
+      "synonyms": [],
+      "etymology": "源自拉丁文 multi-（多）+ latus（邊、側），與 unilateral（單邊）、bilateral（雙邊）成組記憶。",
+      "example": "Climate goals rely on strong multilateral cooperation across continents.",
+      "exampleZh": "氣候目標仰賴跨洲際的強力多邊合作。",
+      "antonyms": [
+        "unilateral",
+        "bilateral"
+      ]
+    },
+    {
+      "id": "col-087",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "sanction",
+      "syllables": "sanc·tion",
+      "phonetic": "/ˈsæŋkʃən/",
+      "phoneticUk": "/ˈsæŋk.ʃən/",
+      "pos": "n.",
+      "meaning": "制裁；官方核准",
+      "definitionEn": "An official penalty imposed to enforce rules, or formal approval.",
+      "collocations": [
+        "economic sanction",
+        "impose a sanction",
+        "official sanction"
+      ],
+      "synonyms": [
+        "penalty",
+        "approval"
+      ],
+      "etymology": "有趣的「雙面詞（auto-antonym）」：源自拉丁文 sanctio（具約束力的法令），既可指懲罰制裁，也可指正式核准！",
+      "example": "Trade experts analyzed the impact of the new tariff sanction.",
+      "exampleZh": "貿易專家分析了這項新關稅制裁帶來的影響。"
+    },
+    {
+      "id": "col-088",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "constitution",
+      "syllables": "con·sti·tu·tion",
+      "phonetic": "/ˌkɑnstəˈtuʃən/",
+      "phoneticUk": "/ˌkɒn.stɪˈtjuː.ʃən/",
+      "pos": "n.",
+      "meaning": "憲法；體質結構",
+      "definitionEn": "The foundational set of principles and laws by which a nation is governed.",
+      "collocations": [
+        "written constitution",
+        "amend the constitution",
+        "under the constitution"
+      ],
+      "synonyms": [
+        "charter"
+      ],
+      "etymology": "源自拉丁文 con-（共同）+ statuere（建立），指一個國家最根本的立國法典。",
+      "example": "The constitution safeguards freedom of expression for all citizens.",
+      "exampleZh": "憲法保障所有公民的言論自由。"
+    },
+    {
+      "id": "col-089",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "civic",
+      "syllables": "civ·ic",
+      "phonetic": "/ˈsɪvɪk/",
+      "phoneticUk": "/ˈsɪv.ɪk/",
+      "pos": "adj.",
+      "meaning": "公民的；市民的",
+      "definitionEn": "Relating to a city, its citizens, and their duties in public life.",
+      "collocations": [
+        "civic duty",
+        "civic engagement",
+        "civic center"
+      ],
+      "synonyms": [
+        "municipal",
+        "public"
+      ],
+      "etymology": "源自拉丁文 civis（公民，同 city 城市），常見於討論公民參與的 civic engagement。",
+      "example": "Youth town halls encourage active civic participation.",
+      "exampleZh": "青年市政論壇鼓勵積極的公民參與。"
+    },
+    {
+      "id": "col-090",
+      "unit": "Unit 9：全球政治與公共政策",
+      "cefr": "C1",
+      "word": "mandate",
+      "syllables": "man·date",
+      "phonetic": "/ˈmændet/",
+      "phoneticUk": "/ˈmæn.deɪt/",
+      "pos": "n.",
+      "meaning": "授權；強制命令",
+      "definitionEn": "Official authority given to a leader or organization to carry out a policy.",
+      "collocations": [
+        "public mandate",
+        "clear mandate",
+        "policy mandate"
+      ],
+      "synonyms": [
+        "authority",
+        "directive"
+      ],
+      "etymology": "源自拉丁文 manus（手）+ dare（給予），字面意思是「親手交託的重任與授權」。",
+      "example": "The election gave the mayor a clear mandate to modernize transit.",
+      "exampleZh": "這場選舉賦予市長推動交通現代化的明確民意授權。"
+    },
+    {
+      "id": "col-091",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "macroeconomic",
+      "syllables": "mac·ro·ec·o·nom·ic",
+      "phonetic": "/ˌmækroˌɛkəˈnɑmɪk/",
+      "phoneticUk": "/ˌmæk.rəʊˌiː.kəˈnɒm.ɪk/",
+      "pos": "adj.",
+      "meaning": "總體經濟的",
+      "definitionEn": "Relating to the large-scale behavior of an entire national or global economy.",
+      "collocations": [
+        "macroeconomic trend",
+        "macroeconomic policy"
+      ],
+      "synonyms": [],
+      "etymology": "由希臘文 macro-（宏觀、大）+ economic 組成，研究 GDP、通膨與利率等整體經濟指標。",
+      "example": "Central banks closely monitor macroeconomic indicators each quarter.",
+      "exampleZh": "中央銀行每季密切追蹤總體經濟指標。",
+      "antonyms": [
+        "microeconomic"
+      ]
+    },
+    {
+      "id": "col-092",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "equilibrium",
+      "syllables": "e·qui·lib·ri·um",
+      "phonetic": "/ˌikwəˈlɪbrɪəm/",
+      "phoneticUk": "/ˌiː.kwɪˈlɪb.ri.əm/",
+      "pos": "n.",
+      "meaning": "均衡；平衡狀態",
+      "definitionEn": "A calm state of balance between opposing economic or physical forces.",
+      "collocations": [
+        "market equilibrium",
+        "reach equilibrium",
+        "dynamic equilibrium"
+      ],
+      "synonyms": [
+        "balance",
+        "stability"
+      ],
+      "etymology": "源自拉丁文 aequus（相等）+ libra（天平），經濟學中指供給與需求恰好相等的均衡點。",
+      "example": "Prices settle when supply and demand reach market equilibrium.",
+      "exampleZh": "當供給與需求達成市場均衡時，價格便會趨於穩定。",
+      "antonyms": [
+        "imbalance"
+      ]
+    },
+    {
+      "id": "col-093",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "volatility",
+      "syllables": "vol·a·til·i·ty",
+      "phonetic": "/ˌvɑləˈtɪlətɪ/",
+      "phoneticUk": "/ˌvɒl.əˈtɪl.ə.ti/",
+      "pos": "n.",
+      "meaning": "波動性；不穩定性",
+      "definitionEn": "The tendency of markets or prices to change rapidly and unpredictably.",
+      "collocations": [
+        "market volatility",
+        "price volatility",
+        "high volatility"
+      ],
+      "synonyms": [
+        "instability",
+        "fluctuation"
+      ],
+      "etymology": "源自拉丁文 volare（飛翔），原指容易揮發飛散的液體，財經領域用來形容劇烈的市場波動。",
+      "example": "Diversified portfolios help investors weather stock market volatility.",
+      "exampleZh": "分散配置的投資組合能幫助投資人抵禦股市波動。",
+      "antonyms": [
+        "stability"
+      ]
+    },
+    {
+      "id": "col-094",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "liquidity",
+      "syllables": "li·quid·i·ty",
+      "phonetic": "/lɪˈkwɪdətɪ/",
+      "phoneticUk": "/lɪˈkwɪd.ə.ti/",
+      "pos": "n.",
+      "meaning": "流動性；變現能力",
+      "definitionEn": "The ease with which an asset can be converted into cash without losing value.",
+      "collocations": [
+        "cash liquidity",
+        "market liquidity",
+        "high liquidity"
+      ],
+      "synonyms": [
+        "solvency"
+      ],
+      "etymology": "源自 liquid（液體），比喻資金像水流一樣能快速轉換成現金並靈活運用。",
+      "example": "Maintaining sufficient liquidity protects firms during sudden downturns.",
+      "exampleZh": "保持充裕的現金流動性能保護企業度過突發景氣低谷。",
+      "antonyms": [
+        "illiquidity"
+      ]
+    },
+    {
+      "id": "col-095",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "portfolio",
+      "syllables": "port·fo·li·o",
+      "phonetic": "/pɔrtˈfolɪo/",
+      "phoneticUk": "/pɔːtˈfəʊ.li.əʊ/",
+      "pos": "n.",
+      "meaning": "投資組合；作品集",
+      "definitionEn": "A collection of financial investments, or samples of creative work.",
+      "collocations": [
+        "investment portfolio",
+        "design portfolio",
+        "diverse portfolio"
+      ],
+      "synonyms": [
+        "collection"
+      ],
+      "etymology": "源自義大利文 portare（攜帶）+ foglio（紙頁），原指攜帶畫作或文件的夾子，現亦指資產組合。",
+      "example": "She curated a clean digital portfolio for her design interviews.",
+      "exampleZh": "她為設計面試精心整理了一份俐落的數位作品集。"
+    },
+    {
+      "id": "col-096",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "acquisition",
+      "syllables": "ac·qui·si·tion",
+      "phonetic": "/ˌækwəˈzɪʃən/",
+      "phoneticUk": "/ˌæk.wɪˈzɪʃ.ən/",
+      "pos": "n.",
+      "meaning": "收購；習得",
+      "definitionEn": "The act of buying another company, or the process of learning a skill or language.",
+      "collocations": [
+        "language acquisition",
+        "corporate acquisition",
+        "talent acquisition"
+      ],
+      "synonyms": [
+        "purchase",
+        "attainment"
+      ],
+      "etymology": "源自拉丁文 ad-（向）+ quaerere（尋求），商場指併購（M&A），語言學指語言習得。",
+      "example": "Consistent immersion accelerates second-language acquisition.",
+      "exampleZh": "持續的沉浸式接觸能加速第二語言習得。",
+      "antonyms": [
+        "divestiture"
+      ]
+    },
+    {
+      "id": "col-097",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "scalability",
+      "syllables": "scal·a·bil·i·ty",
+      "phonetic": "/ˌskeləˈbɪlətɪ/",
+      "phoneticUk": "/ˌskeɪ.ləˈbɪl.ə.ti/",
+      "pos": "n.",
+      "meaning": "可擴展性；規模化能力",
+      "definitionEn": "The capacity of a system or business model to grow smoothly as demand increases.",
+      "collocations": [
+        "cloud scalability",
+        "business scalability"
+      ],
+      "synonyms": [
+        "expandability"
+      ],
+      "etymology": "由 scale（規模、尺度）+ -ability 組成，是科技業與創投評估架構能否應付百萬用戶的核心指標。",
+      "example": "Cloud architecture gives modern platforms seamless global scalability.",
+      "exampleZh": "雲端架構賦予現代平台無縫的全球規模擴展能力。"
+    },
+    {
+      "id": "col-098",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C2",
+      "word": "fiduciary",
+      "syllables": "fi·du·cia·ry",
+      "phonetic": "/fɪˈduʃɪˌɛrɪ/",
+      "phoneticUk": "/fɪˈdjuː.ʃər.i/",
+      "pos": "adj.",
+      "meaning": "受託的；誠信信託的",
+      "definitionEn": "Involving a legal and ethical duty to act strictly in another person's best financial interest.",
+      "collocations": [
+        "fiduciary duty",
+        "fiduciary responsibility"
+      ],
+      "synonyms": [
+        "trustee"
+      ],
+      "etymology": "源自拉丁文 fiducia（信任、誠信，同 fidelity），指受託管理他人資產時的最高誠信義務。",
+      "example": "Financial advisors owe a strict fiduciary duty to their clients.",
+      "exampleZh": "財務顧問對客戶負有嚴格的誠信受託義務。"
+    },
+    {
+      "id": "col-099",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C2",
+      "word": "arbitrage",
+      "syllables": "ar·bi·trage",
+      "phonetic": "/ˈɑrbəˌtrɑʒ/",
+      "phoneticUk": "/ˈɑː.bɪ.trɑːʒ/",
+      "pos": "n.",
+      "meaning": "套利",
+      "definitionEn": "The practice of buying and selling an asset simultaneously in different markets to profit from price gaps.",
+      "collocations": [
+        "price arbitrage",
+        "market arbitrage"
+      ],
+      "synonyms": [],
+      "etymology": "源自法文 arbitrage（裁決、權衡），金融市場專指利用不同市場間微幅價差獲利的策略。",
+      "example": "Automated trading algorithms detect tiny currency arbitrage gaps in milliseconds.",
+      "exampleZh": "自動化交易演算法能在毫秒間偵測微小的匯率套利價差。"
+    },
+    {
+      "id": "col-100",
+      "unit": "Unit 10：經濟金融與企業策略",
+      "cefr": "C1",
+      "word": "diversify",
+      "syllables": "di·ver·si·fy",
+      "phonetic": "/dəˈvɝsəˌfaɪ/",
+      "phoneticUk": "/daɪˈvɜː.sɪ.faɪ/",
+      "pos": "v.",
+      "meaning": "多元化；分散風險",
+      "definitionEn": "To expand into a wider variety of products, markets, or investments.",
+      "collocations": [
+        "diversify risk",
+        "diversify revenue",
+        "diversify holdings"
+      ],
+      "synonyms": [
+        "broaden",
+        "expand"
+      ],
+      "etymology": "源自拉丁文 diversus（多樣的）+ -fy（使成為），即「不要把雞蛋放在同一個籃子裡」。",
+      "example": "Exporters aim to diversify their supply routes across several regions.",
+      "exampleZh": "出口商致力於將供應路線多元化分散至多個區域。",
+      "antonyms": [
+        "concentrate"
+      ]
+    },
+    {
+      "id": "col-101",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "photosynthesis",
+      "syllables": "pho·to·syn·the·sis",
+      "phonetic": "/ˌfotoˈsɪnθəsɪs/",
+      "phoneticUk": "/ˌfəʊ.təʊˈsɪn.θə.sɪs/",
+      "pos": "n.",
+      "meaning": "光合作用",
+      "definitionEn": "The process by which green plants use sunlight to turn water and carbon dioxide into food.",
+      "collocations": [
+        "plant photosynthesis",
+        "rate of photosynthesis"
+      ],
+      "synonyms": [],
+      "etymology": "由希臘文 photo-（光）+ synthesis（合成）組成，字面意思是「用光合成養分」。",
+      "example": "Forests absorb carbon dioxide through daily photosynthesis.",
+      "exampleZh": "森林透過每日的光合作用吸收二氧化碳。"
+    },
+    {
+      "id": "col-102",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C2",
+      "word": "entropy",
+      "syllables": "en·tro·py",
+      "phonetic": "/ˈɛntrəpɪ/",
+      "phoneticUk": "/ˈen.trə.pi/",
+      "pos": "n.",
+      "meaning": "熵；混亂度",
+      "definitionEn": "A measure of disorder or randomness in a physical or information system.",
+      "collocations": [
+        "high entropy",
+        "information entropy",
+        "increase in entropy"
+      ],
+      "synonyms": [
+        "disorder",
+        "randomness"
+      ],
+      "etymology": "1865年德國物理學家克勞修斯依希臘文 en-（內）+ tropē（轉化）所創，用以描述熱力學與資訊亂度。",
+      "example": "Without continuous energy input, entropy naturally increases over time.",
+      "exampleZh": "若沒有持續的能量輸入，系統的混亂度（熵）會隨時間自然增加。",
+      "antonyms": [
+        "order"
+      ]
+    },
+    {
+      "id": "col-103",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "isotope",
+      "syllables": "i·so·tope",
+      "phonetic": "/ˈaɪsəˌtop/",
+      "phoneticUk": "/ˈaɪ.sə.təʊp/",
+      "pos": "n.",
+      "meaning": "同位素",
+      "definitionEn": "One of two or more forms of a chemical element with different numbers of neutrons.",
+      "collocations": [
+        "carbon isotope",
+        "radioactive isotope"
+      ],
+      "synonyms": [],
+      "etymology": "由希臘文 isos（相同）+ topos（位置）組成，因在元素週期表中佔據「相同位置」而得名！",
+      "example": "Archaeologists measure carbon isotope levels to date ancient wood.",
+      "exampleZh": "考古學家測量碳同位素含量以鑑定古木年代。"
+    },
+    {
+      "id": "col-104",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "neurology",
+      "syllables": "neu·rol·o·gy",
+      "phonetic": "/njʊˈrɑlədʒɪ/",
+      "phoneticUk": "/njʊəˈrɒl.ə.dʒi/",
+      "pos": "n.",
+      "meaning": "神經學；神經科學",
+      "definitionEn": "The branch of medicine studying the brain, spinal cord, and nervous system.",
+      "collocations": [
+        "clinical neurology",
+        "advances in neurology"
+      ],
+      "synonyms": [
+        "neuroscience"
+      ],
+      "etymology": "由希臘文 neuron（神經）+ -logy（學科）構成，專注探索大腦與神經系統的奧秘。",
+      "example": "Modern imaging tools opened exciting frontiers in clinical neurology.",
+      "exampleZh": "現代影像工具為臨床神經學開啟了令人振奮的新領域。"
+    },
+    {
+      "id": "col-105",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "pathogen",
+      "syllables": "path·o·gen",
+      "phonetic": "/ˈpæθədʒən/",
+      "phoneticUk": "/ˈpæθ.ə.dʒən/",
+      "pos": "n.",
+      "meaning": "病原體",
+      "definitionEn": "A microscopic organism such as a virus or bacterium that can cause disease.",
+      "collocations": [
+        "airborne pathogen",
+        "identify a pathogen"
+      ],
+      "synonyms": [
+        "microbe",
+        "germ"
+      ],
+      "etymology": "由希臘文 pathos（疾病、痛苦）+ -gen（產生者）組成，字面意思是「致病的源頭」。",
+      "example": "Rapid genomic sequencing helps doctors identify a new pathogen within hours.",
+      "exampleZh": "快速基因定序能幫助醫師在數小時內辨識新型病原體。"
+    },
+    {
+      "id": "col-106",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "mutation",
+      "syllables": "mu·ta·tion",
+      "phonetic": "/mjuˈteʃən/",
+      "phoneticUk": "/mjuːˈteɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "突變；基因變異",
+      "definitionEn": "A permanent change in the DNA sequence of a gene or organism.",
+      "collocations": [
+        "genetic mutation",
+        "random mutation"
+      ],
+      "synonyms": [
+        "variation",
+        "alteration"
+      ],
+      "etymology": "源自拉丁文 mutare（改變，同 commute），生物學用以指基因序列的變異。",
+      "example": "Biologists studied how a single mutation altered leaf color.",
+      "exampleZh": "生物學家研究單一基因突變如何改變葉片顏色。",
+      "antonyms": [
+        "stability"
+      ]
+    },
+    {
+      "id": "col-107",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "simulate",
+      "syllables": "sim·u·late",
+      "phonetic": "/ˈsɪmjəˌlet/",
+      "phoneticUk": "/ˈsɪm.jə.leɪt/",
+      "pos": "v.",
+      "meaning": "模擬；仿真",
+      "definitionEn": "To create a computer model or conditions that imitate a real-world process.",
+      "collocations": [
+        "simulate conditions",
+        "computer simulation",
+        "simulate flight"
+      ],
+      "synonyms": [
+        "model",
+        "emulate"
+      ],
+      "etymology": "源自拉丁文 similis（相似的，同 similar），工程與氣象領域常用超級電腦模擬真實情境。",
+      "example": "Supercomputers simulate typhoon paths days before landfall.",
+      "exampleZh": "超級電腦會在登陸前幾天模擬颱風路徑。"
+    },
+    {
+      "id": "col-108",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "calibration",
+      "syllables": "cal·i·bra·tion",
+      "phonetic": "/ˌkæləˈbreʃən/",
+      "phoneticUk": "/ˌkæl.ɪˈbreɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "校準；校正",
+      "definitionEn": "The careful adjustment of a measuring instrument so its readings stay accurate.",
+      "collocations": [
+        "sensor calibration",
+        "precise calibration"
+      ],
+      "synonyms": [
+        "adjustment",
+        "tuning"
+      ],
+      "etymology": "源自 caliber（口徑、精準標準），精密儀器與望遠鏡上線前都必須經過嚴格校準。",
+      "example": "Regular calibration keeps hospital thermometers accurate to a tenth of a degree.",
+      "exampleZh": "定期校準能讓醫院體溫計維持精準至零點一度。"
+    },
+    {
+      "id": "col-109",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "telemetry",
+      "syllables": "te·lem·e·try",
+      "phonetic": "/təˈlɛmətrɪ/",
+      "phoneticUk": "/təˈlem.ə.tri/",
+      "pos": "n.",
+      "meaning": "遙測技術",
+      "definitionEn": "The automatic recording and transmission of data from distant sensors.",
+      "collocations": [
+        "satellite telemetry",
+        "real-time telemetry"
+      ],
+      "synonyms": [
+        "remote sensing"
+      ],
+      "etymology": "由希臘文 tele-（遙遠，同 telescope）+ metron（測量）組成，太空探測器靠遙測傳回數據。",
+      "example": "Mission control tracked rocket altitude via live telemetry.",
+      "exampleZh": "任務控制中心透過即時遙測數據追蹤火箭高度。"
+    },
+    {
+      "id": "col-110",
+      "unit": "Unit 11：自然科學與前沿實驗",
+      "cefr": "C1",
+      "word": "reproducible",
+      "syllables": "re·pro·duc·i·ble",
+      "phonetic": "/ˌriprəˈdusəbəl/",
+      "phoneticUk": "/ˌriː.prəˈdjuː.sə.bəl/",
+      "pos": "adj.",
+      "meaning": "可重現的；可複製驗證的",
+      "definitionEn": "Able to be repeated by other researchers with the same consistent results.",
+      "collocations": [
+        "reproducible results",
+        "reproducible research"
+      ],
+      "synonyms": [
+        "repeatable",
+        "verifiable"
+      ],
+      "etymology": "由 re-（再次）+ produce（產出）+ -ible 構成，「可重現性」是現代科學實驗公信力的基石。",
+      "example": "Publishing raw code ensures that lab experiments remain reproducible.",
+      "exampleZh": "公開原始程式碼能確保實驗室的研究結果具備可重現性。",
+      "antonyms": [
+        "irreproducible"
+      ]
+    },
+    {
+      "id": "col-111",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C1",
+      "word": "precedent",
+      "syllables": "prec·e·dent",
+      "phonetic": "/ˈprɛsədənt/",
+      "phoneticUk": "/ˈpres.ɪ.dənt/",
+      "pos": "n.",
+      "meaning": "先例；判例",
+      "definitionEn": "An earlier legal decision or event used as a guide for similar future cases.",
+      "collocations": [
+        "set a precedent",
+        "legal precedent",
+        "without precedent"
+      ],
+      "synonyms": [
+        "example",
+        "standard"
+      ],
+      "etymology": "源自拉丁文 prae-（在前）+ cedere（前行），在法學中指具有參考效力的過往判決先例。",
+      "example": "The court ruling set an important precedent for digital copyright.",
+      "exampleZh": "這項法院判決為數位著作權立下了重要先例。"
+    },
+    {
+      "id": "col-112",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C1",
+      "word": "litigation",
+      "syllables": "lit·i·ga·tion",
+      "phonetic": "/ˌlɪtəˈgeʃən/",
+      "phoneticUk": "/ˌlɪt.ɪˈɡeɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "訴訟；打官司",
+      "definitionEn": "The process of taking a legal dispute to a court of law for resolution.",
+      "collocations": [
+        "avoid litigation",
+        "patent litigation",
+        "costly litigation"
+      ],
+      "synonyms": [
+        "lawsuit",
+        "legal action"
+      ],
+      "etymology": "源自拉丁文 lis / litis（爭端、訴訟），指透過司法訴訟程序解決爭議。",
+      "example": "Mediation often resolves business disputes faster than lengthy litigation.",
+      "exampleZh": "調解往往比漫長的司法訴訟更快解決商業糾紛。",
+      "antonyms": [
+        "settlement"
+      ]
+    },
+    {
+      "id": "col-113",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C2",
+      "word": "utilitarian",
+      "syllables": "u·til·i·tar·i·an",
+      "phonetic": "/juˌtɪləˈtɛrɪən/",
+      "phoneticUk": "/juːˌtɪl.ɪˈteə.ri.ən/",
+      "pos": "adj.",
+      "meaning": "功利主義的；重實用的",
+      "definitionEn": "Focused on practical usefulness or achieving the greatest good for the greatest number.",
+      "collocations": [
+        "utilitarian ethics",
+        "utilitarian design"
+      ],
+      "synonyms": [
+        "pragmatic",
+        "functional"
+      ],
+      "etymology": "源自拉丁文 utilis（有用的，同 utility），哲學上指以「最大多數人的最大幸福」為準則的倫理學派。",
+      "example": "The minimalist train station features a clean utilitarian design.",
+      "exampleZh": "這座極簡風格車站採用了俐落實用的設計。",
+      "antonyms": [
+        "ornamental"
+      ]
+    },
+    {
+      "id": "col-114",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C2",
+      "word": "epistemology",
+      "syllables": "e·pis·te·mol·o·gy",
+      "phonetic": "/ɪˌpɪstəˈmɑlədʒɪ/",
+      "phoneticUk": "/ɪˌpɪs.tɪˈmɒl.ə.dʒi/",
+      "pos": "n.",
+      "meaning": "認識論；知識論",
+      "definitionEn": "The branch of philosophy investigating what knowledge is and how we know what is true.",
+      "collocations": [
+        "scientific epistemology",
+        "questions of epistemology"
+      ],
+      "synonyms": [],
+      "etymology": "由希臘文 epistēmē（知識）+ -logy（學問）構成，探討人類如何獲得與驗證可靠知識。",
+      "example": "The seminar explored how digital media reshapes modern epistemology.",
+      "exampleZh": "這場研討會探討數位媒體如何重塑現代知識論。"
+    },
+    {
+      "id": "col-115",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C2",
+      "word": "stoic",
+      "syllables": "sto·ic",
+      "phonetic": "/ˈstoɪk/",
+      "phoneticUk": "/ˈstəʊ.ɪk/",
+      "pos": "adj.",
+      "meaning": "堅忍克己的；斯多葛學派的",
+      "definitionEn": "Enduring hardship calmly without showing pain or complaining.",
+      "collocations": [
+        "stoic calm",
+        "stoic philosophy",
+        "stoic resilience"
+      ],
+      "synonyms": [
+        "composed",
+        "unflinching"
+      ],
+      "etymology": "源自古希臘雅典的彩繪柱廊（Stoa Poikilē），哲學家芝諾在此講學創立強調理性自持的斯多葛學派！",
+      "example": "She maintained stoic calm even during the toughest finals week.",
+      "exampleZh": "即使在最艱難的期末考週，她依然保持沉著冷靜。",
+      "antonyms": [
+        "emotional"
+      ]
+    },
+    {
+      "id": "col-116",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C1",
+      "word": "rhetoric",
+      "syllables": "rhet·o·ric",
+      "phonetic": "/ˈrɛtərɪk/",
+      "phoneticUk": "/ˈret.ər.ɪk/",
+      "pos": "n.",
+      "meaning": "修辭學；華麗說辭",
+      "definitionEn": "The art of effective persuasive speaking or writing.",
+      "collocations": [
+        "persuasive rhetoric",
+        "empty rhetoric",
+        "classical rhetoric"
+      ],
+      "synonyms": [
+        "oratory",
+        "eloquence"
+      ],
+      "etymology": "源自希臘文 rhētōr（演說家），自古希臘起便是培養公開演說與說服力的核心學科。",
+      "example": "Great essays rely on solid evidence rather than empty rhetoric.",
+      "exampleZh": "優秀的文章仰賴紮實證據，而非空洞的華麗辭藻。"
+    },
+    {
+      "id": "col-117",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C2",
+      "word": "dichotomy",
+      "syllables": "di·chot·o·my",
+      "phonetic": "/daɪˈkɑtəmɪ/",
+      "phoneticUk": "/daɪˈkɒt.ə.mi/",
+      "pos": "n.",
+      "meaning": "二分法；對立分野",
+      "definitionEn": "A sharp division or contrast between two things viewed as completely opposite.",
+      "collocations": [
+        "false dichotomy",
+        "sharp dichotomy"
+      ],
+      "synonyms": [
+        "contrast",
+        "split"
+      ],
+      "etymology": "源自希臘文 dicha（一分為二）+ temnein（切割），批判思維中常警惕「非黑即白的錯誤二分法（false dichotomy）」。",
+      "example": "Innovation rejects the false dichotomy between speed and quality.",
+      "exampleZh": "真正的創新拒絕在速度與品質之間做非此即彼的二分法。",
+      "antonyms": [
+        "unity"
+      ]
+    },
+    {
+      "id": "col-118",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C2",
+      "word": "dialectic",
+      "syllables": "di·a·lec·tic",
+      "phonetic": "/ˌdaɪəˈlɛktɪk/",
+      "phoneticUk": "/ˌdaɪ.əˈlek.tɪk/",
+      "pos": "n.",
+      "meaning": "辯證法",
+      "definitionEn": "The method of discovering truth through reasoned dialogue between opposing views.",
+      "collocations": [
+        "Socratic dialectic",
+        "philosophical dialectic"
+      ],
+      "synonyms": [
+        "dialogue",
+        "debate"
+      ],
+      "etymology": "源自希臘文 dialektikē（對話思辨的藝術），蘇格拉底與黑格爾哲學的核心方法論。",
+      "example": "Classroom debate uses respectful dialectic to refine complex arguments.",
+      "exampleZh": "課堂辯論運用互相尊重的辯證法來精煉複雜論點。"
+    },
+    {
+      "id": "col-119",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C2",
+      "word": "axiomatic",
+      "syllables": "ax·i·o·mat·ic",
+      "phonetic": "/ˌæksɪəˈmætɪk/",
+      "phoneticUk": "/ˌæk.si.əˈmæt.ɪk/",
+      "pos": "adj.",
+      "meaning": "不言自明的；公理般的",
+      "definitionEn": "Obviously true and accepted without needing further proof.",
+      "collocations": [
+        "axiomatic truth",
+        "treat as axiomatic"
+      ],
+      "synonyms": [
+        "self-evident",
+        "unquestionable"
+      ],
+      "etymology": "源自希臘文 axiōma（被認為理所當然的公理），數學與邏輯中用來形容無須再證的基本前提。",
+      "example": "In public health, prevention being cheaper than cure is almost axiomatic.",
+      "exampleZh": "在公共衛生領域，預防勝於治療幾乎是不言自明的公理。",
+      "antonyms": [
+        "debatable"
+      ]
+    },
+    {
+      "id": "col-120",
+      "unit": "Unit 12：法學、哲學與高階修辭",
+      "cefr": "C2",
+      "word": "conjecture",
+      "syllables": "con·jec·ture",
+      "phonetic": "/kənˈdʒɛktʃɚ/",
+      "phoneticUk": "/kənˈdʒek.tʃər/",
+      "pos": "n.",
+      "meaning": "推測；猜想",
+      "definitionEn": "An opinion or conclusion formed from incomplete information rather than proof.",
+      "collocations": [
+        "pure conjecture",
+        "mathematical conjecture"
+      ],
+      "synonyms": [
+        "speculation",
+        "guess"
+      ],
+      "etymology": "源自拉丁文 con-（共同）+ jacere（投擲），意為把零碎線索「拼湊推想」出來的假設。",
+      "example": "Distinguish verified measurements from pure conjecture in your lab report.",
+      "exampleZh": "在實驗報告中請明確區分已驗證數據與純粹推測。",
+      "antonyms": [
+        "fact",
+        "proof"
+      ]
+    },
+    {
+      "id": "col-121",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C1",
+      "word": "agency",
+      "syllables": "a·gen·cy",
+      "phonetic": "/ˈedʒənsɪ/",
+      "phoneticUk": "/ˈeɪ.dʒən.si/",
+      "pos": "n.",
+      "meaning": "主體性；能動性；機構",
+      "definitionEn": "The capacity and freedom to act independently and shape outcomes through one's own will.",
+      "collocations": [
+        "human agency",
+        "sense of agency",
+        "news agency"
+      ],
+      "synonyms": [
+        "autonomy",
+        "control"
+      ],
+      "etymology": "Merriam-Webster 2026 年度代表字！源自拉丁文 agere（行動），在 AI 時代特別強調人類掌握自主決策的「能動性」。",
+      "example": "AI tools work best when they amplify rather than replace human agency.",
+      "exampleZh": "AI 工具最理想的狀態是放大而非取代人類的主體能動性。",
+      "antonyms": [
+        "helplessness"
+      ]
+    },
+    {
+      "id": "col-122",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C1",
+      "word": "human",
+      "syllables": "hu·man",
+      "phonetic": "/ˈhjumən/",
+      "phoneticUk": "/ˈhjuː.mən/",
+      "pos": "adj.",
+      "meaning": "人性的；屬於人類的",
+      "definitionEn": "Having the unique qualities, empathy, creativity, and imperfections of people rather than machines.",
+      "collocations": [
+        "human touch",
+        "human judgment",
+        "human-centered"
+      ],
+      "synonyms": [
+        "mortal",
+        "humane"
+      ],
+      "etymology": "劍橋詞典 2026 年度代表字！源自拉丁文 humanus（與 humus 大地同源），提醒世人在自動化浪潮下珍視人性的溫度。",
+      "example": "Readers still crave an unmistakable human warmth in storytelling.",
+      "exampleZh": "讀者依然渴望在故事敘述中感受到無可取代的人性溫度。",
+      "antonyms": [
+        "automated",
+        "synthetic"
+      ]
+    },
+    {
+      "id": "col-123",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C1",
+      "word": "analogue",
+      "syllables": "an·a·logue",
+      "phonetic": "/ˈænəˌlɔg/",
+      "phoneticUk": "/ˈæn.əl.ɒɡ/",
+      "pos": "adj.",
+      "meaning": "類比的；非數位的；實體手作的",
+      "definitionEn": "Operating without digital electronics, or favoring physical tangible experiences.",
+      "collocations": [
+        "analogue watch",
+        "analogue film",
+        "analogue lifestyle"
+      ],
+      "synonyms": [
+        "physical",
+        "non-digital"
+      ],
+      "etymology": "源自希臘文 analogos（成比例對應的）；2026 年隨「數位排毒」風潮興起，底片相機與紙本手帳帶動此字翻紅！",
+      "example": "Many young creatives are embracing analogue notebooks for deeper focus.",
+      "exampleZh": "許多年輕創作者正擁抱實體紙本筆記以獲得更深的專注力。",
+      "antonyms": [
+        "digital"
+      ]
+    },
+    {
+      "id": "col-124",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C2",
+      "word": "odyssey",
+      "syllables": "od·ys·sey",
+      "phonetic": "/ˈɑdəsɪ/",
+      "phoneticUk": "/ˈɒd.ɪ.si/",
+      "pos": "n.",
+      "meaning": "漫長冒險旅程；壯遊",
+      "definitionEn": "A long, eventful journey full of challenges, discovery, and transformation.",
+      "collocations": [
+        "personal odyssey",
+        "space odyssey",
+        "intellectual odyssey"
+      ],
+      "synonyms": [
+        "voyage",
+        "epic journey"
+      ],
+      "etymology": "源自荷馬史詩《奧德賽（Odyssey）》，描寫英雄奧德修斯歷經十年奇險返鄉的傳奇，為韋氏字典 2026 熱門查詢字！",
+      "example": "Building an independent research lab was a five-year intellectual odyssey.",
+      "exampleZh": "建立獨立研究實驗室是一段長達五年的知識壯遊。"
+    },
+    {
+      "id": "col-125",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C2",
+      "word": "parasocial",
+      "syllables": "par·a·so·cial",
+      "phonetic": "/ˌpærəˈsoʃəl/",
+      "phoneticUk": "/ˌpær.əˈsəʊ.ʃəl/",
+      "pos": "adj.",
+      "meaning": "準社會的；單向情感連結的",
+      "definitionEn": "Describing a one-sided emotional bond an audience member feels toward a media figure or AI.",
+      "collocations": [
+        "parasocial relationship",
+        "parasocial bond"
+      ],
+      "synonyms": [
+        "one-sided"
+      ],
+      "etymology": "劍橋詞典 2025 年度代表字！由希臘文 para-（旁側、近似）+ social（社交）構成，精準描繪社群媒體與直播時代的單向陪伴感。",
+      "example": "Psychologists study how livestreams intensify parasocial connections.",
+      "exampleZh": "心理學家研究直播如何強化觀眾的單向準社會情感連結。",
+      "antonyms": [
+        "mutual"
+      ]
+    },
+    {
+      "id": "col-126",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C1",
+      "word": "slop",
+      "syllables": "slop",
+      "phonetic": "/slɑp/",
+      "phoneticUk": "/slɒp/",
+      "pos": "n.",
+      "meaning": "低品質大量生成內容；泔水",
+      "definitionEn": "Low-quality digital text, images, or videos mass-produced with little human care.",
+      "collocations": [
+        "AI slop",
+        "digital slop",
+        "filter out slop"
+      ],
+      "synonyms": [
+        "junk",
+        "filler"
+      ],
+      "etymology": "Merriam-Webster 2025 年度代表字！原指泥漿或粗劣湯水，2025年起爆紅用來指稱充斥網路的粗製濫造 AI 內容。",
+      "example": "Search platforms are updating rankings to filter out automated slop.",
+      "exampleZh": "搜尋平台正更新演算法以過濾粗製濫造的自動化低質內容。",
+      "antonyms": [
+        "craftsmanship"
+      ]
+    },
+    {
+      "id": "col-127",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C1",
+      "word": "artisanal",
+      "syllables": "ar·ti·san·al",
+      "phonetic": "/ɑrˈtɪzənəl/",
+      "phoneticUk": "/ˌɑː.tɪˈzæn.əl/",
+      "pos": "adj.",
+      "meaning": "職人手作的；精工細作的",
+      "definitionEn": "Made in small batches by skilled craftspeople using traditional methods.",
+      "collocations": [
+        "artisanal bread",
+        "artisanal coffee",
+        "artisanal craft"
+      ],
+      "synonyms": [
+        "handcrafted",
+        "bespoke"
+      ],
+      "etymology": "源自義大利文 artigiano（工匠），與大量機械量產相對，強調手感溫度與小批量精品品質。",
+      "example": "Small bakeries revived interest in slow-fermented artisanal sourdough.",
+      "exampleZh": "小型烘焙坊重新點燃了大眾對慢發酵職人酸種麵包的熱愛。",
+      "antonyms": [
+        "mass-produced"
+      ]
+    },
+    {
+      "id": "col-128",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C2",
+      "word": "connoisseur",
+      "syllables": "con·nois·seur",
+      "phonetic": "/ˌkɑnəˈsɝ/",
+      "phoneticUk": "/ˌkɒn.əˈsɜːr/",
+      "pos": "n.",
+      "meaning": "鑑賞家；行家",
+      "definitionEn": "An expert judge who deeply appreciates fine food, art, tea, or music.",
+      "collocations": [
+        "tea connoisseur",
+        "art connoisseur",
+        "film connoisseur"
+      ],
+      "synonyms": [
+        "expert",
+        "aficionado"
+      ],
+      "etymology": "源自古法語 connoistre（認識、通曉），專指對某門藝術或美食具備極高品味的內行專家。",
+      "example": "A seasoned tea connoisseur can identify mountain oolong by aroma alone.",
+      "exampleZh": "經驗豐富的名茶鑑賞家光憑香氣就能辨識高山烏龍。",
+      "antonyms": [
+        "novice"
+      ]
+    },
+    {
+      "id": "col-129",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C2",
+      "word": "avocation",
+      "syllables": "av·o·ca·tion",
+      "phonetic": "/ˌævoˈkeʃən/",
+      "phoneticUk": "/ˌæv.əˈkeɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "副業嗜好；業餘熱愛",
+      "definitionEn": "A hobby or minor occupation pursued passionately outside one's regular job.",
+      "collocations": [
+        "lifelong avocation",
+        "creative avocation"
+      ],
+      "synonyms": [
+        "pastime",
+        "pursuit"
+      ],
+      "etymology": "由拉丁文 a-（離開）+ vocare（召喚，同 vocation 本業）組成，指讓人暫離正職投入心血的摯愛嗜好。",
+      "example": "Although he works in finance, wildlife photography remains his true avocation.",
+      "exampleZh": "雖然他從事金融業，但野生動物攝影始終是他真正的摯愛嗜好。",
+      "antonyms": [
+        "vocation",
+        "profession"
+      ]
+    },
+    {
+      "id": "col-130",
+      "unit": "Unit 13：2025–2026 劍橋＆韋氏年度趨勢詞",
+      "cefr": "C1",
+      "word": "prolific",
+      "syllables": "pro·lif·ic",
+      "phonetic": "/prəˈlɪfɪk/",
+      "phoneticUk": "/prəˈlɪf.ɪk/",
+      "pos": "adj.",
+      "meaning": "多產的；創作豐沛的",
+      "definitionEn": "Producing a large quantity of creative works, essays, or research.",
+      "collocations": [
+        "prolific author",
+        "prolific composer",
+        "prolific researcher"
+      ],
+      "synonyms": [
+        "productive",
+        "fertile"
+      ],
+      "etymology": "與 proliferate（激增）同源自拉丁文 proles（後代），讚美作家、藝術家或學者產出極為豐碩。",
+      "example": "The prolific novelist published twelve acclaimed books in fifteen years.",
+      "exampleZh": "這位多產的小說家在十五年間出版了十二本備受讚譽的作品。",
+      "antonyms": [
+        "unproductive"
+      ]
+    },
+    {
+      "id": "col-131",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C1",
+      "word": "gastronomy",
+      "syllables": "gas·tron·o·my",
+      "phonetic": "/gæˈstrɑnəmɪ/",
+      "phoneticUk": "/ɡæsˈtrɒn.ə.mi/",
+      "pos": "n.",
+      "meaning": "美食學；烹飪藝術",
+      "definitionEn": "The study and art of choosing, cooking, and enjoying fine food.",
+      "collocations": [
+        "molecular gastronomy",
+        "local gastronomy"
+      ],
+      "synonyms": [
+        "culinary art"
+      ],
+      "etymology": "由希臘文 gaster（胃）+ nomos（法則）組成，19世紀起成為探討飲食文化與料理科學的專門學科。",
+      "example": "The festival celebrates regional gastronomy from night markets to fine dining.",
+      "exampleZh": "這場盛會讚頌從夜市小吃到精緻餐飲的在地美食學。"
+    },
+    {
+      "id": "col-132",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C2",
+      "word": "olfactory",
+      "syllables": "ol·fac·to·ry",
+      "phonetic": "/ɑlˈfæktərɪ/",
+      "phoneticUk": "/ɒlˈfæk.tər.i/",
+      "pos": "adj.",
+      "meaning": "嗅覺的",
+      "definitionEn": "Relating to the sense of smell.",
+      "collocations": [
+        "olfactory memory",
+        "olfactory cue"
+      ],
+      "synonyms": [
+        "scent-related"
+      ],
+      "etymology": "源自拉丁文 olfacere（嗅聞），神經科學研究發現嗅覺記憶（olfactory memory）最容易喚起童年回憶。",
+      "example": "Freshly roasted sesame triggers vivid olfactory memories of home.",
+      "exampleZh": "剛炒好的芝麻香氣能喚起關於家的鮮明嗅覺記憶。"
+    },
+    {
+      "id": "col-133",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C2",
+      "word": "euphony",
+      "syllables": "eu·pho·ny",
+      "phonetic": "/ˈjufənɪ/",
+      "phoneticUk": "/ˈjuː.fə.ni/",
+      "pos": "n.",
+      "meaning": "悅耳之音；和諧音韻",
+      "definitionEn": "The quality of sounding smooth, musical, and pleasant to the ear.",
+      "collocations": [
+        "poetic euphony",
+        "sense of euphony"
+      ],
+      "synonyms": [
+        "melody",
+        "sweetness"
+      ],
+      "etymology": "由希臘文 eu-（美好）+ phōnē（聲音）組成，與反義詞 cacophony（刺耳噪音）成雙記憶最有效！",
+      "example": "Poets choose soft vowels to give their verses natural euphony.",
+      "exampleZh": "詩人挑選柔和的母音來賦予詩句自然的悅耳音韻。",
+      "antonyms": [
+        "cacophony"
+      ]
+    },
+    {
+      "id": "col-134",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C2",
+      "word": "cacophony",
+      "syllables": "ca·coph·o·ny",
+      "phonetic": "/kəˈkɑfənɪ/",
+      "phoneticUk": "/kəˈkɒf.ə.ni/",
+      "pos": "n.",
+      "meaning": "刺耳雜音；嘈雜聲",
+      "definitionEn": "A harsh, unpleasant mixture of loud, clashing sounds.",
+      "collocations": [
+        "cacophony of horns",
+        "urban cacophony"
+      ],
+      "synonyms": [
+        "din",
+        "racket"
+      ],
+      "etymology": "由希臘文 kakos（惡劣）+ phōnē（聲音）組成，生動形容尖峰時段喇叭與施工交織的刺耳噪音。",
+      "example": "A sudden cacophony of car horns broke the quiet afternoon.",
+      "exampleZh": "一陣突如其來的刺耳汽車喇叭聲打破了寧靜的午後。",
+      "antonyms": [
+        "euphony",
+        "harmony"
+      ]
+    },
+    {
+      "id": "col-135",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C1",
+      "word": "poignant",
+      "syllables": "poign·ant",
+      "phonetic": "/ˈpɔɪnjənt/",
+      "phoneticUk": "/ˈpɔɪn.jənt/",
+      "pos": "adj.",
+      "meaning": "發人深省的；令人鼻酸動容的",
+      "definitionEn": "Causing a sharp feeling of tender sadness, nostalgia, or deep emotion.",
+      "collocations": [
+        "poignant reminder",
+        "poignant scene",
+        "poignant story"
+      ],
+      "synonyms": [
+        "moving",
+        "touching"
+      ],
+      "etymology": "源自拉丁文 pungere（刺痛），透過法文演變為形容作品直擊內心最柔軟處的動人力量。",
+      "example": "The film closes with a poignant farewell at the mountain station.",
+      "exampleZh": "電影以山間車站一場令人鼻酸動容的道別作結。",
+      "antonyms": [
+        "unmoving"
+      ]
+    },
+    {
+      "id": "col-136",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C1",
+      "word": "repertoire",
+      "syllables": "rep·er·toire",
+      "phonetic": "/ˈrɛpɚˌtwɑr/",
+      "phoneticUk": "/ˈrep.ə.twɑːr/",
+      "pos": "n.",
+      "meaning": "保留曲目；全部本領",
+      "definitionEn": "All the musical pieces, plays, or skills that a performer or expert is ready to use.",
+      "collocations": [
+        "musical repertoire",
+        "expand one's repertoire"
+      ],
+      "synonyms": [
+        "catalog",
+        "range"
+      ],
+      "etymology": "借自法文 répertoire（目錄清單），除了音樂家的演出曲庫，也常指個人掌握的技能總集。",
+      "example": "The cellist added three Taiwanese folk pieces to her concert repertoire.",
+      "exampleZh": "這位大提琴家在音樂會曲目中加入了三首台灣民謠。"
+    },
+    {
+      "id": "col-137",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C2",
+      "word": "juxtaposition",
+      "syllables": "jux·ta·po·si·tion",
+      "phonetic": "/ˌdʒʌkstəpəˈzɪʃən/",
+      "phoneticUk": "/ˌdʒʌk.stə.pəˈzɪʃ.ən/",
+      "pos": "n.",
+      "meaning": "並列對比",
+      "definitionEn": "The placing of two contrasting images or ideas side by side for dramatic effect.",
+      "collocations": [
+        "striking juxtaposition",
+        "visual juxtaposition"
+      ],
+      "synonyms": [
+        "contrast",
+        "pairing"
+      ],
+      "etymology": "由拉丁文 juxta（緊鄰）+ position（位置）合成，攝影、建築與文學評論極愛用的高階字！",
+      "example": "The photo highlights the striking juxtaposition of glass towers and brick temples.",
+      "exampleZh": "這張照片突顯了玻璃摩天大樓與紅磚古廟並列的強烈對比。"
+    },
+    {
+      "id": "col-138",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C1",
+      "word": "evocative",
+      "syllables": "e·voc·a·tive",
+      "phonetic": "/ɪˈvɑkətɪv/",
+      "phoneticUk": "/ɪˈvɒk.ə.tɪv/",
+      "pos": "adj.",
+      "meaning": "喚起回憶的；引人遐想的",
+      "definitionEn": "Strongly bringing memories, feelings, or vivid images to mind.",
+      "collocations": [
+        "evocative imagery",
+        "evocative soundtrack"
+      ],
+      "synonyms": [
+        "suggestive",
+        "vivid"
+      ],
+      "etymology": "由拉丁文 e-（喚出）+ vocare（呼喊）組成，稱讚音樂、攝影或文字極具畫面感染力。",
+      "example": "The watercolor illustrations are deeply evocative of coastal summers.",
+      "exampleZh": "這些水彩插畫深深喚起人們對海濱夏日的記憶。",
+      "antonyms": [
+        "bland"
+      ]
+    },
+    {
+      "id": "col-139",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C1",
+      "word": "monochromatic",
+      "syllables": "mon·o·chro·mat·ic",
+      "phonetic": "/ˌmɑnəkroˈmætɪk/",
+      "phoneticUk": "/ˌmɒn.ə.krəˈmæt.ɪk/",
+      "pos": "adj.",
+      "meaning": "單色的；黑白灰階的",
+      "definitionEn": "Using tones and shades of only one color, or strictly black and white.",
+      "collocations": [
+        "monochromatic palette",
+        "monochromatic portrait"
+      ],
+      "synonyms": [
+        "single-tone"
+      ],
+      "etymology": "由希臘文 mono-（單一）+ khrōma（色彩）構成，常見於攝影與極簡視覺設計。",
+      "example": "A monochromatic color scheme gives the gallery a calm focus.",
+      "exampleZh": "單色系配色為這座藝廊帶來沉靜專注的氛圍。",
+      "antonyms": [
+        "multicolored"
+      ]
+    },
+    {
+      "id": "col-140",
+      "unit": "Unit 14：進階美學、音樂與品鑑詞彙",
+      "cefr": "C2",
+      "word": "virtuoso",
+      "syllables": "vir·tu·o·so",
+      "phonetic": "/ˌvɝtʃuˈoso/",
+      "phoneticUk": "/ˌvɜː.tʃuˈəʊ.səʊ/",
+      "pos": "n.",
+      "meaning": "演奏大師；藝術奇才",
+      "definitionEn": "A musician or artist who displays extraordinary technical brilliance.",
+      "collocations": [
+        "violin virtuoso",
+        "piano virtuoso",
+        "virtuoso performance"
+      ],
+      "synonyms": [
+        "maestro",
+        "master"
+      ],
+      "etymology": "借自義大利文 virtuoso（技藝超群之人，與 virtue 同源），尊稱功力出神入化的頂尖演奏家。",
+      "example": "The audience rose to applaud the young violin virtuoso.",
+      "exampleZh": "全場觀眾起立為這位年輕的小提琴演奏大師喝采。",
+      "antonyms": [
+        "amateur"
+      ]
+    },
+    {
+      "id": "col-141",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C1",
+      "word": "pathology",
+      "syllables": "pa·thol·o·gy",
+      "phonetic": "/pəˈθɑlədʒɪ/",
+      "phoneticUk": "/pəˈθɒl.ə.dʒi/",
+      "pos": "n.",
+      "meaning": "病理學；病變機制",
+      "definitionEn": "The scientific study of the causes, processes, and effects of disease.",
+      "collocations": [
+        "clinical pathology",
+        "pathology lab"
+      ],
+      "synonyms": [
+        "disease study"
+      ],
+      "etymology": "由希臘文 pathos（疾病、痛苦）+ -logy（學科）構成，醫院檢驗切片與病因的核心科別。",
+      "example": "AI imaging helps specialists review pathology slides more accurately.",
+      "exampleZh": "AI 影像技術協助專科醫師更精準地判讀病理切片。"
+    },
+    {
+      "id": "col-142",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C1",
+      "word": "prognosis",
+      "syllables": "prog·no·sis",
+      "phonetic": "/prɑgˈnosɪs/",
+      "phoneticUk": "/prɒɡˈnəʊ.sɪs/",
+      "pos": "n.",
+      "meaning": "預後；病情預測",
+      "definitionEn": "A doctor's forecast of how an illness is likely to develop and recover.",
+      "collocations": [
+        "favorable prognosis",
+        "long-term prognosis"
+      ],
+      "synonyms": [
+        "outlook",
+        "forecast"
+      ],
+      "etymology": "由希臘文 pro-（預先）+ gnōsis（知曉）構成，相對於判斷現況的 diagnosis，prognosis 預測未來康復走勢。",
+      "example": "With early intervention, the patient's long-term prognosis is excellent.",
+      "exampleZh": "在及早介入治療下，這位病患的長期預後相當樂觀。"
+    },
+    {
+      "id": "col-143",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C1",
+      "word": "remission",
+      "syllables": "re·mis·sion",
+      "phonetic": "/rɪˈmɪʃən/",
+      "phoneticUk": "/rɪˈmɪʃ.ən/",
+      "pos": "n.",
+      "meaning": "病情緩解；減免",
+      "definitionEn": "A period when the symptoms of a serious illness decrease or disappear.",
+      "collocations": [
+        "in remission",
+        "complete remission"
+      ],
+      "synonyms": [
+        "relief",
+        "abatement"
+      ],
+      "etymology": "源自拉丁文 re-（送回）+ mittere（釋放），在臨床醫學中代表病況受控緩解的好消息。",
+      "example": "After targeted therapy, the scans showed complete clinical remission.",
+      "exampleZh": "接受標靶治療後，掃描結果顯示臨床症狀完全緩解。",
+      "antonyms": [
+        "relapse"
+      ]
+    },
+    {
+      "id": "col-144",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C1",
+      "word": "asymptomatic",
+      "syllables": "a·symp·to·mat·ic",
+      "phonetic": "/ˌesɪmptəˈmætɪk/",
+      "phoneticUk": "/ˌeɪ.sɪmp.təˈmæt.ɪk/",
+      "pos": "adj.",
+      "meaning": "無症狀的",
+      "definitionEn": "Carrying a medical condition or infection without showing noticeable symptoms.",
+      "collocations": [
+        "asymptomatic carrier",
+        "remain asymptomatic"
+      ],
+      "synonyms": [
+        "symptom-free"
+      ],
+      "etymology": "由希臘文否定字首 a-（無）+ symptomatic（有症狀的）構成，公共衛生報導高頻詞。",
+      "example": "Routine screening detects asymptomatic cases before complications arise.",
+      "exampleZh": "例行篩檢能在併發症出現前及早發現無症狀個案。",
+      "antonyms": [
+        "symptomatic"
+      ]
+    },
+    {
+      "id": "col-145",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C2",
+      "word": "palliative",
+      "syllables": "pal·li·a·tive",
+      "phonetic": "/ˈpælɪˌetɪv/",
+      "phoneticUk": "/ˈpæl.i.ə.tɪv/",
+      "pos": "adj.",
+      "meaning": "安寧緩和的；減輕痛苦的",
+      "definitionEn": "Focused on relieving pain and improving comfort rather than curing a condition.",
+      "collocations": [
+        "palliative care",
+        "palliative measure"
+      ],
+      "synonyms": [
+        "soothing",
+        "alleviating"
+      ],
+      "etymology": "源自拉丁文 pallium（斗篷、外衣），比喻溫柔覆蓋並舒緩病患身心不適的緩和醫療。",
+      "example": "Compassionate palliative care prioritizes dignity and comfort for families.",
+      "exampleZh": "充滿同理心的安寧緩和醫療將病患與家屬的尊嚴與舒適放在首位。",
+      "antonyms": [
+        "curative"
+      ]
+    },
+    {
+      "id": "col-146",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C2",
+      "word": "jurisprudence",
+      "syllables": "ju·ris·pru·dence",
+      "phonetic": "/ˌdʒʊrɪsˈprudəns/",
+      "phoneticUk": "/ˌdʒʊə.rɪsˈpruː.dəns/",
+      "pos": "n.",
+      "meaning": "法理學；法律體系",
+      "definitionEn": "The philosophy, theory, and structured body of law.",
+      "collocations": [
+        "constitutional jurisprudence",
+        "study jurisprudence"
+      ],
+      "synonyms": [
+        "legal theory"
+      ],
+      "etymology": "源自拉丁文 juris（法律）+ prudentia（審慎智慧），意為對法律原理的深厚洞察。",
+      "example": "Law students examine landmark rulings to understand modern jurisprudence.",
+      "exampleZh": "法學院學生研讀指標性判決以理解現代法理學。"
+    },
+    {
+      "id": "col-147",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C2",
+      "word": "subpoena",
+      "syllables": "sub·poe·na",
+      "phonetic": "/səˈpinə/",
+      "phoneticUk": "/səˈpiː.nə/",
+      "pos": "n.",
+      "meaning": "法院傳票",
+      "definitionEn": "An official legal order requiring a person to appear in court or provide records.",
+      "collocations": [
+        "issue a subpoena",
+        "receive a subpoena"
+      ],
+      "synonyms": [
+        "summons",
+        "writ"
+      ],
+      "etymology": "源自拉丁文 sub poena（在懲罰之下），指若無故不到庭將受罰的正式司法傳票，注意 b 不發音！",
+      "example": "The court issued a subpoena requesting the archived financial logs.",
+      "exampleZh": "法院發出傳票要求提供存檔的財務紀錄。"
+    },
+    {
+      "id": "col-148",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C1",
+      "word": "injunction",
+      "syllables": "in·junc·tion",
+      "phonetic": "/ɪnˈdʒʌŋkʃən/",
+      "phoneticUk": "/ɪnˈdʒʌŋk.ʃən/",
+      "pos": "n.",
+      "meaning": "法院禁制令",
+      "definitionEn": "An official court order stopping someone from doing a specific action.",
+      "collocations": [
+        "court injunction",
+        "temporary injunction",
+        "seek an injunction"
+      ],
+      "synonyms": [
+        "court order",
+        "ban"
+      ],
+      "etymology": "源自拉丁文 injungere（施加命令），常見於智慧財產權爭議中申請暫停侵權商品販售。",
+      "example": "The judge granted a temporary injunction to halt unauthorized distribution.",
+      "exampleZh": "法官核准暫時禁制令以停止未經授權的散布行為。"
+    },
+    {
+      "id": "col-149",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C1",
+      "word": "introspection",
+      "syllables": "in·tro·spec·tion",
+      "phonetic": "/ˌɪntrəˈspɛkʃən/",
+      "phoneticUk": "/ˌɪn.trəˈspek.ʃən/",
+      "pos": "n.",
+      "meaning": "內省；自我反思",
+      "definitionEn": "The quiet examination of one's own thoughts, motives, and feelings.",
+      "collocations": [
+        "quiet introspection",
+        "moment of introspection"
+      ],
+      "synonyms": [
+        "self-reflection"
+      ],
+      "etymology": "由拉丁文 intro-（向內）+ specere（看，同 inspect）構成，字面就是「往自己內心深處看」。",
+      "example": "Journaling before bed encourages calm daily introspection.",
+      "exampleZh": "睡前寫日記有助於培養平靜的日常自我內省。"
+    },
+    {
+      "id": "col-150",
+      "unit": "Unit 15：高階醫學、法學與心理分析",
+      "cefr": "C1",
+      "word": "dissonance",
+      "syllables": "dis·so·nance",
+      "phonetic": "/ˈdɪsənəns/",
+      "phoneticUk": "/ˈdɪs.ə.nəns/",
+      "pos": "n.",
+      "meaning": "認知失調；不和諧音",
+      "definitionEn": "A lack of agreement between two beliefs, actions, or musical notes.",
+      "collocations": [
+        "cognitive dissonance",
+        "musical dissonance"
+      ],
+      "synonyms": [
+        "conflict",
+        "disharmony"
+      ],
+      "etymology": "由 dis-（分開、不合）+ sonare（發聲）組成，心理學著名的「認知失調」即為 cognitive dissonance。",
+      "example": "Cognitive dissonance arises when our habits clash with our stated values.",
+      "exampleZh": "當我們的習慣與口頭主張的價值觀衝突時，就會產生認知失調。",
+      "antonyms": [
+        "harmony",
+        "consonance"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1525 @@
+{
+  "level": "mastery",
+  "title": "母語精通（C2・道地表達與外媒評論）",
+  "description": "精選 60 個母語人士與《經濟學人》等級高階詞彙（6 大單元），涵蓋細膩情緒、人物描寫、外媒評論、道地生活字與極致精準 C2 動詞。",
+  "words": [
+    {
+      "id": "mas-001",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C1",
+      "word": "charismatic",
+      "syllables": "char·is·mat·ic",
+      "phonetic": "/ˌkærɪzˈmætɪk/",
+      "phoneticUk": "/ˌkær.ɪzˈmæt.ɪk/",
+      "pos": "adj.",
+      "meaning": "極具個人魅力的",
+      "definitionEn": "Possessing a compelling natural charm that inspires loyalty and enthusiasm.",
+      "collocations": [
+        "charismatic leader",
+        "charismatic speaker"
+      ],
+      "synonyms": [
+        "magnetic",
+        "charming"
+      ],
+      "etymology": "源自希臘文 kharisma（天賜恩典），形容天生散發領袖風采與吸引力的人。",
+      "example": "The charismatic coach united players from every background.",
+      "exampleZh": "這位極具魅力的教練凝聚了來自不同背景的球員。",
+      "antonyms": [
+        "dull"
+      ]
+    },
+    {
+      "id": "mas-002",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "magnanimous",
+      "syllables": "mag·nan·i·mous",
+      "phonetic": "/mægˈnænəməs/",
+      "phoneticUk": "/mæɡˈnæn.ɪ.məs/",
+      "pos": "adj.",
+      "meaning": "寬宏大量的；氣度恢弘的",
+      "definitionEn": "Very generous and forgiving, especially toward a rival or defeated opponent.",
+      "collocations": [
+        "magnanimous gesture",
+        "magnanimous in victory"
+      ],
+      "synonyms": [
+        "generous",
+        "noble"
+      ],
+      "etymology": "由拉丁文 magnus（大）+ animus（心靈）合成，字面意思就是「胸襟寬大」！",
+      "example": "The champion was magnanimous in victory and praised her challenger.",
+      "exampleZh": "冠軍在獲勝後展現恢弘氣度，盛讚對手表現。",
+      "antonyms": [
+        "petty"
+      ]
+    },
+    {
+      "id": "mas-003",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "sagacious",
+      "syllables": "sa·ga·cious",
+      "phonetic": "/səˈgeʃəs/",
+      "phoneticUk": "/səˈɡeɪ.ʃəs/",
+      "pos": "adj.",
+      "meaning": "睿智的；深謀遠慮的",
+      "definitionEn": "Showing keen judgment, wisdom, and foresight.",
+      "collocations": [
+        "sagacious advice",
+        "sagacious mentor"
+      ],
+      "synonyms": [
+        "wise",
+        "judicious"
+      ],
+      "etymology": "源自拉丁文 sagax（嗅覺靈敏的／洞察秋毫的），與 sage（賢者）同源。",
+      "example": "Her sagacious mentorship guided the studio through uncertain years.",
+      "exampleZh": "她睿智的指導陪伴工作室度過了動盪的歲月。",
+      "antonyms": [
+        "foolish"
+      ]
+    },
+    {
+      "id": "mas-004",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "intrepid",
+      "syllables": "in·trep·id",
+      "phonetic": "/ɪnˈtrɛpɪd/",
+      "phoneticUk": "/ɪnˈtrep.ɪd/",
+      "pos": "adj.",
+      "meaning": "無畏的；勇往直前的",
+      "definitionEn": "Fearless and adventurous in the face of danger or the unknown.",
+      "collocations": [
+        "intrepid explorer",
+        "intrepid reporter"
+      ],
+      "synonyms": [
+        "fearless",
+        "bold"
+      ],
+      "etymology": "由否定字首 in- + 拉丁文 trepidus（發抖、驚慌，同 trepidation）組成，意為「臨危不懼」。",
+      "example": "Intrepid oceanographers mapped volcanic vents miles beneath the waves.",
+      "exampleZh": "無畏的海洋學家繪製了海面下數英里處的火山熱泉地圖。",
+      "antonyms": [
+        "timid"
+      ]
+    },
+    {
+      "id": "mas-005",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "fastidious",
+      "syllables": "fas·tid·i·ous",
+      "phonetic": "/fæˈstɪdɪəs/",
+      "phoneticUk": "/fæsˈtɪd.i.əs/",
+      "pos": "adj.",
+      "meaning": "一絲不苟的；極講究細節的",
+      "definitionEn": "Very attentive to accuracy, cleanliness, and fine detail.",
+      "collocations": [
+        "fastidious craftsmanship",
+        "fastidious editor"
+      ],
+      "synonyms": [
+        "meticulous",
+        "particular"
+      ],
+      "etymology": "形容對品質、細節與衛生有著極高標準的講究態度。",
+      "example": "Watchmakers are famous for their fastidious attention to tiny gears.",
+      "exampleZh": "製錶師以對微小齒輪一絲不苟的講究而聞名。",
+      "antonyms": [
+        "sloppy"
+      ]
+    },
+    {
+      "id": "mas-006",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "gregarious",
+      "syllables": "gre·gar·i·ous",
+      "phonetic": "/grɪˈgɛrɪəs/",
+      "phoneticUk": "/ɡrɪˈɡeə.ri.əs/",
+      "pos": "adj.",
+      "meaning": "合群愛交際的；外向熱情的",
+      "definitionEn": "Fond of company; naturally sociable and energized by being with others.",
+      "collocations": [
+        "gregarious host",
+        "gregarious nature"
+      ],
+      "synonyms": [
+        "sociable",
+        "outgoing"
+      ],
+      "etymology": "源自拉丁文 grex（羊群、群體），生動形容喜歡熱鬧群聚、天性健談的人！",
+      "example": "Our gregarious host made every newcomer feel instantly at home.",
+      "exampleZh": "我們熱情健談的主人讓每位新朋友立刻賓至如歸。",
+      "antonyms": [
+        "reclusive",
+        "shy"
+      ]
+    },
+    {
+      "id": "mas-007",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "laconic",
+      "syllables": "la·con·ic",
+      "phonetic": "/ləˈkɑnɪk/",
+      "phoneticUk": "/ləˈkɒn.ɪk/",
+      "pos": "adj.",
+      "meaning": "言簡意賅的；惜字如金的",
+      "definitionEn": "Using very few words, often in a dry, sharp, or witty way.",
+      "collocations": [
+        "laconic reply",
+        "laconic wit"
+      ],
+      "synonyms": [
+        "terse",
+        "concise"
+      ],
+      "etymology": "源自古希臘斯巴達所在的 Laconia 地區！傳說敵王威脅「如果我攻進城就夷為平地」，斯巴達人只回了一個字：「If（如果）」！",
+      "example": "His laconic reply of 'Done.' said everything we needed to hear.",
+      "exampleZh": "他惜字如金地只回了「搞定。」兩個字，卻已勝過千言萬語。",
+      "antonyms": [
+        "talkative",
+        "verbose"
+      ]
+    },
+    {
+      "id": "mas-008",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "affable",
+      "syllables": "af·fa·ble",
+      "phonetic": "/ˈæfəbəl/",
+      "phoneticUk": "/ˈæf.ə.bəl/",
+      "pos": "adj.",
+      "meaning": "和藹可親的；平易近人的",
+      "definitionEn": "Friendly, warm, and easy to talk to.",
+      "collocations": [
+        "affable manner",
+        "affable smile"
+      ],
+      "synonyms": [
+        "amiable",
+        "approachable"
+      ],
+      "etymology": "源自拉丁文 affabilis（容易攀談的），形容讓人毫無距離感、相處起來如沐春風。",
+      "example": "Despite his international fame, the pianist remained warm and affable.",
+      "exampleZh": "儘管享譽國際，這位鋼琴家依然親切隨和、平易近人。",
+      "antonyms": [
+        "aloof",
+        "hostile"
+      ]
+    },
+    {
+      "id": "mas-009",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C1",
+      "word": "resilient",
+      "syllables": "re·sil·ient",
+      "phonetic": "/rɪˈzɪljənt/",
+      "phoneticUk": "/rɪˈzɪl.jənt/",
+      "pos": "adj.",
+      "meaning": "有韌性的；能迅速振作的",
+      "definitionEn": "Able to bounce back quickly after hardship, failure, or shock.",
+      "collocations": [
+        "resilient community",
+        "resilient mindset"
+      ],
+      "synonyms": [
+        "tough",
+        "adaptable"
+      ],
+      "etymology": "源自拉丁文 re-（回彈）+ salire（跳躍），原指彈性極佳的材質，現讚美不屈不撓的心靈韌性。",
+      "example": "Coastal towns proved remarkably resilient in rebuilding after the typhoon.",
+      "exampleZh": "沿海小鎮在颱風過後的重建中展現了驚人的韌性。",
+      "antonyms": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mas-010",
+      "unit": "Unit 1：高階品格與人物描寫",
+      "cefr": "C2",
+      "word": "circumspect",
+      "syllables": "cir·cum·spect",
+      "phonetic": "/ˈsɝkəmˌspɛkt/",
+      "phoneticUk": "/ˈsɜː.kəm.spekt/",
+      "pos": "adj.",
+      "meaning": "審慎周全的；言行謹慎的",
+      "definitionEn": "Careful to consider all possible risks and consequences before acting or speaking.",
+      "collocations": [
+        "circumspect reply",
+        "remain circumspect"
+      ],
+      "synonyms": [
+        "cautious",
+        "prudent"
+      ],
+      "etymology": "由拉丁文 circum-（環繞四周）+ specere（觀看）組成，先環顧四周看清局勢才開口行動，即「審慎周全」！",
+      "example": "Diplomats remained circumspect when commenting on the ongoing negotiations.",
+      "exampleZh": "外交官在評論進行中的談判時始終保持言行審慎。",
+      "antonyms": [
+        "reckless",
+        "rash"
+      ]
+    },
+    {
+      "id": "mas-011",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C2",
+      "word": "euphoria",
+      "syllables": "eu·pho·ri·a",
+      "phonetic": "/juˈfɔrɪə/",
+      "phoneticUk": "/juːˈfɔː.ri.ə/",
+      "pos": "n.",
+      "meaning": "狂喜；極度亢奮愉悅",
+      "definitionEn": "An intense feeling of overwhelming happiness and excitement.",
+      "collocations": [
+        "pure euphoria",
+        "moment of euphoria"
+      ],
+      "synonyms": [
+        "elation",
+        "bliss"
+      ],
+      "etymology": "由希臘文 eu-（美好）+ pherein（承受）組成，形容衝過終點線或圓夢瞬間的極致喜悅。",
+      "example": "A wave of pure euphoria swept the stadium after the winning goal.",
+      "exampleZh": "致勝球進網後，一股純粹的狂喜浪潮席捲整座體育場。",
+      "antonyms": [
+        "despair",
+        "gloom"
+      ]
+    },
+    {
+      "id": "mas-012",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C2",
+      "word": "melancholy",
+      "syllables": "mel·an·chol·y",
+      "phonetic": "/ˈmɛlənˌkɑlɪ/",
+      "phoneticUk": "/ˈmel.əŋ.kɒl.i/",
+      "pos": "n.",
+      "meaning": "淡淡的憂鬱；惆悵",
+      "definitionEn": "A quiet, thoughtful sadness with a poetic or bittersweet tone.",
+      "collocations": [
+        "quiet melancholy",
+        "autumn melancholy"
+      ],
+      "synonyms": [
+        "wistfulness",
+        "sorrow"
+      ],
+      "etymology": "源自古希臘醫學的 melas（黑）+ kholē（膽汁），文學與音樂中常用來描寫帶詩意的惆悵。",
+      "example": "The cello solo carried a gentle melancholy that lingered in the hall.",
+      "exampleZh": "大提琴獨奏帶著淡淡的惆悵，在音樂廳裡久久迴盪。",
+      "antonyms": [
+        "joy"
+      ]
+    },
+    {
+      "id": "mas-013",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C1",
+      "word": "nostalgia",
+      "syllables": "nos·tal·gia",
+      "phonetic": "/nɑˈstældʒə/",
+      "phoneticUk": "/nɒsˈtæl.dʒə/",
+      "pos": "n.",
+      "meaning": "懷舊之情；鄉愁",
+      "definitionEn": "A warm, bittersweet longing for happy times or places in the past.",
+      "collocations": [
+        "wave of nostalgia",
+        "feel nostalgia for"
+      ],
+      "synonyms": [
+        "longing",
+        "reminiscence"
+      ],
+      "etymology": "由希臘文 nostos（返鄉）+ algos（痛楚）構成，原本是17世紀醫學名詞「思鄉病」，後化為溫柔的懷舊感！",
+      "example": "Hearing old video game tunes filled everyone with warm nostalgia.",
+      "exampleZh": "聽見老電玩配樂讓每個人心中湧起溫暖的懷舊之情。"
+    },
+    {
+      "id": "mas-014",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C2",
+      "word": "trepidation",
+      "syllables": "trep·i·da·tion",
+      "phonetic": "/ˌtrɛpəˈdeʃən/",
+      "phoneticUk": "/ˌtrep.ɪˈdeɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "忐忑不安；畏懼",
+      "definitionEn": "A nervous feeling of fear or anxiety about something about to happen.",
+      "collocations": [
+        "with trepidation",
+        "sense of trepidation"
+      ],
+      "synonyms": [
+        "apprehension",
+        "unease"
+      ],
+      "etymology": "源自拉丁文 trepidus（焦躁發抖），描寫踏上舞台或面臨重大未知前的忐忑心情。",
+      "example": "She stepped onto the national debate stage with quiet trepidation.",
+      "exampleZh": "她懷著幾分忐忑不安踏上了全國辯論賽的舞台。",
+      "antonyms": [
+        "confidence"
+      ]
+    },
+    {
+      "id": "mas-015",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C2",
+      "word": "equanimity",
+      "syllables": "e·qua·nim·i·ty",
+      "phonetic": "/ˌikwəˈnɪmətɪ/",
+      "phoneticUk": "/ˌek.wəˈnɪm.ə.ti/",
+      "pos": "n.",
+      "meaning": "泰然自若；內心平靜",
+      "definitionEn": "Mental calmness and balance, especially in the middle of stress or crisis.",
+      "collocations": [
+        "with equanimity",
+        "maintain equanimity"
+      ],
+      "synonyms": [
+        "composure",
+        "serenity"
+      ],
+      "etymology": "由拉丁文 aequus（平穩相等）+ animus（心靈）合成，讚美遇大事依然處變不驚的修養。",
+      "example": "He accepted both praise and harsh critique with calm equanimity.",
+      "exampleZh": "無論面對讚美或嚴厲批評，他始終保持泰然自若。",
+      "antonyms": [
+        "panic",
+        "agitation"
+      ]
+    },
+    {
+      "id": "mas-016",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C2",
+      "word": "catharsis",
+      "syllables": "ca·thar·sis",
+      "phonetic": "/kəˈθɑrsɪs/",
+      "phoneticUk": "/kəˈθɑː.sɪs/",
+      "pos": "n.",
+      "meaning": "情緒宣洩；心靈淨化",
+      "definitionEn": "The emotional release and relief felt after expressing deep feelings through art or honesty.",
+      "collocations": [
+        "emotional catharsis",
+        "sense of catharsis"
+      ],
+      "synonyms": [
+        "release",
+        "purging"
+      ],
+      "etymology": "亞里斯多德在《詩學》中以希臘文 katharsis（淨化）形容觀賞悲劇後大哭一場帶來的療癒釋放！",
+      "example": "Writing the honest letter brought her an unexpected sense of catharsis.",
+      "exampleZh": "寫下那封真誠的信帶給她意想不到的心靈釋放。"
+    },
+    {
+      "id": "mas-017",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C1",
+      "word": "apathy",
+      "syllables": "ap·a·thy",
+      "phonetic": "/ˈæpəθɪ/",
+      "phoneticUk": "/ˈæp.ə.θi/",
+      "pos": "n.",
+      "meaning": "冷漠；提不起勁",
+      "definitionEn": "A lack of interest, enthusiasm, or emotional concern.",
+      "collocations": [
+        "voter apathy",
+        "public apathy"
+      ],
+      "synonyms": [
+        "indifference"
+      ],
+      "etymology": "由希臘文否定字首 a- + pathos（感受，同 empathy 同理心）組成，指對周遭漠不關心的無感狀態。",
+      "example": "Local storytelling helped turn civic apathy into active participation.",
+      "exampleZh": "在地故事分享讓原本冷漠的公民轉為積極參與。",
+      "antonyms": [
+        "passion",
+        "enthusiasm"
+      ]
+    },
+    {
+      "id": "mas-018",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C2",
+      "word": "exuberance",
+      "syllables": "ex·u·ber·ance",
+      "phonetic": "/ɪgˈzubərəns/",
+      "phoneticUk": "/ɪɡˈzjuː.bər.əns/",
+      "pos": "n.",
+      "meaning": "洋溢的熱情；生氣勃勃",
+      "definitionEn": "Overflowing energy, joy, and cheerful enthusiasm.",
+      "collocations": [
+        "youthful exuberance",
+        "full of exuberance"
+      ],
+      "synonyms": [
+        "vitality",
+        "zest"
+      ],
+      "etymology": "源自拉丁文 exuberare（豐饒滿溢），描繪如春天般源源不絕的活力與熱情。",
+      "example": "The street brass band played with infectious exuberance.",
+      "exampleZh": "街頭銅管樂隊以極具感染力的洋溢熱情演奏著。",
+      "antonyms": [
+        "gloom",
+        "apathy"
+      ]
+    },
+    {
+      "id": "mas-019",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C1",
+      "word": "composure",
+      "syllables": "com·po·sure",
+      "phonetic": "/kəmˈpoʒɚ/",
+      "phoneticUk": "/kəmˈpəʊ.ʒər/",
+      "pos": "n.",
+      "meaning": "鎮定；沉著自持",
+      "definitionEn": "The state of staying calm and in control of your feelings under pressure.",
+      "collocations": [
+        "keep one's composure",
+        "lose composure"
+      ],
+      "synonyms": [
+        "poise",
+        "calmness"
+      ],
+      "etymology": "由 compose（把思緒整理妥當）衍生，面對突發狀況不慌不亂就說 keep your composure。",
+      "example": "Even when the projector failed, the presenter kept her composure.",
+      "exampleZh": "即使投影機突然故障，簡報者依然保持沉著鎮定。",
+      "antonyms": [
+        "panic"
+      ]
+    },
+    {
+      "id": "mas-020",
+      "unit": "Unit 2：細微情緒與心理描繪",
+      "cefr": "C2",
+      "word": "malaise",
+      "syllables": "ma·laise",
+      "phonetic": "/mæˈlez/",
+      "phoneticUk": "/mæˈleɪz/",
+      "pos": "n.",
+      "meaning": "說不出的低迷倦怠感",
+      "definitionEn": "A general feeling of unease, weariness, or stagnation without one obvious cause.",
+      "collocations": [
+        "economic malaise",
+        "general malaise"
+      ],
+      "synonyms": [
+        "unease",
+        "lethargy"
+      ],
+      "etymology": "借自法文 mal（不好）+ aise（舒適），精準形容社會景氣或個人身心隱隱的鬱悶低迷。",
+      "example": "Fresh creative hobbies helped lift him out of a winter malaise.",
+      "exampleZh": "培養新的創作嗜好幫助他走出冬日的低迷倦怠。",
+      "antonyms": [
+        "vitality"
+      ]
+    },
+    {
+      "id": "mas-021",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "bellwether",
+      "syllables": "bell·weth·er",
+      "phonetic": "/ˈbɛlˌwɛðɚ/",
+      "phoneticUk": "/ˈbelˌweð.ər/",
+      "pos": "n.",
+      "meaning": "風向球；先驅指標",
+      "definitionEn": "A leading indicator or trendsetter that predicts where a wider market or society is heading.",
+      "collocations": [
+        "economic bellwether",
+        "bellwether stock"
+      ],
+      "synonyms": [
+        "barometer",
+        "indicator"
+      ],
+      "etymology": "源自中世紀牧羊習俗：牧羊人會在領頭公羊（wether）脖子上掛鈴鐺（bell），羊群跟著鈴聲走，引申為「趨勢風向球」！",
+      "example": "Chip exports are widely watched as a bellwether for global tech demand.",
+      "exampleZh": "晶片出口廣受關注，被視為全球科技需求的風向球。"
+    },
+    {
+      "id": "mas-022",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "watershed",
+      "syllables": "wa·ter·shed",
+      "phonetic": "/ˈwɔtɚˌʃɛd/",
+      "phoneticUk": "/ˈwɔː.tə.ʃed/",
+      "pos": "n.",
+      "meaning": "歷史分水嶺；轉捩點",
+      "definitionEn": "A pivotal turning point that permanently marks a new era.",
+      "collocations": [
+        "watershed moment",
+        "watershed event"
+      ],
+      "synonyms": [
+        "turning point",
+        "milestone"
+      ],
+      "etymology": "原本是地理學的「分水嶺（決定河水流向兩側山谷的稜線）」，外媒最愛用 watershed moment 形容歷史轉捩點！",
+      "example": "The invention of mobile internet was a watershed moment for education.",
+      "exampleZh": "行動網路的問世是教育史上的關鍵分水嶺。"
+    },
+    {
+      "id": "mas-023",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "zeitgeist",
+      "syllables": "zeit·geist",
+      "phonetic": "/ˈzaɪtˌgaɪst/",
+      "phoneticUk": "/ˈtsaɪt.ɡaɪst/",
+      "pos": "n.",
+      "meaning": "時代精神；當代思潮",
+      "definitionEn": "The defining mood, cultural values, and intellectual spirit of a particular era.",
+      "collocations": [
+        "capture the zeitgeist",
+        "cultural zeitgeist"
+      ],
+      "synonyms": [
+        "spirit of the age"
+      ],
+      "etymology": "直接借自德文 Zeit（時間）+ Geist（精神），影評與專欄作家最愛讚美作品「精準捕捉時代精神」！",
+      "example": "That indie film effortlessly captured the creative zeitgeist of the decade.",
+      "exampleZh": "那部獨立電影毫不費力地捕捉了這十年的創作時代精神。"
+    },
+    {
+      "id": "mas-024",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "tailwind",
+      "syllables": "tail·wind",
+      "phonetic": "/ˈtelˌwɪnd/",
+      "phoneticUk": "/ˈteɪl.wɪnd/",
+      "pos": "n.",
+      "meaning": "順風；利多助推力",
+      "definitionEn": "A wind blowing from behind that speeds up a plane, or a favorable economic force.",
+      "collocations": [
+        "strong tailwind",
+        "economic tailwind"
+      ],
+      "synonyms": [
+        "boost",
+        "advantage"
+      ],
+      "etymology": "原本是航空術語「從機尾吹來的順風」，財經外媒用來比喻推動產業加速成長的順風利多！",
+      "example": "Falling solar costs provided a powerful tailwind for clean-tech startups.",
+      "exampleZh": "太陽能成本下降為潔淨科技新創帶來強大的順風助力。",
+      "antonyms": [
+        "headwind"
+      ]
+    },
+    {
+      "id": "mas-025",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "headwind",
+      "syllables": "head·wind",
+      "phonetic": "/ˈhɛdˌwɪnd/",
+      "phoneticUk": "/ˈhed.wɪnd/",
+      "pos": "n.",
+      "meaning": "逆風；阻力挑戰",
+      "definitionEn": "A wind blowing directly against forward motion, or an unfavorable market obstacle.",
+      "collocations": [
+        "face headwinds",
+        "economic headwind"
+      ],
+      "synonyms": [
+        "obstacle",
+        "resistance"
+      ],
+      "etymology": "相對於 tailwind（順風），財經新聞說 face strong headwinds 就是「面臨強大逆風挑戰」。",
+      "example": "Exporters navigated a strong currency headwind by diversifying regions.",
+      "exampleZh": "出口商透過分散市場區域度過了強勁的匯率逆風。",
+      "antonyms": [
+        "tailwind"
+      ]
+    },
+    {
+      "id": "mas-026",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C1",
+      "word": "gridlock",
+      "syllables": "grid·lock",
+      "phonetic": "/ˈgrɪdˌlɑk/",
+      "phoneticUk": "/ˈɡrɪd.lɒk/",
+      "pos": "n.",
+      "meaning": "交通癱瘓；政治僵局",
+      "definitionEn": "A complete standstill in city traffic or political decision-making.",
+      "collocations": [
+        "traffic gridlock",
+        "political gridlock"
+      ],
+      "synonyms": [
+        "deadlock",
+        "stalemate"
+      ],
+      "etymology": "1980年紐約交通局創造此詞，形容棋盤格街道（grid）四面車流卡死（lock），後亦指議會僵局。",
+      "example": "Smart traffic lights helped ease evening gridlock near the bridge.",
+      "exampleZh": "智慧號誌協助舒緩了橋樑周邊的傍晚交通打結。",
+      "antonyms": [
+        "flow",
+        "breakthrough"
+      ]
+    },
+    {
+      "id": "mas-027",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "upheaval",
+      "syllables": "up·heav·al",
+      "phonetic": "/ʌpˈhivəl/",
+      "phoneticUk": "/ʌpˈhiː.vəl/",
+      "pos": "n.",
+      "meaning": "劇變；大動盪",
+      "definitionEn": "A sudden, sweeping change that disrupts established systems or habits.",
+      "collocations": [
+        "social upheaval",
+        "industry upheaval"
+      ],
+      "synonyms": [
+        "disruption",
+        "turmoil"
+      ],
+      "etymology": "由 up（向上）+ heave（劇烈抬起）合成，原指地質板塊隆起，後指產業或社會的劇烈變革。",
+      "example": "Streaming platforms caused a lasting upheaval across traditional media.",
+      "exampleZh": "串流平台在傳統媒體界引發了深遠的產業劇變。",
+      "antonyms": [
+        "stability"
+      ]
+    },
+    {
+      "id": "mas-028",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "austerity",
+      "syllables": "aus·ter·i·ty",
+      "phonetic": "/ɔˈstɛrətɪ/",
+      "phoneticUk": "/ɔːˈster.ə.ti/",
+      "pos": "n.",
+      "meaning": "緊縮政策；簡樸節制",
+      "definitionEn": "Strict government spending cuts, or an intentionally simple, unadorned lifestyle.",
+      "collocations": [
+        "austerity measures",
+        "fiscal austerity"
+      ],
+      "synonyms": [
+        "restraint",
+        "frugality"
+      ],
+      "etymology": "源自希臘文 austēros（嚴峻、樸素），國際經濟新聞常用來指國家削減赤字的財政緊縮。",
+      "example": "Economists debated whether fiscal austerity slowed post-crisis recovery.",
+      "exampleZh": "經濟學家辯論財政緊縮政策是否拖慢了危機後的復甦。",
+      "antonyms": [
+        "extravagance"
+      ]
+    },
+    {
+      "id": "mas-029",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "hegemony",
+      "syllables": "he·gem·o·ny",
+      "phonetic": "/hɪˈdʒɛmənɪ/",
+      "phoneticUk": "/hɪˈɡem.ə.ni/",
+      "pos": "n.",
+      "meaning": "霸權；主導地位",
+      "definitionEn": "Dominant political, economic, or cultural leadership over others.",
+      "collocations": [
+        "cultural hegemony",
+        "market hegemony"
+      ],
+      "synonyms": [
+        "dominance",
+        "supremacy"
+      ],
+      "etymology": "源自希臘文 hēgemōn（領袖），國際關係與產業評論高頻字，形容壓倒性的主導權。",
+      "example": "Open-source platforms challenged the long-standing hegemony of closed software.",
+      "exampleZh": "開源平台挑戰了封閉軟體長期以來的主導地位。"
+    },
+    {
+      "id": "mas-030",
+      "unit": "Unit 3：外媒深度評論詞彙",
+      "cefr": "C2",
+      "word": "reckoning",
+      "syllables": "reck·on·ing",
+      "phonetic": "/ˈrɛkənɪŋ/",
+      "phoneticUk": "/ˈrek.ən.ɪŋ/",
+      "pos": "n.",
+      "meaning": "算總帳；重大考驗時刻",
+      "definitionEn": "A decisive moment when past actions or long-ignored problems must finally be faced.",
+      "collocations": [
+        "day of reckoning",
+        "moment of reckoning"
+      ],
+      "synonyms": [
+        "accountability"
+      ],
+      "etymology": "源自古英語 recenian（算帳、結算），外媒標題最愛用 a moment of reckoning 形容關鍵檢驗時刻。",
+      "example": "Rising temperatures forced a global reckoning over fossil-fuel habits.",
+      "exampleZh": "氣溫攀升迫使全球正視並清算過度依賴化石燃料的習慣。"
+    },
+    {
+      "id": "mas-031",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "savvy",
+      "syllables": "sav·vy",
+      "phonetic": "/ˈsævɪ/",
+      "phoneticUk": "/ˈsæv.i/",
+      "pos": "adj.",
+      "meaning": "精明內行的；懂門道的",
+      "definitionEn": "Shrewd, well-informed, and practically smart about a specific field.",
+      "collocations": [
+        "tech-savvy",
+        "media-savvy",
+        "financially savvy"
+      ],
+      "synonyms": [
+        "shrewd",
+        "street-smart"
+      ],
+      "etymology": "源自法文 savez-vous（你知道嗎？），美式口語稱讚一個人懂科技就是 tech-savvy！",
+      "example": "Tech-savvy grandparents now video-call their grandchildren every evening.",
+      "exampleZh": "懂科技的阿公阿嬤現在每天晚上都會和孫子視訊。",
+      "antonyms": [
+        "clueless"
+      ]
+    },
+    {
+      "id": "mas-032",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "knack",
+      "syllables": "knack",
+      "phonetic": "/næk/",
+      "phoneticUk": "/næk/",
+      "pos": "n.",
+      "meaning": "訣竅；天生巧勁",
+      "definitionEn": "A natural talent or clever skill for doing something easily.",
+      "collocations": [
+        "have a knack for",
+        "get the knack of"
+      ],
+      "synonyms": [
+        "flair",
+        "talent"
+      ],
+      "etymology": "注意字首 k 不發音！稱讚朋友「對某事很有一套」最道地的說法就是 have a knack for...。",
+      "example": "Leo has a wonderful knack for explaining tough math in simple stories.",
+      "exampleZh": "里歐很有一套，總能用簡單故事把難懂的數學講清楚。"
+    },
+    {
+      "id": "mas-033",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "gist",
+      "syllables": "gist",
+      "phonetic": "/dʒɪst/",
+      "phoneticUk": "/dʒɪst/",
+      "pos": "n.",
+      "meaning": "要旨；大意",
+      "definitionEn": "The central meaning or main point of a speech, article, or story.",
+      "collocations": [
+        "get the gist",
+        "general gist"
+      ],
+      "synonyms": [
+        "essence",
+        "core"
+      ],
+      "etymology": "源自古法語法律用語 ceste action gist（本案核心在於……），母語人士說 I got the gist 就是「我抓到重點大意了」。",
+      "example": "Even without knowing every word, you can still get the gist of the news.",
+      "exampleZh": "就算不是每個字都認識，你依然能抓到這則新聞的大意。",
+      "antonyms": [
+        "detail"
+      ]
+    },
+    {
+      "id": "mas-034",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "hunch",
+      "syllables": "hunch",
+      "phonetic": "/hʌntʃ/",
+      "phoneticUk": "/hʌntʃ/",
+      "pos": "n.",
+      "meaning": "直覺；預感",
+      "definitionEn": "A strong intuitive feeling about something without solid proof yet.",
+      "collocations": [
+        "have a hunch",
+        "follow a hunch"
+      ],
+      "synonyms": [
+        "intuition",
+        "gut feeling"
+      ],
+      "etymology": "偵探劇與日常對話超常用 I have a hunch...（我有種預感……）。",
+      "example": "I have a hunch that our team is going to win the quiz tonight.",
+      "exampleZh": "我有種預感，我們隊今晚會贏得這場問答比賽。",
+      "antonyms": [
+        "proof"
+      ]
+    },
+    {
+      "id": "mas-035",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "perk",
+      "syllables": "perk",
+      "phonetic": "/pɝk/",
+      "phoneticUk": "/pɜːk/",
+      "pos": "n.",
+      "meaning": "額外福利；甜頭好處",
+      "definitionEn": "An enjoyable extra benefit that comes with a job, membership, or lifestyle.",
+      "collocations": [
+        "job perk",
+        "nice perk",
+        "member perk"
+      ],
+      "synonyms": [
+        "benefit",
+        "bonus"
+      ],
+      "etymology": "是正式字 perquisite（額外津貼）的簡稱，職場聊公司免費零食或彈性工時都叫 perks。",
+      "example": "Flexible working hours are a favorite perk at this design studio.",
+      "exampleZh": "彈性工時是這家設計工作室最受歡迎的一項福利。",
+      "antonyms": [
+        "drawback"
+      ]
+    },
+    {
+      "id": "mas-036",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "glitch",
+      "syllables": "glitch",
+      "phonetic": "/glɪtʃ/",
+      "phoneticUk": "/ɡlɪtʃ/",
+      "pos": "n.",
+      "meaning": "小故障；系統小錯誤",
+      "definitionEn": "A sudden minor technical fault that briefly disrupts a device or plan.",
+      "collocations": [
+        "minor glitch",
+        "software glitch",
+        "technical glitch"
+      ],
+      "synonyms": [
+        "bug",
+        "hiccup"
+      ],
+      "etymology": "1960年代美國太空總署（NASA）太空人約翰・葛倫用來形容電路電壓突波，從此成為科技必備字！",
+      "example": "Engineers patched the small audio glitch within ten minutes.",
+      "exampleZh": "工程師在十分鐘內就修補好了這個音訊小故障。"
+    },
+    {
+      "id": "mas-037",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "quirk",
+      "syllables": "quirk",
+      "phonetic": "/kwɝk/",
+      "phoneticUk": "/kwɜːk/",
+      "pos": "n.",
+      "meaning": "可愛的小怪癖；獨特之處",
+      "definitionEn": "An unusual, often charming habit or unexpected trait.",
+      "collocations": [
+        "charming quirk",
+        "language quirk"
+      ],
+      "synonyms": [
+        "eccentricity",
+        "peculiarity"
+      ],
+      "etymology": "形容英語拼字的小奇特處（如 knight 的 k 不發音）或朋友可愛的個人小習慣，都超適合用 quirk！",
+      "example": "Silent letters are a famous quirk of English spelling history.",
+      "exampleZh": "不發音字母是英文拼字史上一個著名的奇特現象。"
+    },
+    {
+      "id": "mas-038",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C2",
+      "word": "banter",
+      "syllables": "ban·ter",
+      "phonetic": "/ˈbæntɚ/",
+      "phoneticUk": "/ˈbæn.tər/",
+      "pos": "n.",
+      "meaning": "輕鬆打趣；幽默鬥嘴",
+      "definitionEn": "Playful, friendly teasing and witty back-and-forth conversation.",
+      "collocations": [
+        "friendly banter",
+        "witty banter"
+      ],
+      "synonyms": [
+        "repartee",
+        "teasing"
+      ],
+      "etymology": "英美影集與日常交友高頻字，指好朋友之間善意、機智又好笑的拌嘴聊天。",
+      "example": "Lively banter around the dinner table made everyone laugh.",
+      "exampleZh": "餐桌上輕鬆機智的打趣拌嘴逗得大家哈哈大笑。"
+    },
+    {
+      "id": "mas-039",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "vibe",
+      "syllables": "vibe",
+      "phonetic": "/vaɪb/",
+      "phoneticUk": "/vaɪb/",
+      "pos": "n.",
+      "meaning": "氛圍；氣場感覺",
+      "definitionEn": "The distinct emotional atmosphere or mood felt in a place or around people.",
+      "collocations": [
+        "good vibe",
+        "cozy vibe",
+        "chill vibe"
+      ],
+      "synonyms": [
+        "atmosphere",
+        "mood"
+      ],
+      "etymology": "是 vibration（震動頻率）的縮寫，現代英語超道地形容一間咖啡館或音樂的獨特氛圍！",
+      "example": "Soft lighting and vinyl records give this bookstore a warm vibe.",
+      "exampleZh": "柔和燈光與黑膠唱片賦予這家書店溫暖迷人的氛圍。"
+    },
+    {
+      "id": "mas-040",
+      "unit": "Unit 4：道地生活高階口語詞",
+      "cefr": "C1",
+      "word": "nuanced",
+      "syllables": "nu·anced",
+      "phonetic": "/ˈnjuɑnst/",
+      "phoneticUk": "/ˈnjuː.ɑːnst/",
+      "pos": "adj.",
+      "meaning": "細膩有層次的",
+      "definitionEn": "Characterized by subtle shades of meaning, tone, or thoughtful balance.",
+      "collocations": [
+        "nuanced view",
+        "nuanced performance"
+      ],
+      "synonyms": [
+        "subtle",
+        "refined"
+      ],
+      "etymology": "由法文 nuance（雲彩的細微色調）演變，讚美評論深入不偏激、充滿細微層次。",
+      "example": "The journalist offered a thoughtful and nuanced portrait of city life.",
+      "exampleZh": "這位記者對都市生活呈現了深思熟慮且細膩有層次的描寫。",
+      "antonyms": [
+        "simplistic"
+      ]
+    },
+    {
+      "id": "mas-041",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C2",
+      "word": "cogent",
+      "syllables": "co·gent",
+      "phonetic": "/ˈkodʒənt/",
+      "phoneticUk": "/ˈkəʊ.dʒənt/",
+      "pos": "adj.",
+      "meaning": "切中要害的；極具說服力的",
+      "definitionEn": "Clear, logical, and overwhelmingly convincing.",
+      "collocations": [
+        "cogent argument",
+        "cogent reasoning"
+      ],
+      "synonyms": [
+        "compelling",
+        "persuasive"
+      ],
+      "etymology": "源自拉丁文 cogere（推動、迫使信服），評論文章誇獎某篇論述無懈可擊的最高級形容詞。",
+      "example": "She delivered a cogent case for investing in neighborhood libraries.",
+      "exampleZh": "她針對投資社區圖書館提出了一番極具說服力的論述。",
+      "antonyms": [
+        "unconvincing"
+      ]
+    },
+    {
+      "id": "mas-042",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C2",
+      "word": "incisive",
+      "syllables": "in·ci·sive",
+      "phonetic": "/ɪnˈsaɪsɪv/",
+      "phoneticUk": "/ɪnˈsaɪ.sɪv/",
+      "pos": "adj.",
+      "meaning": "一針見血的；敏銳犀利的",
+      "definitionEn": "Intelligently sharp, analytical, and cutting straight to the heart of a matter.",
+      "collocations": [
+        "incisive analysis",
+        "incisive question"
+      ],
+      "synonyms": [
+        "penetrating",
+        "sharp"
+      ],
+      "etymology": "字根 cis- 意為「切割」（同 scissors 剪刀），形容提問或剖析如手術刀般精準犀利！",
+      "example": "One incisive question from the audience reshaped the whole panel.",
+      "exampleZh": "觀眾席一個一針見血的提問徹底改變了整場座談的走向。",
+      "antonyms": [
+        "vague"
+      ]
+    },
+    {
+      "id": "mas-043",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C2",
+      "word": "hyperbole",
+      "syllables": "hy·per·bo·le",
+      "phonetic": "/haɪˈpɝbəlɪ/",
+      "phoneticUk": "/haɪˈpɜː.bəl.i/",
+      "pos": "n.",
+      "meaning": "誇飾法；言過其實",
+      "definitionEn": "Deliberate, obvious exaggeration used for humor or dramatic emphasis.",
+      "collocations": [
+        "rhetorical hyperbole",
+        "without hyperbole"
+      ],
+      "synonyms": [
+        "exaggeration"
+      ],
+      "etymology": "由希臘文 hyper-（超過）+ ballein（投擲）組成，例如說「我餓到能吃下一頭牛」就是 hyperbole！",
+      "example": "Saying you waited a million years for the bus is classic hyperbole.",
+      "exampleZh": "說你等公車等了一百萬年就是經典的誇飾法。",
+      "antonyms": [
+        "understatement"
+      ]
+    },
+    {
+      "id": "mas-044",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C1",
+      "word": "understatement",
+      "syllables": "un·der·state·ment",
+      "phonetic": "/ˌʌndɚˈstetmənt/",
+      "phoneticUk": "/ˌʌn.dəˈsteɪt.mənt/",
+      "pos": "n.",
+      "meaning": "輕描淡寫；保守說法",
+      "definitionEn": "A statement that intentionally describes something as much smaller or less intense than it really is.",
+      "collocations": [
+        "master of understatement",
+        "an understatement"
+      ],
+      "synonyms": [
+        "downplaying"
+      ],
+      "etymology": "英式幽默的靈魂修辭！例如考滿分卻笑說「考得還算過得去」，就是經典 understatement。",
+      "example": "Calling a typhoon a slight breeze would be a massive understatement.",
+      "exampleZh": "把颱風稱為微風簡直是極度輕描淡寫的說法。",
+      "antonyms": [
+        "hyperbole",
+        "exaggeration"
+      ]
+    },
+    {
+      "id": "mas-045",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C1",
+      "word": "irony",
+      "syllables": "i·ro·ny",
+      "phonetic": "/ˈaɪrənɪ/",
+      "phoneticUk": "/ˈaɪ.rə.ni/",
+      "pos": "n.",
+      "meaning": "諷刺；事與願違的巧合",
+      "definitionEn": "A striking contrast between what is expected and what actually happens.",
+      "collocations": [
+        "sense of irony",
+        "dramatic irony"
+      ],
+      "synonyms": [
+        "paradox",
+        "twist"
+      ],
+      "etymology": "源自希臘文 eirōneia（佯裝不知），文學中指命運弄人或話中有話的反差趣味。",
+      "example": "With gentle irony, the fire station installed a brand-new sprinkler alarm.",
+      "exampleZh": "略帶諷刺巧合的是，消防局剛裝了全新灑水警報器。"
+    },
+    {
+      "id": "mas-046",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C2",
+      "word": "allegory",
+      "syllables": "al·le·go·ry",
+      "phonetic": "/ˈæləˌgɔrɪ/",
+      "phoneticUk": "/ˈæl.ə.ɡər.i/",
+      "pos": "n.",
+      "meaning": "寓言；象徵故事",
+      "definitionEn": "A story, poem, or painting whose characters symbolize deeper moral or political truths.",
+      "collocations": [
+        "modern allegory",
+        "moral allegory"
+      ],
+      "synonyms": [
+        "fable",
+        "parable"
+      ],
+      "etymology": "由希臘文 allos（另一個）+ agoreuein（公開演說）組成，即「藉表面故事講述另一層深意」。",
+      "example": "George Orwell's famous novel works as a timeless political allegory.",
+      "exampleZh": "喬治・歐威爾的著名小說是一部歷久彌新的政治寓言。"
+    },
+    {
+      "id": "mas-047",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C2",
+      "word": "aphorism",
+      "syllables": "aph·o·rism",
+      "phonetic": "/ˈæfəˌrɪzəm/",
+      "phoneticUk": "/ˈæf.ə.rɪ.zəm/",
+      "pos": "n.",
+      "meaning": "格言；警句",
+      "definitionEn": "A short, memorable sentence expressing a clever general truth or wisdom.",
+      "collocations": [
+        "wise aphorism",
+        "classic aphorism"
+      ],
+      "synonyms": [
+        "maxim",
+        "proverb"
+      ],
+      "etymology": "源自希臘文 aphorizein（精準劃界定義），指像「少即是多（Less is more）」般凝練的智慧警句。",
+      "example": "The designer kept the aphorism 'simplicity is clarity' above her desk.",
+      "exampleZh": "設計師把「簡潔即清晰」這句格言貼在書桌上方。"
+    },
+    {
+      "id": "mas-048",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C2",
+      "word": "trenchant",
+      "syllables": "trench·ant",
+      "phonetic": "/ˈtrɛntʃənt/",
+      "phoneticUk": "/ˈtren.tʃənt/",
+      "pos": "adj.",
+      "meaning": "尖銳精闢的；切中時弊的",
+      "definitionEn": "Forceful, sharp, and remarkably clear in criticism or commentary.",
+      "collocations": [
+        "trenchant critique",
+        "trenchant humor"
+      ],
+      "synonyms": [
+        "incisive",
+        "cutting"
+      ],
+      "etymology": "源自古法語 trenchier（鋒利切割），形容評論句句切中要害、毫不拖泥帶水。",
+      "example": "The columnist wrote a trenchant critique of hidden subscription fees.",
+      "exampleZh": "專欄作家對隱藏訂閱費寫了一篇精闢犀利的評論。",
+      "antonyms": [
+        "bland"
+      ]
+    },
+    {
+      "id": "mas-049",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C1",
+      "word": "eloquence",
+      "syllables": "el·o·quence",
+      "phonetic": "/ˈɛləkwəns/",
+      "phoneticUk": "/ˈel.ə.kwəns/",
+      "pos": "n.",
+      "meaning": "口才；雄辯感染力",
+      "definitionEn": "The art of speaking or writing fluently, gracefully, and persuasively.",
+      "collocations": [
+        "speak with eloquence",
+        "quiet eloquence"
+      ],
+      "synonyms": [
+        "fluency",
+        "articulateness"
+      ],
+      "etymology": "是 eloquent 的名詞形態，讚美演說家或作家打動人心的語言魅力。",
+      "example": "Her quiet eloquence moved the entire graduation hall to applause.",
+      "exampleZh": "她沉靜而動人的口才讓整個畢業禮堂響起熱烈掌聲。"
+    },
+    {
+      "id": "mas-050",
+      "unit": "Unit 5：說服修辭與思想鋒芒",
+      "cefr": "C2",
+      "word": "candidly",
+      "syllables": "can·did·ly",
+      "phonetic": "/ˈkændɪdlɪ/",
+      "phoneticUk": "/ˈkæn.dɪd.li/",
+      "pos": "adv.",
+      "meaning": "坦率地；開誠布公地",
+      "definitionEn": "In an honest, direct, and unguarded way.",
+      "collocations": [
+        "speak candidly",
+        "admit candidly"
+      ],
+      "synonyms": [
+        "frankly",
+        "honestly"
+      ],
+      "etymology": "由 candid（純白坦誠）+ -ly 構成，比 honestly 更具成熟穩重的書面與訪談質感。",
+      "example": "The founder spoke candidly about early mistakes that shaped the team.",
+      "exampleZh": "創辦人坦率談及早期塑造團隊文化的幾個失誤。",
+      "antonyms": [
+        "evasively"
+      ]
+    },
+    {
+      "id": "mas-051",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "galvanize",
+      "syllables": "gal·va·nize",
+      "phonetic": "/ˈgælvəˌnaɪz/",
+      "phoneticUk": "/ˈɡæl.və.naɪz/",
+      "pos": "v.",
+      "meaning": "激勵振奮；促使立刻行動",
+      "definitionEn": "To shock or excite people into taking sudden, energetic action.",
+      "collocations": [
+        "galvanize support",
+        "galvanize a community"
+      ],
+      "synonyms": [
+        "energize",
+        "inspire"
+      ],
+      "etymology": "源自發現生物電流的義大利科學家 Luigi Galvani，比喻像通上電流般讓大家瞬間振奮行動！",
+      "example": "The youth climate rally helped galvanize volunteers across twelve cities.",
+      "exampleZh": "青年氣候集會激勵了十二座城市的志工挺身行動。",
+      "antonyms": [
+        "demoralize"
+      ]
+    },
+    {
+      "id": "mas-052",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "obfuscate",
+      "syllables": "ob·fus·cate",
+      "phonetic": "/ˈɑbfʌsˌket/",
+      "phoneticUk": "/ˈɒb.fʌs.keɪt/",
+      "pos": "v.",
+      "meaning": "刻意模糊；使晦澀難懂",
+      "definitionEn": "To deliberately make an issue or document unclear and hard to understand.",
+      "collocations": [
+        "obfuscate the truth",
+        "obfuscate details"
+      ],
+      "synonyms": [
+        "obscure",
+        "muddy"
+      ],
+      "etymology": "源自拉丁文 ob- + fuscus（暗沉模糊），常用於批評晦澀條款故意讓人看不懂。",
+      "example": "Clear contracts inform readers rather than try to obfuscate key fees.",
+      "exampleZh": "清楚的合約應該讓讀者明白，而不是刻意模糊重要費用。",
+      "antonyms": [
+        "clarify",
+        "elucidate"
+      ]
+    },
+    {
+      "id": "mas-053",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "ameliorate",
+      "syllables": "a·me·lio·rate",
+      "phonetic": "/əˈmiljəˌret/",
+      "phoneticUk": "/əˈmiː.li.ə.reɪt/",
+      "pos": "v.",
+      "meaning": "改善；緩和（不良現況）",
+      "definitionEn": "To make an unsatisfactory or painful condition noticeably better.",
+      "collocations": [
+        "ameliorate poverty",
+        "ameliorate conditions"
+      ],
+      "synonyms": [
+        "improve",
+        "ease"
+      ],
+      "etymology": "源自拉丁文 melior（更好的），比 improve 更精準，專指改善原本困苦或棘手的處境。",
+      "example": "Shaded walkways help ameliorate extreme summer heat in dense districts.",
+      "exampleZh": "林蔭步道有助於緩和人口稠密區的酷暑高溫。",
+      "antonyms": [
+        "exacerbate",
+        "worsen"
+      ]
+    },
+    {
+      "id": "mas-054",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "precipitate",
+      "syllables": "pre·cip·i·tate",
+      "phonetic": "/prɪˈsɪpəˌtet/",
+      "phoneticUk": "/prɪˈsɪp.ɪ.teɪt/",
+      "pos": "v.",
+      "meaning": "突然引發；加速促成",
+      "definitionEn": "To cause an unexpected or dramatic event to happen suddenly sooner than expected.",
+      "collocations": [
+        "precipitate a crisis",
+        "precipitate change"
+      ],
+      "synonyms": [
+        "trigger",
+        "spark"
+      ],
+      "etymology": "源自拉丁文 praeceps（一頭栽下、急墜），動詞意為「驟然觸發一連串劇變」。",
+      "example": "A single port closure can precipitate worldwide shipping delays.",
+      "exampleZh": "單一港口關閉就可能突然引發全球航運延誤。",
+      "antonyms": [
+        "prevent"
+      ]
+    },
+    {
+      "id": "mas-055",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "circumvent",
+      "syllables": "cir·cum·vent",
+      "phonetic": "/ˌsɝkəmˈvɛnt/",
+      "phoneticUk": "/ˌsɜː.kəmˈvent/",
+      "pos": "v.",
+      "meaning": "巧妙避開；規避",
+      "definitionEn": "To find a clever way around an obstacle, rule, or restriction.",
+      "collocations": [
+        "circumvent a rule",
+        "circumvent obstacles"
+      ],
+      "synonyms": [
+        "bypass",
+        "evade"
+      ],
+      "etymology": "由拉丁文 circum-（繞圈）+ venire（走）組成，字面就是「繞一大圈避開障礙」。",
+      "example": "Engineers redesigned the circuit to circumvent signal interference.",
+      "exampleZh": "工程師重新設計電路以巧妙避開訊號干擾。",
+      "antonyms": [
+        "confront"
+      ]
+    },
+    {
+      "id": "mas-056",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "epitomize",
+      "syllables": "e·pit·o·mize",
+      "phonetic": "/ɪˈpɪtəˌmaɪz/",
+      "phoneticUk": "/ɪˈpɪt.ə.maɪz/",
+      "pos": "v.",
+      "meaning": "完美體現；成為……典範",
+      "definitionEn": "To serve as the purest, most vivid example of a quality or era.",
+      "collocations": [
+        "epitomize elegance",
+        "epitomize teamwork"
+      ],
+      "synonyms": [
+        "embody",
+        "exemplify"
+      ],
+      "etymology": "源自希臘文 epitomē（精要縮影），形容某人或某作品將一種精神發揮到極致。",
+      "example": "Night-market hospitality seems to epitomize Taiwanese warmth.",
+      "exampleZh": "夜市攤商的熱情款待完美體現了台灣人的溫暖人情味。"
+    },
+    {
+      "id": "mas-057",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C1",
+      "word": "transcend",
+      "syllables": "tran·scend",
+      "phonetic": "/trænˈsɛnd/",
+      "phoneticUk": "/trænˈsend/",
+      "pos": "v.",
+      "meaning": "超越；跨越界限",
+      "definitionEn": "To rise above or go beyond ordinary limits, borders, or generations.",
+      "collocations": [
+        "transcend borders",
+        "transcend time"
+      ],
+      "synonyms": [
+        "surpass",
+        "exceed"
+      ],
+      "etymology": "由拉丁文 trans-（跨越）+ scandere（攀登）構成，形容藝術、音樂或善良跨越國界與時代。",
+      "example": "Great melodies transcend language barriers and unite listeners everywhere.",
+      "exampleZh": "動人的旋律能超越語言隔閡，連結世界各地的聽眾。"
+    },
+    {
+      "id": "mas-058",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "perpetuate",
+      "syllables": "per·pet·u·ate",
+      "phonetic": "/pɚˈpɛtʃuˌet/",
+      "phoneticUk": "/pəˈpetʃ.u.eɪt/",
+      "pos": "v.",
+      "meaning": "使延續；助長（常指迷思）",
+      "definitionEn": "To cause a situation, belief, or stereotype to continue indefinitely.",
+      "collocations": [
+        "perpetuate a myth",
+        "perpetuate inequality"
+      ],
+      "synonyms": [
+        "prolong",
+        "sustain"
+      ],
+      "etymology": "源自拉丁文 perpetuus（永恆不斷的），常搭配負面名詞如 perpetuate a stereotype（助長刻板印象）。",
+      "example": "Fact-checking helps stop viral headlines from trying to perpetuate myths.",
+      "exampleZh": "事實查核能阻止爆紅標題持續延續錯誤迷思。",
+      "antonyms": [
+        "end",
+        "halt"
+      ]
+    },
+    {
+      "id": "mas-059",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C2",
+      "word": "vindicate",
+      "syllables": "vin·di·cate",
+      "phonetic": "/ˈvɪndəˌket/",
+      "phoneticUk": "/ˈvɪn.dɪ.keɪt/",
+      "pos": "v.",
+      "meaning": "證明無辜；證實正確",
+      "definitionEn": "To clear someone of blame, or prove that a bold decision was right all along.",
+      "collocations": [
+        "vindicate a claim",
+        "feel vindicated"
+      ],
+      "synonyms": [
+        "justify",
+        "exonerate"
+      ],
+      "etymology": "源自拉丁文 vindicare（伸張正義），形容歷經質疑後，最終由事實還以清白或證明眼光精準！",
+      "example": "Years of clean safety records helped vindicate the engineer's design.",
+      "exampleZh": "多年的零事故安全紀錄證實了這位工程師當年的設計眼光正確。",
+      "antonyms": [
+        "condemn"
+      ]
+    },
+    {
+      "id": "mas-060",
+      "unit": "Unit 6：極致精準 C2 動詞",
+      "cefr": "C1",
+      "word": "unravel",
+      "syllables": "un·rav·el",
+      "phonetic": "/ʌnˈrævəl/",
+      "phoneticUk": "/ʌnˈræv.əl/",
+      "pos": "v.",
+      "meaning": "解開（謎團）；瓦解",
+      "definitionEn": "To solve a tangled mystery step by step, or to come undone.",
+      "collocations": [
+        "unravel a mystery",
+        "begin to unravel"
+      ],
+      "synonyms": [
+        "solve",
+        "untangle"
+      ],
+      "etymology": "原指把打結的毛線慢慢抽絲剝繭解開，寫作與報導最常用 unravel a mystery（解開謎團）。",
+      "example": "DNA clues helped historians unravel the century-old shipping mystery.",
+      "exampleZh": "DNA 線索幫助歷史學家解開了這樁百年航運謎團。",
+      "antonyms": [
+        "tangle"
+      ]
+    }
+  ]
+}

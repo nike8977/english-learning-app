@@ -1,0 +1,1405 @@
+{
+  "level": "travel",
+  "title": "旅遊生活英文",
+  "description": "精選 60 個出國自由行與海外生活必備高頻詞彙（6 大情境單元），涵蓋機場通關、飯店、點餐、交通、購物退稅與緊急應變。",
+  "words": [
+    {
+      "id": "trv-001",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B1",
+      "word": "boarding",
+      "syllables": "board·ing",
+      "phonetic": "/ˈbɔrdɪŋ/",
+      "phoneticUk": "/ˈbɔː.dɪŋ/",
+      "pos": "n.",
+      "meaning": "登機；上船",
+      "definitionEn": "The act of getting onto an airplane, ship, or train to begin a journey.",
+      "collocations": [
+        "boarding pass",
+        "boarding gate",
+        "priority boarding"
+      ],
+      "synonyms": [
+        "embarkation"
+      ],
+      "etymology": "源自 board（木板／船舷），登機證英文即為 boarding pass。",
+      "example": "Please have your passport and boarding pass ready at the gate.",
+      "exampleZh": "請在登機門準備好您的護照與登機證。"
+    },
+    {
+      "id": "trv-002",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B1",
+      "word": "terminal",
+      "syllables": "ter·mi·nal",
+      "phonetic": "/ˈtɝmənəl/",
+      "phoneticUk": "/ˈtɜː.mɪ.nəl/",
+      "pos": "n.",
+      "meaning": "航廈；總站",
+      "definitionEn": "A large building at an airport where passengers arrive and depart.",
+      "collocations": [
+        "airport terminal",
+        "international terminal",
+        "terminal building"
+      ],
+      "synonyms": [
+        "concourse"
+      ],
+      "etymology": "源自拉丁文 terminus（終點、界線），機場第一／第二航廈即為 Terminal 1 / 2。",
+      "example": "Our flight to Tokyo departs from Terminal Two.",
+      "exampleZh": "我們飛往東京的班機從第二航廈起飛。"
+    },
+    {
+      "id": "trv-003",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B2",
+      "word": "layover",
+      "syllables": "lay·o·ver",
+      "phonetic": "/ˈleˌovɚ/",
+      "phoneticUk": "/ˈleɪ.əʊ.vər/",
+      "pos": "n.",
+      "meaning": "轉機停留時間",
+      "definitionEn": "A short stay between connecting flights during a long journey.",
+      "collocations": [
+        "short layover",
+        "overnight layover",
+        "two-hour layover"
+      ],
+      "synonyms": [
+        "stopover"
+      ],
+      "etymology": "由 lay（停留）+ over（跨越）組成，長程航班中途轉機等待時間稱為 layover。",
+      "example": "We have a three-hour layover in Singapore before flying to London.",
+      "exampleZh": "我們飛往倫敦前會在新加坡轉機停留三小時。"
+    },
+    {
+      "id": "trv-004",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B1",
+      "word": "baggage",
+      "syllables": "bag·gage",
+      "phonetic": "/ˈbægɪdʒ/",
+      "phoneticUk": "/ˈbæɡ.ɪdʒ/",
+      "pos": "n.",
+      "meaning": "行李（機場常用）",
+      "definitionEn": "Suitcases and bags packed by travelers, especially at airports.",
+      "collocations": [
+        "baggage claim",
+        "checked baggage",
+        "carry-on baggage"
+      ],
+      "synonyms": [
+        "luggage"
+      ],
+      "etymology": "機場領取托運行李的轉盤區一律標示為 Baggage Claim。",
+      "example": "Follow the signs to baggage claim after passing immigration.",
+      "exampleZh": "通過證照查驗後，沿著指標前往行李提領區。"
+    },
+    {
+      "id": "trv-005",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "A2",
+      "word": "passport",
+      "syllables": "pass·port",
+      "phonetic": "/ˈpæsˌpɔrt/",
+      "phoneticUk": "/ˈpɑːs.pɔːt/",
+      "pos": "n.",
+      "meaning": "護照",
+      "definitionEn": "An official government booklet proving your identity when traveling abroad.",
+      "collocations": [
+        "valid passport",
+        "passport control",
+        "renew a passport"
+      ],
+      "synonyms": [
+        "travel document"
+      ],
+      "etymology": "源自法文 passer（通過）+ port（港口），原本是允許船隻與旅客「通行港口」的官方文件！",
+      "example": "Check that your passport is valid for at least six months.",
+      "exampleZh": "出國前請確認您的護照效期至少還有六個月。"
+    },
+    {
+      "id": "trv-006",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B1",
+      "word": "visa",
+      "syllables": "vi·sa",
+      "phonetic": "/ˈvizə/",
+      "phoneticUk": "/ˈviː.zə/",
+      "pos": "n.",
+      "meaning": "簽證",
+      "definitionEn": "An official stamp or permit allowing you to enter or stay in a foreign country.",
+      "collocations": [
+        "tourist visa",
+        "student visa",
+        "visa-free"
+      ],
+      "synonyms": [
+        "entry permit"
+      ],
+      "etymology": "源自拉丁文 charta visa（已經檢視過的文件），指外國政府核准入境的許可。",
+      "example": "Check whether you need a tourist visa before booking flights.",
+      "exampleZh": "訂機票前先確認目的地是否需要觀光簽證。"
+    },
+    {
+      "id": "trv-007",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B2",
+      "word": "turbulence",
+      "syllables": "tur·bu·lence",
+      "phonetic": "/ˈtɝbjələns/",
+      "phoneticUk": "/ˈtɜː.bjə.ləns/",
+      "pos": "n.",
+      "meaning": "亂流；顛簸氣流",
+      "definitionEn": "Sudden rough air currents that cause an airplane to shake.",
+      "collocations": [
+        "mild turbulence",
+        "air turbulence",
+        "hit turbulence"
+      ],
+      "synonyms": [
+        "rough air"
+      ],
+      "etymology": "源自拉丁文 turba（騷動、混亂），機長廣播遇亂流繫安全帶必聽單字。",
+      "example": "Fasten your seatbelt whenever the plane encounters light turbulence.",
+      "exampleZh": "飛機遇到輕微亂流時請務必繫好安全帶。",
+      "antonyms": [
+        "calm"
+      ]
+    },
+    {
+      "id": "trv-008",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B1",
+      "word": "aisle",
+      "syllables": "aisle",
+      "phonetic": "/aɪl/",
+      "phoneticUk": "/aɪl/",
+      "pos": "n.",
+      "meaning": "走道（機艙／商店）",
+      "definitionEn": "A narrow walkway between rows of seats on a plane or shelves in a store.",
+      "collocations": [
+        "aisle seat",
+        "window or aisle",
+        "walk down the aisle"
+      ],
+      "synonyms": [
+        "passage",
+        "walkway"
+      ],
+      "etymology": "源自拉丁文 ala（側翼），注意 s 完全不發音，選機位時常問 Window or aisle seat?（靠窗還是靠走道？）。",
+      "example": "I prefer an aisle seat on long international flights.",
+      "exampleZh": "搭長途國際航班時我偏好選靠走道的座位。"
+    },
+    {
+      "id": "trv-009",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B1",
+      "word": "lounge",
+      "syllables": "lounge",
+      "phonetic": "/laʊndʒ/",
+      "phoneticUk": "/laʊndʒ/",
+      "pos": "n.",
+      "meaning": "貴賓室；休息室",
+      "definitionEn": "A comfortable seating area in an airport or hotel for relaxing.",
+      "collocations": [
+        "airport lounge",
+        "VIP lounge",
+        "departure lounge"
+      ],
+      "synonyms": [
+        "waiting room"
+      ],
+      "etymology": "原意為悠閒斜躺休息，機場提供餐飲與沙發的候機貴賓室即稱 lounge。",
+      "example": "Travelers enjoyed warm coffee inside the quiet airport lounge.",
+      "exampleZh": "旅客們在安靜的機場貴賓室裡享用熱咖啡。"
+    },
+    {
+      "id": "trv-010",
+      "unit": "Unit 1：機場報到與登機通關",
+      "cefr": "B2",
+      "word": "declaration",
+      "syllables": "dec·la·ra·tion",
+      "phonetic": "/ˌdɛkləˈreʃən/",
+      "phoneticUk": "/ˌdek.ləˈreɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "海關申報單；聲明",
+      "definitionEn": "An official form listing items you are bringing into a country.",
+      "collocations": [
+        "customs declaration",
+        "declaration form"
+      ],
+      "synonyms": [
+        "statement"
+      ],
+      "etymology": "由 declare（明確宣告）演變而來，入境檢疫與海關申報表即為 customs declaration。",
+      "example": "Fill out the customs declaration form before landing.",
+      "exampleZh": "降落前請先填妥海關申報單。"
+    },
+    {
+      "id": "trv-011",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B1",
+      "word": "checkout",
+      "syllables": "check·out",
+      "phonetic": "/ˈtʃɛkˌaʊt/",
+      "phoneticUk": "/ˈtʃek.aʊt/",
+      "pos": "n.",
+      "meaning": "退房；結帳處",
+      "definitionEn": "The time or process of leaving a hotel and paying your bill.",
+      "collocations": [
+        "late checkout",
+        "express checkout",
+        "checkout time"
+      ],
+      "synonyms": [
+        "departure"
+      ],
+      "etymology": "飯店最常問的 Can I request a late checkout? 意為「我可以申請延遲退房嗎？」。",
+      "example": "Standard hotel checkout is at eleven o'clock in the morning.",
+      "exampleZh": "飯店標準退房時間是上午十一點。",
+      "antonyms": [
+        "check-in"
+      ]
+    },
+    {
+      "id": "trv-012",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B2",
+      "word": "suite",
+      "syllables": "suite",
+      "phonetic": "/swit/",
+      "phoneticUk": "/swiːt/",
+      "pos": "n.",
+      "meaning": "套房",
+      "definitionEn": "A set of connected luxury rooms in a hotel, often with a living area.",
+      "collocations": [
+        "hotel suite",
+        "family suite",
+        "ocean-view suite"
+      ],
+      "synonyms": [
+        "luxury room"
+      ],
+      "etymology": "借自法文 suite（一整套相連之物），注意發音跟 sweet（甜的）完全相同，別念成 suit！",
+      "example": "They upgraded our booking to a corner suite with a harbor view.",
+      "exampleZh": "飯店將我們的訂房免費升等為海景轉角套房。"
+    },
+    {
+      "id": "trv-013",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B1",
+      "word": "balcony",
+      "syllables": "bal·co·ny",
+      "phonetic": "/ˈbælkənɪ/",
+      "phoneticUk": "/ˈbæl.kə.ni/",
+      "pos": "n.",
+      "meaning": "陽台",
+      "definitionEn": "An outdoor platform with a railing attached to an upper floor of a building.",
+      "collocations": [
+        "private balcony",
+        "hotel balcony",
+        "step onto the balcony"
+      ],
+      "synonyms": [
+        "terrace"
+      ],
+      "etymology": "源自義大利文 balcone（窗台露台），訂海景房時常會確認是否有 private balcony。",
+      "example": "We sipped morning tea on the sunny balcony overlooking the bay.",
+      "exampleZh": "我們在俯瞰海灣的陽光陽台上喝早茶。"
+    },
+    {
+      "id": "trv-014",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B2",
+      "word": "deposit",
+      "syllables": "de·pos·it",
+      "phonetic": "/dɪˈpɑzɪt/",
+      "phoneticUk": "/dɪˈpɒz.ɪt/",
+      "pos": "n.",
+      "meaning": "押金；訂金",
+      "definitionEn": "A sum of money paid upfront as security when renting a room or car.",
+      "collocations": [
+        "security deposit",
+        "refundable deposit",
+        "pay a deposit"
+      ],
+      "synonyms": [
+        "down payment"
+      ],
+      "etymology": "源自拉丁文 de-（放下）+ ponere（擺放），入住飯店刷卡預授權的押金即為 security deposit。",
+      "example": "The hotel returns your security deposit automatically after checkout.",
+      "exampleZh": "退房後飯店會自動退還您的押金。"
+    },
+    {
+      "id": "trv-015",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B1",
+      "word": "housekeeping",
+      "syllables": "house·keep·ing",
+      "phonetic": "/ˈhaʊsˌkipɪŋ/",
+      "phoneticUk": "/ˈhaʊsˌkiː.pɪŋ/",
+      "pos": "n.",
+      "meaning": "房務清潔服務",
+      "definitionEn": "The hotel department responsible for cleaning rooms and replacing towels.",
+      "collocations": [
+        "call housekeeping",
+        "daily housekeeping"
+      ],
+      "synonyms": [
+        "room cleaning"
+      ],
+      "etymology": "由 house（房屋）+ keeping（維護管理）組成，住飯店缺毛巾或枕頭時撥給 housekeeping 即可！",
+      "example": "You can call housekeeping if you need extra pillows or towels.",
+      "exampleZh": "如果您需要額外的枕頭或毛巾，可以致電房務部。"
+    },
+    {
+      "id": "trv-016",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B2",
+      "word": "amenity",
+      "syllables": "a·men·i·ty",
+      "phonetic": "/əˈmɛnətɪ/",
+      "phoneticUk": "/əˈmiː.nə.ti/",
+      "pos": "n.",
+      "meaning": "便利設施；備品",
+      "definitionEn": "A useful or pleasant feature provided by a hotel, such as a pool or Wi-Fi.",
+      "collocations": [
+        "hotel amenity",
+        "modern amenity"
+      ],
+      "synonyms": [
+        "facility",
+        "convenience"
+      ],
+      "etymology": "源自拉丁文 amoenus（令人愉悅的），訂房網最愛列出各飯店提供的貼心設施與備品。",
+      "example": "A rooftop heated pool is the hotel's most popular amenity.",
+      "exampleZh": "頂樓溫水泳池是這家飯店最受歡迎的設施。"
+    },
+    {
+      "id": "trv-017",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B2",
+      "word": "vacancy",
+      "syllables": "va·can·cy",
+      "phonetic": "/ˈvekənsɪ/",
+      "phoneticUk": "/ˈveɪ.kən.si/",
+      "pos": "n.",
+      "meaning": "空房；職缺",
+      "definitionEn": "An available hotel room or an unfilled job position.",
+      "collocations": [
+        "no vacancy",
+        "room vacancy",
+        "job vacancy"
+      ],
+      "synonyms": [
+        "opening",
+        "availability"
+      ],
+      "etymology": "源自拉丁文 vacare（空著，同 vacation 假期），旅店亮起 No Vacancy 燈牌就表示「已客滿」。",
+      "example": "Luckily the seaside inn still had one vacancy for tonight.",
+      "exampleZh": "幸運的是，這家海濱旅宿今晚還有一間空房。"
+    },
+    {
+      "id": "trv-018",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B1",
+      "word": "lobby",
+      "syllables": "lob·by",
+      "phonetic": "/ˈlɑbɪ/",
+      "phoneticUk": "/ˈlɒb.i/",
+      "pos": "n.",
+      "meaning": "大廳；接待廳",
+      "definitionEn": "The spacious entrance hall on the ground floor of a hotel or theater.",
+      "collocations": [
+        "hotel lobby",
+        "meet in the lobby"
+      ],
+      "synonyms": [
+        "foyer",
+        "hall"
+      ],
+      "etymology": "源自中世紀拉丁文 lobium（有遮簷的長廊），跟團或約朋友最常說 Meet in the lobby!。",
+      "example": "Our tour guide will meet everyone in the hotel lobby at eight.",
+      "exampleZh": "導遊會在八點於飯店大廳和大家集合。"
+    },
+    {
+      "id": "trv-019",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B2",
+      "word": "valet",
+      "syllables": "val·et",
+      "phonetic": "/væˈle/",
+      "phoneticUk": "/ˈvæl.eɪ/",
+      "pos": "n.",
+      "meaning": "代客泊車員；貼身侍從",
+      "definitionEn": "A hotel or restaurant attendant who parks guests' cars.",
+      "collocations": [
+        "valet parking",
+        "valet service"
+      ],
+      "synonyms": [
+        "attendant"
+      ],
+      "etymology": "借自法文 valet，飯店門口標示 Valet Parking 即代表「代客泊車服務」。",
+      "example": "The restaurant offers convenient valet parking near the main gate.",
+      "exampleZh": "這家餐廳在大門旁提供便利的代客泊車服務。"
+    },
+    {
+      "id": "trv-020",
+      "unit": "Unit 2：飯店入住與住宿服務",
+      "cefr": "B1",
+      "word": "mattress",
+      "syllables": "mat·tress",
+      "phonetic": "/ˈmætrɪs/",
+      "phoneticUk": "/ˈmæt.rəs/",
+      "pos": "n.",
+      "meaning": "床墊",
+      "definitionEn": "The thick padded cushion on top of a bed frame that you sleep on.",
+      "collocations": [
+        "firm mattress",
+        "comfortable mattress"
+      ],
+      "synonyms": [
+        "bedding"
+      ],
+      "etymology": "源自阿拉伯文 matrah（鋪在地上休息的軟墊），經十字軍東征傳入歐洲成為現代床墊的字源。",
+      "example": "A supportive mattress guarantees deep sleep after sightseeing.",
+      "exampleZh": "支撐力良好的床墊能確保觀光一天後睡得香甜。"
+    },
+    {
+      "id": "trv-021",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B1",
+      "word": "appetizer",
+      "syllables": "ap·pe·tiz·er",
+      "phonetic": "/ˈæpəˌtaɪzɚ/",
+      "phoneticUk": "/ˈæp.ə.taɪ.zər/",
+      "pos": "n.",
+      "meaning": "開胃菜；前菜",
+      "definitionEn": "A small dish served before the main course to stimulate your appetite.",
+      "collocations": [
+        "order an appetizer",
+        "cold appetizer",
+        "share an appetizer"
+      ],
+      "synonyms": [
+        "starter"
+      ],
+      "etymology": "由 appetite（食慾）衍生，英式餐廳菜單常用 starter，美式多寫 appetizer。",
+      "example": "Let us share crispy spring rolls as our appetizer.",
+      "exampleZh": "我們一起點份酥脆春捲當開胃菜吧。",
+      "antonyms": [
+        "dessert"
+      ]
+    },
+    {
+      "id": "trv-022",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B2",
+      "word": "entree",
+      "syllables": "en·tree",
+      "phonetic": "/ˈɑntre/",
+      "phoneticUk": "/ˈɒn.treɪ/",
+      "pos": "n.",
+      "meaning": "主菜（美式）；前菜（法式）",
+      "definitionEn": "The main dish of a meal in North American restaurants.",
+      "collocations": [
+        "main entree",
+        "seafood entree"
+      ],
+      "synonyms": [
+        "main course"
+      ],
+      "etymology": "源自法文 entrée（入口／第一道菜），在美國餐廳菜單中專指最重要的「主餐」。",
+      "example": "Grilled salmon with lemon herbs is my favorite entree here.",
+      "exampleZh": "檸檬香草烤鮭魚是我在這裡最喜歡的主菜。"
+    },
+    {
+      "id": "trv-023",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B1",
+      "word": "beverage",
+      "syllables": "bev·er·age",
+      "phonetic": "/ˈbɛvərɪdʒ/",
+      "phoneticUk": "/ˈbev.ər.ɪdʒ/",
+      "pos": "n.",
+      "meaning": "飲料（正式用語）",
+      "definitionEn": "Any type of drink, such as tea, coffee, juice, or soda.",
+      "collocations": [
+        "hot beverage",
+        "cold beverage",
+        "complimentary beverage"
+      ],
+      "synonyms": [
+        "drink",
+        "refreshment"
+      ],
+      "etymology": "源自拉丁文 bibere（喝），在機艙廣播與正式菜單中比 drink 更常見。",
+      "example": "Flight attendants soon began serving a warm beverage to passengers.",
+      "exampleZh": "空服員不久後開始為乘客供應熱飲。"
+    },
+    {
+      "id": "trv-024",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "A2",
+      "word": "dessert",
+      "syllables": "des·sert",
+      "phonetic": "/dɪˈzɝt/",
+      "phoneticUk": "/dɪˈzɜːt/",
+      "pos": "n.",
+      "meaning": "甜點；飯後甜品",
+      "definitionEn": "A sweet course such as cake, fruit, or ice cream eaten at the end of a meal.",
+      "collocations": [
+        "for dessert",
+        "dessert menu",
+        "sweet dessert"
+      ],
+      "synonyms": [
+        "sweet"
+      ],
+      "etymology": "源自法文 desservir（撤下主菜餐盤）；記憶秘訣：甜點太好吃想多吃一份，所以有兩個 s（相對 desert 沙漠只有一個 s）！",
+      "example": "Save a little room for mango pudding for dessert.",
+      "exampleZh": "留一點肚子給飯後的芒果布丁甜點吧。",
+      "antonyms": [
+        "appetizer"
+      ]
+    },
+    {
+      "id": "trv-025",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B2",
+      "word": "specialty",
+      "syllables": "spe·cial·ty",
+      "phonetic": "/ˈspɛʃəltɪ/",
+      "phoneticUk": "/ˈspeʃ.əl.ti/",
+      "pos": "n.",
+      "meaning": "招牌菜；特產",
+      "definitionEn": "A famous local dish or product that a restaurant or region makes exceptionally well.",
+      "collocations": [
+        "house specialty",
+        "local specialty",
+        "specialty coffee"
+      ],
+      "synonyms": [
+        "signature dish"
+      ],
+      "etymology": "由 special 演變而來，到異地餐廳必問 What is your house specialty?（你們的招牌菜是什麼？）。",
+      "example": "Hand-pulled beef noodle soup is the chef's famous specialty.",
+      "exampleZh": "手工拉麵牛肉湯是主廚最著名的招牌菜。"
+    },
+    {
+      "id": "trv-026",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B1",
+      "word": "vegetarian",
+      "syllables": "veg·e·tar·i·an",
+      "phonetic": "/ˌvɛdʒəˈtɛrɪən/",
+      "phoneticUk": "/ˌvedʒ.ɪˈteə.ri.ən/",
+      "pos": "adj.",
+      "meaning": "素食的；蔬食的",
+      "definitionEn": "Containing no meat or fish; relating to a plant-based diet.",
+      "collocations": [
+        "vegetarian menu",
+        "vegetarian option",
+        "strict vegetarian"
+      ],
+      "synonyms": [
+        "meatless"
+      ],
+      "etymology": "由 vegetable（蔬菜）演變而來，出國點餐表達飲食需求時不可或缺。",
+      "example": "The café offers several delicious vegetarian pasta dishes.",
+      "exampleZh": "這家咖啡館提供多道美味的素食義大利麵。"
+    },
+    {
+      "id": "trv-027",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B2",
+      "word": "seasoning",
+      "syllables": "sea·son·ing",
+      "phonetic": "/ˈsizənɪŋ/",
+      "phoneticUk": "/ˈsiː.zən.ɪŋ/",
+      "pos": "n.",
+      "meaning": "調味料；香料",
+      "definitionEn": "Salt, pepper, herbs, or spices added to food to enhance its taste.",
+      "collocations": [
+        "light seasoning",
+        "herb seasoning"
+      ],
+      "synonyms": [
+        "spice",
+        "flavoring"
+      ],
+      "etymology": "由 season（使熟成、調味）演變，指為料理畫龍點睛的各式香料與調味。",
+      "example": "Fresh basil and black pepper add fragrant seasoning to the soup.",
+      "exampleZh": "新鮮羅勒和黑胡椒為這碗湯增添迷人調味。"
+    },
+    {
+      "id": "trv-028",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B2",
+      "word": "delicacy",
+      "syllables": "del·i·ca·cy",
+      "phonetic": "/ˈdɛləkəsɪ/",
+      "phoneticUk": "/ˈdel.ɪ.kə.si/",
+      "pos": "n.",
+      "meaning": "珍饈；地方特色美食",
+      "definitionEn": "A rare or especially prized traditional food in a particular place.",
+      "collocations": [
+        "local delicacy",
+        "seasonal delicacy"
+      ],
+      "synonyms": [
+        "treat",
+        "specialty"
+      ],
+      "etymology": "源自拉丁文 deliciae（愉悅、享受），形容令饕客趨之若鶩的道地名產美食。",
+      "example": "Pineapple cakes are a beloved Taiwanese delicacy for travelers.",
+      "exampleZh": "鳳梨酥是深受旅客喜愛的台灣特色名產。"
+    },
+    {
+      "id": "trv-029",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B2",
+      "word": "gratuity",
+      "syllables": "gra·tu·i·ty",
+      "phonetic": "/grəˈtjuətɪ/",
+      "phoneticUk": "/ɡrəˈtʃuː.ə.ti/",
+      "pos": "n.",
+      "meaning": "小費；服務費",
+      "definitionEn": "Extra money given to waiters or staff to thank them for good service.",
+      "collocations": [
+        "gratuity included",
+        "leave a gratuity"
+      ],
+      "synonyms": [
+        "tip",
+        "service charge"
+      ],
+      "etymology": "與 grateful（感謝的）同源自拉丁文 gratus，歐美餐廳帳單上寫 Gratuity Included 就表示「已內含小費」。",
+      "example": "Check the bill carefully to see whether gratuity is already included.",
+      "exampleZh": "仔細檢查帳單看看是否已經內含服務費小費。"
+    },
+    {
+      "id": "trv-030",
+      "unit": "Unit 3：餐廳點餐與地道美食",
+      "cefr": "B1",
+      "word": "patron",
+      "syllables": "pa·tron",
+      "phonetic": "/ˈpetrən/",
+      "phoneticUk": "/ˈpeɪ.trən/",
+      "pos": "n.",
+      "meaning": "顧客；常客；贊助人",
+      "definitionEn": "A person who regularly visits a restaurant, café, or museum.",
+      "collocations": [
+        "regular patron",
+        "museum patron"
+      ],
+      "synonyms": [
+        "customer",
+        "client"
+      ],
+      "etymology": "源自拉丁文 pater（父親／保護者），在餐飲與藝文場所常以 patron 尊稱客人。",
+      "example": "The cozy jazz café greets every patron with warm towel service.",
+      "exampleZh": "這家溫馨的爵士咖啡館都以熱毛巾迎接每位顧客。"
+    },
+    {
+      "id": "trv-031",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B1",
+      "word": "shuttle",
+      "syllables": "shut·tle",
+      "phonetic": "/ˈʃʌtəl/",
+      "phoneticUk": "/ˈʃʌt.əl/",
+      "pos": "n.",
+      "meaning": "接駁車；穿梭班車",
+      "definitionEn": "A bus or train that travels back and forth regularly between two nearby places.",
+      "collocations": [
+        "airport shuttle",
+        "free shuttle",
+        "shuttle bus"
+      ],
+      "synonyms": [
+        "transfer"
+      ],
+      "etymology": "原本指織布機來回快速穿梭的「梭子」，形象比喻往返機場與飯店間的接駁車！",
+      "example": "A free shuttle runs between the train station and the resort every hour.",
+      "exampleZh": "每小時都有一班免費接駁車往返車站與渡假村。"
+    },
+    {
+      "id": "trv-032",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B1",
+      "word": "ferry",
+      "syllables": "fer·ry",
+      "phonetic": "/ˈfɛrɪ/",
+      "phoneticUk": "/ˈfer.i/",
+      "pos": "n.",
+      "meaning": "渡輪",
+      "definitionEn": "A boat that regularly carries passengers and vehicles across a river or harbor.",
+      "collocations": [
+        "take a ferry",
+        "ferry pier",
+        "island ferry"
+      ],
+      "synonyms": [
+        "boat"
+      ],
+      "etymology": "源自古英語 ferian（載運渡河），搭船去旗津、淡水或離島都少不了 ferry。",
+      "example": "We took a breezy sunset ferry across the harbor to the island.",
+      "exampleZh": "我們傍晚乘著微風搭渡輪橫越港口前往小島。"
+    },
+    {
+      "id": "trv-033",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B1",
+      "word": "landmark",
+      "syllables": "land·mark",
+      "phonetic": "/ˈlændˌmɑrk/",
+      "phoneticUk": "/ˈlænd.mɑːk/",
+      "pos": "n.",
+      "meaning": "地標；著名景點",
+      "definitionEn": "A famous building or natural sight that helps you recognize a city.",
+      "collocations": [
+        "famous landmark",
+        "historic landmark",
+        "city landmark"
+      ],
+      "synonyms": [
+        "monument",
+        "icon"
+      ],
+      "etymology": "由 land（土地）+ mark（標記）組成，指城市裡最具代表性、一眼就能認出的建築或景點。",
+      "example": "Taipei 101 is an unmistakable landmark on the city skyline.",
+      "exampleZh": "台北 101 是城市天際線上一眼就能認出的著名地標。"
+    },
+    {
+      "id": "trv-034",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B2",
+      "word": "boulevard",
+      "syllables": "bou·le·vard",
+      "phonetic": "/ˈbʊləˌvɑrd/",
+      "phoneticUk": "/ˈbuː.lə.vɑːd/",
+      "pos": "n.",
+      "meaning": "林蔭大道",
+      "definitionEn": "A wide city street often lined with trees on both sides.",
+      "collocations": [
+        "tree-lined boulevard",
+        "grand boulevard"
+      ],
+      "synonyms": [
+        "avenue"
+      ],
+      "etymology": "源自荷蘭文 bolwerk（城牆防禦工事），古代歐洲拆掉城牆後改建成種滿大樹的寬闊大道！",
+      "example": "Cafés and bookstores line the shady autumn boulevard.",
+      "exampleZh": "咖啡館與書店林立在綠蔭盎然的秋日林蔭大道兩旁。",
+      "antonyms": [
+        "alley"
+      ]
+    },
+    {
+      "id": "trv-035",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B1",
+      "word": "tram",
+      "syllables": "tram",
+      "phonetic": "/træm/",
+      "phoneticUk": "/træm/",
+      "pos": "n.",
+      "meaning": "輕軌電車；路面電車",
+      "definitionEn": "An electric passenger vehicle that runs on metal tracks along city streets.",
+      "collocations": [
+        "city tram",
+        "ride a tram",
+        "tram stop"
+      ],
+      "synonyms": [
+        "streetcar",
+        "light rail"
+      ],
+      "etymology": "歐洲城市、香港叮叮車與高雄輕軌等軌道電車常統稱為 tram。",
+      "example": "Riding the vintage yellow tram is a charming way to explore Lisbon.",
+      "exampleZh": "搭乘復古黃色路面電車是探索里斯本的迷人方式。"
+    },
+    {
+      "id": "trv-036",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B2",
+      "word": "excursion",
+      "syllables": "ex·cur·sion",
+      "phonetic": "/ɪkˈskɝʒən/",
+      "phoneticUk": "/ɪkˈskɜː.ʃən/",
+      "pos": "n.",
+      "meaning": "短途郊遊；一日遊",
+      "definitionEn": "A short organized trip taken for pleasure, usually returning the same day.",
+      "collocations": [
+        "day excursion",
+        "guided excursion",
+        "boat excursion"
+      ],
+      "synonyms": [
+        "outing",
+        "day trip"
+      ],
+      "etymology": "源自拉丁文 ex-（外出）+ currere（跑動），指輕鬆有趣的短程觀光出遊。",
+      "example": "We booked a guided whale-watching excursion along the east coast.",
+      "exampleZh": "我們預訂了一趟沿著東海岸的導覽賞鯨一日遊。"
+    },
+    {
+      "id": "trv-037",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B2",
+      "word": "detour",
+      "syllables": "de·tour",
+      "phonetic": "/ˈditʊr/",
+      "phoneticUk": "/ˈdiː.tʊər/",
+      "pos": "n.",
+      "meaning": "繞路；改道",
+      "definitionEn": "A longer route taken to avoid roadwork, traffic, or to visit an extra sight.",
+      "collocations": [
+        "take a detour",
+        "scenic detour",
+        "road detour"
+      ],
+      "synonyms": [
+        "bypass",
+        "diversion"
+      ],
+      "etymology": "借自法文 détour（轉彎繞開），反義詞是 shortcut（捷徑）。",
+      "example": "Drivers followed a brief detour around the street festival.",
+      "exampleZh": "駕駛人沿著短暫的改道路線繞過街頭慶典。",
+      "antonyms": [
+        "shortcut"
+      ]
+    },
+    {
+      "id": "trv-038",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B2",
+      "word": "scenic",
+      "syllables": "sce·nic",
+      "phonetic": "/ˈsinɪk/",
+      "phoneticUk": "/ˈsiː.nɪk/",
+      "pos": "adj.",
+      "meaning": "風景優美的",
+      "definitionEn": "Having impressive, attractive natural views.",
+      "collocations": [
+        "scenic route",
+        "scenic spot",
+        "scenic overlook"
+      ],
+      "synonyms": [
+        "picturesque",
+        "beautiful"
+      ],
+      "etymology": "由 scene（景色）演變，公路旅行最常選 scenic route（景觀路線）。",
+      "example": "Take the coastal scenic route if you are not in a hurry.",
+      "exampleZh": "如果不趕時間，建議走風景優美的海岸景觀路線。"
+    },
+    {
+      "id": "trv-039",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B1",
+      "word": "compass",
+      "syllables": "com·pass",
+      "phonetic": "/ˈkʌmpəs/",
+      "phoneticUk": "/ˈkʌm.pəs/",
+      "pos": "n.",
+      "meaning": "指南針；羅盤",
+      "definitionEn": "An instrument with a magnetic needle that always points north.",
+      "collocations": [
+        "magnetic compass",
+        "moral compass"
+      ],
+      "synonyms": [
+        "navigator"
+      ],
+      "etymology": "源自拉丁文 com-（一起）+ passus（步伐），引申為指引正確方向的羅盤。",
+      "example": "Every hiker keeps a map and small compass inside their pack.",
+      "exampleZh": "每位登山客背包裡都會備妥地圖和小型指南針。"
+    },
+    {
+      "id": "trv-040",
+      "unit": "Unit 4：交通導航與城市探索",
+      "cefr": "B2",
+      "word": "roundabout",
+      "syllables": "round·a·bout",
+      "phonetic": "/ˈraʊndəˌbaʊt/",
+      "phoneticUk": "/ˈraʊnd.ə.baʊt/",
+      "pos": "n.",
+      "meaning": "圓環路口",
+      "definitionEn": "A circular road junction where traffic moves continuously in one direction.",
+      "collocations": [
+        "traffic roundabout",
+        "exit the roundabout"
+      ],
+      "synonyms": [
+        "traffic circle"
+      ],
+      "etymology": "歐洲與紐澳自駕旅行超常聽到的導航語音：Take the second exit at the roundabout（在圓環第二個出口駛出）。",
+      "example": "Turn left at the second exit of the stone roundabout.",
+      "exampleZh": "在石造圓環的第二個出口左轉。"
+    },
+    {
+      "id": "trv-041",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "boutique",
+      "syllables": "bou·tique",
+      "phonetic": "/buˈtik/",
+      "phoneticUk": "/buːˈtiːk/",
+      "pos": "n.",
+      "meaning": "精品小店；特色選物店",
+      "definitionEn": "A small, stylish shop selling fashionable clothes, crafts, or gifts.",
+      "collocations": [
+        "fashion boutique",
+        "boutique hotel",
+        "local boutique"
+      ],
+      "synonyms": [
+        "specialty shop"
+      ],
+      "etymology": "借自法文 boutique，源自希臘文 apothēkē（儲藏室），現專指風格獨特的精品選物店。",
+      "example": "She discovered handmade ceramic mugs in a tiny alleyway boutique.",
+      "exampleZh": "她在小巷裡的特色選物店發現了手工陶瓷杯。"
+    },
+    {
+      "id": "trv-042",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "bargain",
+      "syllables": "bar·gain",
+      "phonetic": "/ˈbɑrgɪn/",
+      "phoneticUk": "/ˈbɑː.ɡɪn/",
+      "pos": "n.",
+      "meaning": "划算好貨；議價",
+      "definitionEn": "Something bought at a much lower price than usual.",
+      "collocations": [
+        "great bargain",
+        "bargain hunt",
+        "drive a hard bargain"
+      ],
+      "synonyms": [
+        "deal",
+        "steal"
+      ],
+      "etymology": "源自古法語 bargaignier（討價還價），逛跳蚤市場買到超值商品就能說 What a bargain!。",
+      "example": "Finding a vintage film camera for fifty dollars was a real bargain.",
+      "exampleZh": "只花五十美元買到復古底片相機真是超值划算。"
+    },
+    {
+      "id": "trv-043",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "cashier",
+      "syllables": "cash·ier",
+      "phonetic": "/kæˈʃɪr/",
+      "phoneticUk": "/kæʃˈɪər/",
+      "pos": "n.",
+      "meaning": "收銀員",
+      "definitionEn": "A store employee who scans items and takes payment at the counter.",
+      "collocations": [
+        "friendly cashier",
+        "pay the cashier"
+      ],
+      "synonyms": [
+        "clerk",
+        "teller"
+      ],
+      "etymology": "源自法文 caissier（掌管錢箱的人，同 cash 現金），結帳櫃檯人員即為 cashier。",
+      "example": "Ask the cashier whether foreign tourists qualify for tax refunds.",
+      "exampleZh": "詢問收銀員外國旅客是否符合退稅資格。"
+    },
+    {
+      "id": "trv-044",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B2",
+      "word": "warranty",
+      "syllables": "war·ran·ty",
+      "phonetic": "/ˈwɔrəntɪ/",
+      "phoneticUk": "/ˈwɒr.ən.ti/",
+      "pos": "n.",
+      "meaning": "保固期；品質保證書",
+      "definitionEn": "A written promise by a company to repair or replace a product if it breaks.",
+      "collocations": [
+        "one-year warranty",
+        "under warranty",
+        "global warranty"
+      ],
+      "synonyms": [
+        "guarantee"
+      ],
+      "etymology": "源自古法語 warantie（擔保），購買 3C 電器時務必確認是否享有 international warranty（全球保固）。",
+      "example": "This portable speaker comes with a two-year global warranty.",
+      "exampleZh": "這台隨身喇叭附有兩年全球保固。"
+    },
+    {
+      "id": "trv-045",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "exchange",
+      "syllables": "ex·change",
+      "phonetic": "/ɪksˈtʃendʒ/",
+      "phoneticUk": "/ɪksˈtʃeɪndʒ/",
+      "pos": "v.",
+      "meaning": "退換；兌換（貨幣）",
+      "definitionEn": "To swap an item for another size or change one currency into another.",
+      "collocations": [
+        "exchange rate",
+        "currency exchange",
+        "exchange a size"
+      ],
+      "synonyms": [
+        "swap",
+        "convert"
+      ],
+      "etymology": "由 ex-（向外）+ change（更換）構成，出國換匯處常標示 Currency Exchange。",
+      "example": "You can exchange the sweater for a larger size within seven days.",
+      "exampleZh": "七天內您可以將這件毛衣更換為較大尺寸。"
+    },
+    {
+      "id": "trv-046",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B2",
+      "word": "counterfeit",
+      "syllables": "coun·ter·feit",
+      "phonetic": "/ˈkaʊntɚˌfɪt/",
+      "phoneticUk": "/ˈkaʊn.tə.fɪt/",
+      "pos": "adj.",
+      "meaning": "仿冒的；偽造的",
+      "definitionEn": "Made to look exactly like an authentic product or bill in order to deceive.",
+      "collocations": [
+        "counterfeit goods",
+        "counterfeit bill"
+      ],
+      "synonyms": [
+        "fake",
+        "forged"
+      ],
+      "etymology": "源自法文 contrefait（對照仿製），逛市集或買名牌時需警惕仿冒品。",
+      "example": "Shop at authorized stores to avoid buying counterfeit electronics.",
+      "exampleZh": "請在授權門市購買，以免買到仿冒電子產品。",
+      "antonyms": [
+        "authentic",
+        "genuine"
+      ]
+    },
+    {
+      "id": "trv-047",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "tailor",
+      "syllables": "tai·lor",
+      "phonetic": "/ˈtelɚ/",
+      "phoneticUk": "/ˈteɪ.lər/",
+      "pos": "n.",
+      "meaning": "裁縫師；量身修改",
+      "definitionEn": "A skilled worker who makes or alters clothes so they fit perfectly.",
+      "collocations": [
+        "local tailor",
+        "tailor-made"
+      ],
+      "synonyms": [
+        "dressmaker"
+      ],
+      "etymology": "源自古法語 tailleor（剪裁者），形容詞 tailor-made 也常用來比喻「量身打造的行程或方案」。",
+      "example": "The tailor shortened the trousers neatly in just one hour.",
+      "exampleZh": "裁縫師只花一小時就把長褲修改得非常整齊。"
+    },
+    {
+      "id": "trv-048",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "packaging",
+      "syllables": "pack·ag·ing",
+      "phonetic": "/ˈpækɪdʒɪŋ/",
+      "phoneticUk": "/ˈpæk.ɪ.dʒɪŋ/",
+      "pos": "n.",
+      "meaning": "包裝材料；外包裝",
+      "definitionEn": "The box, bag, or wrapping material used to protect goods for travel or sale.",
+      "collocations": [
+        "gift packaging",
+        "eco-friendly packaging"
+      ],
+      "synonyms": [
+        "wrapping"
+      ],
+      "etymology": "由 package（包裹）演變而來，在國外買易碎伴手禮時常會請店員加強保護包裝。",
+      "example": "The bakery uses sturdy packaging so pastries stay safe in luggage.",
+      "exampleZh": "這家餅店使用堅固外包裝，讓糕點放在行李中也不會壓碎。"
+    },
+    {
+      "id": "trv-049",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "tax",
+      "syllables": "tax",
+      "phonetic": "/tæks/",
+      "phoneticUk": "/tæks/",
+      "pos": "n.",
+      "meaning": "稅金；消費稅",
+      "definitionEn": "Money added to purchases or income that goes to the government.",
+      "collocations": [
+        "tax-free",
+        "tax refund",
+        "sales tax"
+      ],
+      "synonyms": [
+        "duty",
+        "levy"
+      ],
+      "etymology": "源自拉丁文 taxare（估價、課稅），海外購物最愛找貼有 Tax-Free（免稅）標章的店家。",
+      "example": "Keep your passport ready when applying for a tax refund.",
+      "exampleZh": "辦理退稅時請將護照準備好。"
+    },
+    {
+      "id": "trv-050",
+      "unit": "Unit 5：購物退稅與議價消費",
+      "cefr": "B1",
+      "word": "label",
+      "syllables": "la·bel",
+      "phonetic": "/ˈlebəl/",
+      "phoneticUk": "/ˈleɪ.bəl/",
+      "pos": "n.",
+      "meaning": "標籤；洗標",
+      "definitionEn": "A small piece of paper or cloth attached to an item giving price or care details.",
+      "collocations": [
+        "price label",
+        "care label",
+        "nutrition label"
+      ],
+      "synonyms": [
+        "tag"
+      ],
+      "etymology": "源自古法語 label（布條、緞帶），購物看材質與價格都要看 label。",
+      "example": "Read the care label before washing a wool sweater.",
+      "exampleZh": "清洗羊毛毛衣前請先查看洗滌標籤。"
+    },
+    {
+      "id": "trv-051",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B2",
+      "word": "embassy",
+      "syllables": "em·bas·sy",
+      "phonetic": "/ˈɛmbəsɪ/",
+      "phoneticUk": "/ˈem.bə.si/",
+      "pos": "n.",
+      "meaning": "大使館；駐外代表處",
+      "definitionEn": "The official office representing a country's government in a foreign capital.",
+      "collocations": [
+        "contact the embassy",
+        "foreign embassy"
+      ],
+      "synonyms": [
+        "consulate"
+      ],
+      "etymology": "與 ambassador（大使）同源，在海外遺失護照時第一時間要聯繫駐外機構或大使館。",
+      "example": "Contact your country's embassy immediately if your passport is lost.",
+      "exampleZh": "如果不慎遺失護照，請立刻聯繫貴國大使館。"
+    },
+    {
+      "id": "trv-052",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B1",
+      "word": "insurance",
+      "syllables": "in·sur·ance",
+      "phonetic": "/ɪnˈʃʊrəns/",
+      "phoneticUk": "/ɪnˈʃʊə.rəns/",
+      "pos": "n.",
+      "meaning": "保險",
+      "definitionEn": "A financial protection plan that covers medical bills or trip losses.",
+      "collocations": [
+        "travel insurance",
+        "health insurance",
+        "insurance claim"
+      ],
+      "synonyms": [
+        "coverage"
+      ],
+      "etymology": "由 insure（確保安全）演變而來，出國必保的旅平險就是 travel insurance。",
+      "example": "Buying travel insurance gives families peace of mind abroad.",
+      "exampleZh": "投保旅遊平安險能讓全家在海外玩得更安心。"
+    },
+    {
+      "id": "trv-053",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B1",
+      "word": "emergency",
+      "syllables": "e·mer·gen·cy",
+      "phonetic": "/ɪˈmɝdʒənsɪ/",
+      "phoneticUk": "/ɪˈmɜː.dʒən.si/",
+      "pos": "n.",
+      "meaning": "緊急狀況；急診",
+      "definitionEn": "A sudden serious situation that needs immediate action or help.",
+      "collocations": [
+        "emergency exit",
+        "in an emergency",
+        "emergency contact"
+      ],
+      "synonyms": [
+        "crisis"
+      ],
+      "etymology": "源自拉丁文 emergere（突然浮現），機艙與公共建築的逃生出口一律標示 Emergency Exit。",
+      "example": "Note the nearest emergency exit as soon as you board the plane.",
+      "exampleZh": "登機後請立刻留意距離您最近的緊急逃生出口。"
+    },
+    {
+      "id": "trv-054",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B1",
+      "word": "ambulance",
+      "syllables": "am·bu·lance",
+      "phonetic": "/ˈæmbjələns/",
+      "phoneticUk": "/ˈæm.bjə.ləns/",
+      "pos": "n.",
+      "meaning": "救護車",
+      "definitionEn": "A specially equipped vehicle that rushes sick or injured people to hospital.",
+      "collocations": [
+        "call an ambulance",
+        "ambulance siren"
+      ],
+      "synonyms": [
+        "paramedic van"
+      ],
+      "etymology": "源自法文 hôpital ambulant（會移動的野戰醫院），由拉丁文 ambulare（行走、移動）演變而來！",
+      "example": "Bystanders stayed calm and called an ambulance right away.",
+      "exampleZh": "旁觀路人保持冷靜並立刻叫了救護車。"
+    },
+    {
+      "id": "trv-055",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B1",
+      "word": "translator",
+      "syllables": "trans·la·tor",
+      "phonetic": "/trænsˈletɚ/",
+      "phoneticUk": "/trænzˈleɪ.tər/",
+      "pos": "n.",
+      "meaning": "翻譯員；翻譯工具",
+      "definitionEn": "A person or app that converts spoken or written words into another language.",
+      "collocations": [
+        "voice translator",
+        "online translator"
+      ],
+      "synonyms": [
+        "interpreter"
+      ],
+      "etymology": "由 trans-（跨越）+ latus（攜帶）構成，把意思跨越語言邊界傳達出來。",
+      "example": "A pocket voice translator makes asking for directions much easier.",
+      "exampleZh": "隨身語音翻譯機讓在國外問路變得輕鬆許多。"
+    },
+    {
+      "id": "trv-056",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B2",
+      "word": "reschedule",
+      "syllables": "re·sched·ule",
+      "phonetic": "/riˈskɛdʒul/",
+      "phoneticUk": "/ˌriːˈʃedʒ.uːl/",
+      "pos": "v.",
+      "meaning": "改期；重新安排時間",
+      "definitionEn": "To change the planned date or time of a flight, tour, or appointment.",
+      "collocations": [
+        "reschedule a flight",
+        "reschedule an appointment"
+      ],
+      "synonyms": [
+        "postpone",
+        "rebook"
+      ],
+      "etymology": "字首 re-（重新）+ schedule（行程表），遇到颱風或突發狀況更改班機必用動詞。",
+      "example": "The airline allowed passengers to reschedule their tickets for free.",
+      "exampleZh": "航空公司允許乘客免費為機票改期。"
+    },
+    {
+      "id": "trv-057",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B2",
+      "word": "evacuate",
+      "syllables": "e·vac·u·ate",
+      "phonetic": "/ɪˈvækjʊˌet/",
+      "phoneticUk": "/ɪˈvæk.ju.eɪt/",
+      "pos": "v.",
+      "meaning": "撤離；疏散",
+      "definitionEn": "To leave a dangerous building or area quickly for safety.",
+      "collocations": [
+        "evacuate calmly",
+        "evacuate the building"
+      ],
+      "synonyms": [
+        "leave",
+        "clear out"
+      ],
+      "etymology": "由 e-（向外）+ vacuus（空的，同 vacuum 真空）構成，指緊急時將人員全數安全疏散。",
+      "example": "Staff guided guests to evacuate smoothly during the fire drill.",
+      "exampleZh": "消防演習期間，工作人員引導房客順利疏散。"
+    },
+    {
+      "id": "trv-058",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B1",
+      "word": "adapter",
+      "syllables": "a·dapt·er",
+      "phonetic": "/əˈdæptɚ/",
+      "phoneticUk": "/əˈdæp.tər/",
+      "pos": "n.",
+      "meaning": "轉接頭；變壓器",
+      "definitionEn": "A small plug device that lets electronics fit electrical outlets in other countries.",
+      "collocations": [
+        "travel adapter",
+        "power adapter",
+        "universal adapter"
+      ],
+      "synonyms": [
+        "converter"
+      ],
+      "etymology": "由 adapt（適應）+ -er 構成，出國旅行因各國插座形狀不同，萬國轉接頭（universal adapter）必備！",
+      "example": "Do not forget a universal travel adapter for European outlets.",
+      "exampleZh": "去歐洲旅行別忘了帶萬國插座轉接頭。"
+    },
+    {
+      "id": "trv-059",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B1",
+      "word": "locker",
+      "syllables": "lock·er",
+      "phonetic": "/ˈlɑkɚ/",
+      "phoneticUk": "/ˈlɒk.ər/",
+      "pos": "n.",
+      "meaning": "置物櫃",
+      "definitionEn": "A small lockable storage cabinet found in stations, gyms, or museums.",
+      "collocations": [
+        "coin locker",
+        "luggage locker"
+      ],
+      "synonyms": [
+        "storage box"
+      ],
+      "etymology": "由 lock（鎖）+ -er 構成，日本與歐洲車站寄放大行李的投幣置物櫃就是 coin locker。",
+      "example": "We stored our heavy suitcases in a station coin locker.",
+      "exampleZh": "我們把沉重的行李箱寄放在車站投幣置物櫃裡。"
+    },
+    {
+      "id": "trv-060",
+      "unit": "Unit 6：旅途應變與緊急求助",
+      "cefr": "B2",
+      "word": "jetlag",
+      "syllables": "jet·lag",
+      "phonetic": "/ˈdʒɛtˌlæg/",
+      "phoneticUk": "/ˈdʒet.læɡ/",
+      "pos": "n.",
+      "meaning": "時差疲勞",
+      "definitionEn": "Tiredness and sleep disruption caused by flying quickly across multiple time zones.",
+      "collocations": [
+        "suffer from jetlag",
+        "beat jetlag"
+      ],
+      "synonyms": [
+        "travel fatigue"
+      ],
+      "etymology": "由 jet（噴射客機）+ lag（落後）合成，形容身體生理時鐘還「落後」在出發地時區！",
+      "example": "Getting morning sunlight helps your body recover from jetlag faster.",
+      "exampleZh": "多曬早上陽光能幫助身體更快從時差疲勞中恢復。"
+    }
+  ]
+}

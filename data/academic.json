@@ -1,0 +1,1469 @@
+{
+  "level": "academic",
+  "title": "學術檢定英文（TOEFL／IELTS／GRE）",
+  "description": "精選 60 個托福、雅思、GRE 與國際期刊高頻核心字彙（6 大單元），涵蓋論文論證、邏輯連接、圖表數據、地球科學與考古人文。",
+  "words": [
+    {
+      "id": "aca-001",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C2",
+      "word": "elucidate",
+      "syllables": "e·lu·ci·date",
+      "phonetic": "/ɪˈlusəˌdet/",
+      "phoneticUk": "/iˈluː.sɪ.deɪt/",
+      "pos": "v.",
+      "meaning": "闡明；解釋清楚",
+      "definitionEn": "To explain something complex so that it becomes completely clear.",
+      "collocations": [
+        "elucidate a concept",
+        "elucidate the mechanism"
+      ],
+      "synonyms": [
+        "clarify",
+        "illuminate"
+      ],
+      "etymology": "源自拉丁文 e-（向外）+ lucidus（明亮的，同 lucid），字面意思是「照亮使之清晰明白」。",
+      "example": "Diagrams help elucidate how deep ocean currents regulate heat.",
+      "exampleZh": "圖表有助於闡明深海洋流如何調節熱量。",
+      "antonyms": [
+        "obscure"
+      ]
+    },
+    {
+      "id": "aca-002",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C2",
+      "word": "extrapolate",
+      "syllables": "ex·trap·o·late",
+      "phonetic": "/ɪkˈstræpəˌlet/",
+      "phoneticUk": "/ɪkˈstræp.ə.leɪt/",
+      "pos": "v.",
+      "meaning": "外推；推斷推估",
+      "definitionEn": "To estimate future trends by extending known data beyond observed limits.",
+      "collocations": [
+        "extrapolate from data",
+        "extrapolate trends"
+      ],
+      "synonyms": [
+        "project",
+        "infer"
+      ],
+      "etymology": "由 extra-（向外）+ interpolate（插值）類比構詞，統計與托福閱讀常考「根據現有數據推估」。",
+      "example": "Avoid trying to extrapolate global patterns from a tiny sample.",
+      "exampleZh": "避免僅憑極小樣本就貿然外推全球趨勢。"
+    },
+    {
+      "id": "aca-003",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C1",
+      "word": "synthesize",
+      "syllables": "syn·the·size",
+      "phonetic": "/ˈsɪnθəˌsaɪz/",
+      "phoneticUk": "/ˈsɪn.θə.saɪz/",
+      "pos": "v.",
+      "meaning": "綜合；人工合成",
+      "definitionEn": "To combine separate ideas, findings, or elements into a unified whole.",
+      "collocations": [
+        "synthesize findings",
+        "synthesize literature"
+      ],
+      "synonyms": [
+        "integrate",
+        "combine"
+      ],
+      "etymology": "源自希臘文 syn-（一起）+ tithenai（放置），文獻回顧最重視把多篇研究融會貫通。",
+      "example": "A strong review chapter will synthesize fifty years of field studies.",
+      "exampleZh": "優秀的文獻回顧章節能綜整五十年的田野研究。",
+      "antonyms": [
+        "separate"
+      ]
+    },
+    {
+      "id": "aca-004",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C2",
+      "word": "delineate",
+      "syllables": "de·lin·e·ate",
+      "phonetic": "/dɪˈlɪnɪˌet/",
+      "phoneticUk": "/dɪˈlɪn.i.eɪt/",
+      "pos": "v.",
+      "meaning": "勾勒；精確界定",
+      "definitionEn": "To describe or outline boundaries, stages, or concepts with precision.",
+      "collocations": [
+        "delineate boundaries",
+        "clearly delineate"
+      ],
+      "synonyms": [
+        "outline",
+        "define"
+      ],
+      "etymology": "字根 line（線條）+ de-（完整地），字面意思是「用線條精準描繪出輪廓界線」。",
+      "example": "Section one will delineate the exact scope of our linguistic survey.",
+      "exampleZh": "第一節將精確界定我們語言調查的具體範圍。",
+      "antonyms": [
+        "blur"
+      ]
+    },
+    {
+      "id": "aca-005",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C1",
+      "word": "scrutinize",
+      "syllables": "scru·ti·nize",
+      "phonetic": "/ˈskrutəˌnaɪz/",
+      "phoneticUk": "/ˈskruː.tɪ.naɪz/",
+      "pos": "v.",
+      "meaning": "仔細審查；嚴格檢視",
+      "definitionEn": "To examine data, claims, or documents very closely for hidden errors.",
+      "collocations": [
+        "scrutinize data",
+        "closely scrutinize"
+      ],
+      "synonyms": [
+        "inspect",
+        "examine"
+      ],
+      "etymology": "是名詞 scrutiny（嚴密審查）的動詞形態，雅思與 GRE 閱讀極愛考的同義替換字。",
+      "example": "Reviewers carefully scrutinize every statistical table before publication.",
+      "exampleZh": "審稿人在論文刊登前會仔細審查每一張統計表。",
+      "antonyms": [
+        "skim"
+      ]
+    },
+    {
+      "id": "aca-006",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C2",
+      "word": "postulate",
+      "syllables": "pos·tu·late",
+      "phonetic": "/ˈpɑstʃəˌlet/",
+      "phoneticUk": "/ˈpɒs.tʃə.leɪt/",
+      "pos": "v.",
+      "meaning": "假定；提出假設",
+      "definitionEn": "To suggest a theory or premise as a starting point for scientific reasoning.",
+      "collocations": [
+        "postulate a theory",
+        "postulate that"
+      ],
+      "synonyms": [
+        "hypothesize",
+        "propose"
+      ],
+      "etymology": "源自拉丁文 postulare（請求、要求接受為前提），數學與理論物理常用於提出基本假設。",
+      "example": "Early astronomers began to postulate unseen planets from orbital shifts.",
+      "exampleZh": "早期天文學家從軌道偏移開始假定未知行星的存在。"
+    },
+    {
+      "id": "aca-007",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C1",
+      "word": "ascertain",
+      "syllables": "as·cer·tain",
+      "phonetic": "/ˌæsɚˈten/",
+      "phoneticUk": "/ˌæs.əˈteɪn/",
+      "pos": "v.",
+      "meaning": "查明；確定",
+      "definitionEn": "To discover or establish a fact with certainty through investigation.",
+      "collocations": [
+        "ascertain the cause",
+        "ascertain the facts"
+      ],
+      "synonyms": [
+        "determine",
+        "verify"
+      ],
+      "etymology": "由 as-（使成為）+ certain（確定的）構成，指透過查證把真相弄得一清二楚。",
+      "example": "Lab tests were run to ascertain the exact mineral content of the soil.",
+      "exampleZh": "團隊進行了實驗室檢測以查明土壤確切的礦物質含量。"
+    },
+    {
+      "id": "aca-008",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C1",
+      "word": "reconcile",
+      "syllables": "rec·on·cile",
+      "phonetic": "/ˈrɛkənˌsaɪl/",
+      "phoneticUk": "/ˈrek.ən.saɪl/",
+      "pos": "v.",
+      "meaning": "調和；使一致；和解",
+      "definitionEn": "To find a way to make two seemingly conflicting facts or groups agree.",
+      "collocations": [
+        "reconcile differences",
+        "reconcile theories"
+      ],
+      "synonyms": [
+        "harmonize",
+        "resolve"
+      ],
+      "etymology": "源自拉丁文 re-（再次）+ conciliare（聚集和好），學術論文常用於調和兩派矛盾的實驗結果。",
+      "example": "The new model helps reconcile previously conflicting climate measurements.",
+      "exampleZh": "新模型協助調和了過去彼此衝突的氣候測量數據。",
+      "antonyms": [
+        "estrange"
+      ]
+    },
+    {
+      "id": "aca-009",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C1",
+      "word": "underscore",
+      "syllables": "un·der·score",
+      "phonetic": "/ˌʌndɚˈskɔr/",
+      "phoneticUk": "/ˌʌn.dəˈskɔːr/",
+      "pos": "v.",
+      "meaning": "強調；突顯",
+      "definitionEn": "To emphasize the importance or seriousness of a finding or issue.",
+      "collocations": [
+        "underscore the need",
+        "underscore importance"
+      ],
+      "synonyms": [
+        "emphasize",
+        "highlight"
+      ],
+      "etymology": "字面意思是「在文字下方畫底線」，雅思寫作想取代 emphasize 時用 underscore 立刻加分！",
+      "example": "Recent droughts underscore the urgent need for smarter irrigation.",
+      "exampleZh": "近期的乾旱突顯了推動智慧灌溉的迫切需求。",
+      "antonyms": [
+        "downplay"
+      ]
+    },
+    {
+      "id": "aca-010",
+      "unit": "Unit 1：論文核心動詞與論證",
+      "cefr": "C1",
+      "word": "attribute",
+      "syllables": "at·trib·ute",
+      "phonetic": "/əˈtrɪbjut/",
+      "phoneticUk": "/əˈtrɪb.juːt/",
+      "pos": "v.",
+      "meaning": "歸因於；把……歸功於",
+      "definitionEn": "To regard an effect, result, or artwork as being caused by a particular factor.",
+      "collocations": [
+        "attribute A to B",
+        "widely attributed to"
+      ],
+      "synonyms": [
+        "ascribe",
+        "credit"
+      ],
+      "etymology": "源自拉丁文 ad-（給）+ tribuere（分配），托福聽力與閱讀討論因果關係必考片語 attribute A to B。",
+      "example": "Historians attribute the port's growth to safe natural harbors.",
+      "exampleZh": "歷史學家將這座港口的繁榮歸因於安全的天然良港。"
+    },
+    {
+      "id": "aca-011",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C1",
+      "word": "consequently",
+      "syllables": "con·se·quent·ly",
+      "phonetic": "/ˈkɑnsəˌkwɛntlɪ/",
+      "phoneticUk": "/ˈkɒn.sɪ.kwənt.li/",
+      "pos": "adv.",
+      "meaning": "因此；結果",
+      "definitionEn": "As a direct logical result of something just mentioned.",
+      "collocations": [
+        "consequently led to"
+      ],
+      "synonyms": [
+        "therefore",
+        "accordingly"
+      ],
+      "etymology": "由 consequence（結果）衍生，比 so 更正式，雅思與托福寫作推導結論必備連接副詞。",
+      "example": "Rainfall fell sharply; consequently, river levels reached historic lows.",
+      "exampleZh": "降雨量驟減，因此河流水位創下歷史新低。"
+    },
+    {
+      "id": "aca-012",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C1",
+      "word": "nonetheless",
+      "syllables": "none·the·less",
+      "phonetic": "/ˌnʌnðəˈlɛs/",
+      "phoneticUk": "/ˌnʌn.ðəˈles/",
+      "pos": "adv.",
+      "meaning": "儘管如此；然而",
+      "definitionEn": "In spite of a fact or obstacle just stated; nevertheless.",
+      "collocations": [
+        "nonetheless effective",
+        "remain nonetheless"
+      ],
+      "synonyms": [
+        "nevertheless",
+        "still"
+      ],
+      "etymology": "由 none + the + less 合成，在學術文章中優雅帶出讓步轉折。",
+      "example": "The trial was brief; nonetheless, its results proved highly consistent.",
+      "exampleZh": "這項試驗時間不長，然而其結果卻展現高度一致性。"
+    },
+    {
+      "id": "aca-013",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C1",
+      "word": "conversely",
+      "syllables": "con·verse·ly",
+      "phonetic": "/kənˈvɝslɪ/",
+      "phoneticUk": "/ˈkɒn.vɜːs.li/",
+      "pos": "adv.",
+      "meaning": "相反地；反之",
+      "definitionEn": "Used to introduce a statement or trend that is the exact opposite of the previous one.",
+      "collocations": [
+        "conversely, when"
+      ],
+      "synonyms": [
+        "on the contrary"
+      ],
+      "etymology": "源自拉丁文 con- + vertere（翻轉過來），雅思 Task 1 比較兩組相反數據時超好用！",
+      "example": "Solar costs declined steadily; conversely, battery demand surged worldwide.",
+      "exampleZh": "太陽能成本穩定下降；相反地，全球電池需求激增。",
+      "antonyms": [
+        "similarly"
+      ]
+    },
+    {
+      "id": "aca-014",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C1",
+      "word": "moreover",
+      "syllables": "more·o·ver",
+      "phonetic": "/mɔrˈovɚ/",
+      "phoneticUk": "/ˌmɔːrˈəʊ.vər/",
+      "pos": "adv.",
+      "meaning": "此外；而且",
+      "definitionEn": "In addition to what has already been stated, adding a stronger supporting point.",
+      "collocations": [
+        "moreover, studies show"
+      ],
+      "synonyms": [
+        "furthermore",
+        "besides"
+      ],
+      "etymology": "由 more + over 合成，用來在論文段落間自然銜接更進一步的佐證論點。",
+      "example": "Public parks cool city streets; moreover, they foster community ties.",
+      "exampleZh": "公園能為城市街道降溫；此外，它們還能凝聚社區情誼。"
+    },
+    {
+      "id": "aca-015",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C2",
+      "word": "albeit",
+      "syllables": "al·be·it",
+      "phonetic": "/ɔlˈbiɪt/",
+      "phoneticUk": "/ɔːlˈbiː.ɪt/",
+      "pos": "conj.",
+      "meaning": "雖然；儘管（接片語）",
+      "definitionEn": "Although; used concisely before an adjective or short phrase rather than a full clause.",
+      "collocations": [
+        "albeit slowly",
+        "albeit limited",
+        "albeit brief"
+      ],
+      "synonyms": [
+        "although",
+        "though"
+      ],
+      "etymology": "源自中古英語 all be it（縱使如此），後面直接接形容詞或副詞（如 albeit slowly），非常簡練高級！",
+      "example": "The coastal reef is recovering, albeit slowly, after stricter protections.",
+      "exampleZh": "在實施更嚴格保護措施後，這片珊瑚礁正逐步復原，儘管速度緩慢。"
+    },
+    {
+      "id": "aca-016",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C2",
+      "word": "hitherto",
+      "syllables": "hith·er·to",
+      "phonetic": "/ˌhɪðɚˈtu/",
+      "phoneticUk": "/ˌhɪð.əˈtuː/",
+      "pos": "adv.",
+      "meaning": "迄今；直到目前為止",
+      "definitionEn": "Until now or until the particular time under discussion.",
+      "collocations": [
+        "hitherto unknown",
+        "hitherto unseen"
+      ],
+      "synonyms": [
+        "previously",
+        "so far"
+      ],
+      "etymology": "由古詞 hither（到此處）+ to 合成，常出現在科學發現報導 hitherto unknown species（迄今未知的物種）。",
+      "example": "Deep-sea cameras revealed organisms hitherto unknown to marine biologists.",
+      "exampleZh": "深海攝影機揭示了海洋生物學家迄今未知的生物。"
+    },
+    {
+      "id": "aca-017",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C2",
+      "word": "ostensibly",
+      "syllables": "os·ten·si·bly",
+      "phonetic": "/ɑˈstɛnsəblɪ/",
+      "phoneticUk": "/ɒsˈten.sə.bli/",
+      "pos": "adv.",
+      "meaning": "表面上；據稱",
+      "definitionEn": "Seemingly or stated as the reason, though the true motive may differ.",
+      "collocations": [
+        "ostensibly designed to",
+        "ostensibly for"
+      ],
+      "synonyms": [
+        "apparently",
+        "seemingly"
+      ],
+      "etymology": "源自拉丁文 ostendere（展示給人看），用來客觀區分「表面宣稱的目的」與「實際效果」。",
+      "example": "The fee was ostensibly meant to ease traffic, yet congestion barely fell.",
+      "exampleZh": "這筆費用表面上旨在舒緩交通，但壅塞情況幾乎沒有改善。",
+      "antonyms": [
+        "genuinely"
+      ]
+    },
+    {
+      "id": "aca-018",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C1",
+      "word": "paramount",
+      "syllables": "par·a·mount",
+      "phonetic": "/ˈpærəˌmaʊnt/",
+      "phoneticUk": "/ˈpær.ə.maʊnt/",
+      "pos": "adj.",
+      "meaning": "至關重要的；首要的",
+      "definitionEn": "More important than anything else; supreme in priority.",
+      "collocations": [
+        "of paramount importance",
+        "paramount concern"
+      ],
+      "synonyms": [
+        "crucial",
+        "foremost"
+      ],
+      "etymology": "源自古法語 par amont（在最高峰之上，同 mountain），形容重要性居於最頂端。",
+      "example": "Patient safety remains of paramount importance throughout clinical trials.",
+      "exampleZh": "在整個臨床試驗期間，病患安全始終居於首要地位。",
+      "antonyms": [
+        "trivial"
+      ]
+    },
+    {
+      "id": "aca-019",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C2",
+      "word": "wherein",
+      "syllables": "where·in",
+      "phonetic": "/wɛrˈɪn/",
+      "phoneticUk": "/weərˈɪn/",
+      "pos": "adv.",
+      "meaning": "在其中；在該情境下",
+      "definitionEn": "In which; formal relative adverb linking to a system, process, or document.",
+      "collocations": [
+        "a system wherein",
+        "process wherein"
+      ],
+      "synonyms": [
+        "in which"
+      ],
+      "etymology": "正式學術與法律英文常用字，相當於 in which，能讓長句結構更加嚴謹。",
+      "example": "They proposed a peer system wherein scholars share open datasets.",
+      "exampleZh": "他們提出一套同儕機制，讓學者在其中共享開放資料集。"
+    },
+    {
+      "id": "aca-020",
+      "unit": "Unit 2：論文寫作與高階轉折詞",
+      "cefr": "C1",
+      "word": "whereas",
+      "syllables": "where·as",
+      "phonetic": "/wɛrˈæz/",
+      "phoneticUk": "/weərˈæz/",
+      "pos": "conj.",
+      "meaning": "然而；反觀（對比兩者）",
+      "definitionEn": "Used to compare or contrast two clear facts within a single sentence.",
+      "collocations": [
+        "A rises, whereas B falls"
+      ],
+      "synonyms": [
+        "while"
+      ],
+      "etymology": "雅思小作文對比兩組國家或年份數據時，使用 whereas 能輕鬆拿高分！",
+      "example": "Urban transit ridership rose steadily, whereas car ownership dipped slightly.",
+      "exampleZh": "都市大眾運輸搭乘率穩定上升，反觀自用車持有率微幅下滑。"
+    },
+    {
+      "id": "aca-021",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "fluctuate",
+      "syllables": "fluc·tu·ate",
+      "phonetic": "/ˈflʌktʃuˌet/",
+      "phoneticUk": "/ˈflʌk.tʃu.eɪt/",
+      "pos": "v.",
+      "meaning": "波動；起伏不定",
+      "definitionEn": "To rise and fall irregularly in number, level, or amount.",
+      "collocations": [
+        "fluctuate wildly",
+        "fluctuate between"
+      ],
+      "synonyms": [
+        "vary",
+        "oscillate"
+      ],
+      "etymology": "源自拉丁文 fluctus（波浪），生動形容折線圖上像海浪般上下起伏的數值！",
+      "example": "Electricity demand tends to fluctuate sharply between noon and midnight.",
+      "exampleZh": "電力需求在正午與午夜之間往往會劇烈波動。",
+      "antonyms": [
+        "stabilize"
+      ]
+    },
+    {
+      "id": "aca-022",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "plateau",
+      "syllables": "pla·teau",
+      "phonetic": "/plæˈto/",
+      "phoneticUk": "/ˈplæt.əʊ/",
+      "pos": "v.",
+      "meaning": "趨於平緩；停滯不前",
+      "definitionEn": "To reach a stable level and stop increasing or decreasing after a change.",
+      "collocations": [
+        "reach a plateau",
+        "plateau around"
+      ],
+      "synonyms": [
+        "level off",
+        "stabilize"
+      ],
+      "etymology": "借自法文 plateau（高原），因為圖表曲線爬升後走平的形狀就像一座平頂高原！",
+      "example": "After three years of rapid growth, enrollments began to plateau.",
+      "exampleZh": "經歷三年快速成長後，註冊人數開始趨於平緩。",
+      "antonyms": [
+        "surge"
+      ]
+    },
+    {
+      "id": "aca-023",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "surge",
+      "syllables": "surge",
+      "phonetic": "/sɝdʒ/",
+      "phoneticUk": "/sɜːdʒ/",
+      "pos": "v.",
+      "meaning": "激增；驟升",
+      "definitionEn": "To increase suddenly and powerfully in volume, price, or popularity.",
+      "collocations": [
+        "surge sharply",
+        "sudden surge"
+      ],
+      "synonyms": [
+        "soar",
+        "spike"
+      ],
+      "etymology": "源自拉丁文 surgere（湧起、升起），形容圖表曲線突然陡峭衝高。",
+      "example": "Orders for cooling fans always surge during early summer heat waves.",
+      "exampleZh": "初夏熱浪來襲時，電風扇訂單總會驟然激增。",
+      "antonyms": [
+        "plummet"
+      ]
+    },
+    {
+      "id": "aca-024",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "plummet",
+      "syllables": "plum·met",
+      "phonetic": "/ˈplʌmɪt/",
+      "phoneticUk": "/ˈplʌm.ɪt/",
+      "pos": "v.",
+      "meaning": "暴跌；驟降",
+      "definitionEn": "To fall or drop straight down very quickly and sharply.",
+      "collocations": [
+        "plummet sharply",
+        "prices plummet"
+      ],
+      "synonyms": [
+        "plunge",
+        "tumble"
+      ],
+      "etymology": "源自拉丁文 plumbum（鉛錘），形容數據像綁了重鉛錘一樣垂直直線下墜！",
+      "example": "Mountain temperatures can plummet ten degrees right after sunset.",
+      "exampleZh": "山區氣溫在日落後可能會驟降十度。",
+      "antonyms": [
+        "soar",
+        "surge"
+      ]
+    },
+    {
+      "id": "aca-025",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "median",
+      "syllables": "me·di·an",
+      "phonetic": "/ˈmidɪən/",
+      "phoneticUk": "/ˈmiː.di.ən/",
+      "pos": "n.",
+      "meaning": "中位數",
+      "definitionEn": "The middle value in a sorted list of numbers.",
+      "collocations": [
+        "median income",
+        "median age",
+        "above the median"
+      ],
+      "synonyms": [
+        "midpoint"
+      ],
+      "etymology": "源自拉丁文 medius（中間的），統計上比平均數（mean）更不容易被極端值扭曲。",
+      "example": "Economists report median household income to avoid skew from extreme earners.",
+      "exampleZh": "經濟學家常用家庭中位數所得以避免極端高薪拉偏數據。"
+    },
+    {
+      "id": "aca-026",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "outlier",
+      "syllables": "out·li·er",
+      "phonetic": "/ˈaʊtˌlaɪɚ/",
+      "phoneticUk": "/ˈaʊtˌlaɪ.ər/",
+      "pos": "n.",
+      "meaning": "離群值；極端特例",
+      "definitionEn": "A data point or person situated far outside the typical pattern.",
+      "collocations": [
+        "statistical outlier",
+        "extreme outlier"
+      ],
+      "synonyms": [
+        "anomaly",
+        "exception"
+      ],
+      "etymology": "由 out（外面）+ lie（位於）組成，指圖表上遠離主要群體的異常極端點或傑出異數。",
+      "example": "Verify every measurement before deciding whether to remove an outlier.",
+      "exampleZh": "決定是否剔除離群值前，務必核對每一筆測量紀錄。"
+    },
+    {
+      "id": "aca-027",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "B2",
+      "word": "proportion",
+      "syllables": "pro·por·tion",
+      "phonetic": "/prəˈpɔrʃən/",
+      "phoneticUk": "/prəˈpɔː.ʃən/",
+      "pos": "n.",
+      "meaning": "比例；份額",
+      "definitionEn": "A part or share of a whole expressed relative to the total.",
+      "collocations": [
+        "large proportion",
+        "in proportion to"
+      ],
+      "synonyms": [
+        "ratio",
+        "share"
+      ],
+      "etymology": "源自拉丁文 pro- + portio（份額），描述圓餅圖（pie chart）各區塊占比必備詞。",
+      "example": "A growing proportion of commuters now choose rail over private cars.",
+      "exampleZh": "越來越高比例的通勤族現在選擇鐵路而非自用汽車。"
+    },
+    {
+      "id": "aca-028",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "cluster",
+      "syllables": "clus·ter",
+      "phonetic": "/ˈklʌstɚ/",
+      "phoneticUk": "/ˈklʌs.tər/",
+      "pos": "n.",
+      "meaning": "群聚；叢集",
+      "definitionEn": "A group of similar items, data points, or stars located closely together.",
+      "collocations": [
+        "data cluster",
+        "tech cluster",
+        "star cluster"
+      ],
+      "synonyms": [
+        "group",
+        "bunch"
+      ],
+      "etymology": "源自古英語 clyster（一串果實），資料分析中的分群演算法就是 clustering。",
+      "example": "The scatter plot shows a dense cluster of startups near research parks.",
+      "exampleZh": "散佈圖顯示新創公司密集叢集在研究園區周邊。"
+    },
+    {
+      "id": "aca-029",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "magnitude",
+      "syllables": "mag·ni·tude",
+      "phonetic": "/ˈmægnəˌtud/",
+      "phoneticUk": "/ˈmæɡ.nɪ.tjuːd/",
+      "pos": "n.",
+      "meaning": "量級；規模大小",
+      "definitionEn": "The great size, scale, or importance of an event, earthquake, or effect.",
+      "collocations": [
+        "order of magnitude",
+        "earthquake magnitude"
+      ],
+      "synonyms": [
+        "scale",
+        "extent"
+      ],
+      "etymology": "字根 magn- 源自拉丁文 magnus（巨大的），地震規模與物理數量級都用 magnitude。",
+      "example": "Sensors immediately recorded the exact magnitude of the offshore tremor.",
+      "exampleZh": "感測器立刻記錄下這起外海地震的確切規模。"
+    },
+    {
+      "id": "aca-030",
+      "unit": "Unit 3：圖表解讀與數據趨勢",
+      "cefr": "C1",
+      "word": "increment",
+      "syllables": "in·cre·ment",
+      "phonetic": "/ˈɪŋkrəmənt/",
+      "phoneticUk": "/ˈɪŋ.krə.mənt/",
+      "pos": "n.",
+      "meaning": "增量；遞增幅度",
+      "definitionEn": "A regular small increase in a number, value, or step.",
+      "collocations": [
+        "small increment",
+        "in increments of"
+      ],
+      "synonyms": [
+        "step",
+        "addition"
+      ],
+      "etymology": "與 increase（增加）同源，實驗設計或程式步進常用 in small increments（小幅度遞增）。",
+      "example": "The oven raises temperature by one small increment at a time.",
+      "exampleZh": "這款烤箱每次會以微幅增量調升溫度。",
+      "antonyms": [
+        "decrement"
+      ]
+    },
+    {
+      "id": "aca-031",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "tectonic",
+      "syllables": "tec·ton·ic",
+      "phonetic": "/tɛkˈtɑnɪk/",
+      "phoneticUk": "/tekˈtɒn.ɪk/",
+      "pos": "adj.",
+      "meaning": "地殼板塊構造的",
+      "definitionEn": "Relating to the large moving plates that form the Earth's outer crust.",
+      "collocations": [
+        "tectonic plate",
+        "tectonic shift"
+      ],
+      "synonyms": [
+        "geological"
+      ],
+      "etymology": "源自希臘文 tektōn（工匠、建造者，同 architect），形容塑造山脈與海溝的地殼板塊運動。",
+      "example": "Taiwan's towering central peaks rose from active tectonic plate collisions.",
+      "exampleZh": "台灣巍峨的中央山脈誕生於活躍的地殼板塊碰撞。"
+    },
+    {
+      "id": "aca-032",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "sediment",
+      "syllables": "sed·i·ment",
+      "phonetic": "/ˈsɛdəmənt/",
+      "phoneticUk": "/ˈsed.ɪ.mənt/",
+      "pos": "n.",
+      "meaning": "沉積物；泥沙",
+      "definitionEn": "Small particles of sand, mud, or rock carried by water and deposited at the bottom.",
+      "collocations": [
+        "river sediment",
+        "sediment layer"
+      ],
+      "synonyms": [
+        "deposit",
+        "silt"
+      ],
+      "etymology": "源自拉丁文 sedere（坐下、沉澱），托福地質學閱讀幾乎必考沉積岩與河流泥沙。",
+      "example": "Over millions of years, compressed ocean sediment forms limestone.",
+      "exampleZh": "歷經數百萬年，受壓的海洋沉積物會形成石灰岩。"
+    },
+    {
+      "id": "aca-033",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "permafrost",
+      "syllables": "per·ma·frost",
+      "phonetic": "/ˈpɝməˌfrɔst/",
+      "phoneticUk": "/ˈpɜː.mə.frɒst/",
+      "pos": "n.",
+      "meaning": "永凍土",
+      "definitionEn": "A thick subsurface layer of soil that stays permanently frozen year-round in polar regions.",
+      "collocations": [
+        "thawing permafrost",
+        "Arctic permafrost"
+      ],
+      "synonyms": [
+        "frozen ground"
+      ],
+      "etymology": "由 permanent（永久的）+ frost（霜凍）縮合，是氣候變遷研究高度關注的極地碳庫。",
+      "example": "Thawing permafrost across northern plains can release trapped methane.",
+      "exampleZh": "北方平原永凍土的融解可能會釋放出封存的甲烷。"
+    },
+    {
+      "id": "aca-034",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "arable",
+      "syllables": "ar·a·ble",
+      "phonetic": "/ˈærəbəl/",
+      "phoneticUk": "/ˈær.ə.bəl/",
+      "pos": "adj.",
+      "meaning": "適合耕作的；可耕的",
+      "definitionEn": "Describing land that is fertile and suitable for growing crops.",
+      "collocations": [
+        "arable land",
+        "arable farming"
+      ],
+      "synonyms": [
+        "cultivable",
+        "fertile"
+      ],
+      "etymology": "源自拉丁文 arare（犁田耕地），地理與農業經濟常討論可耕地面積（arable land）。",
+      "example": "Protecting fertile arable land is essential for long-term food security.",
+      "exampleZh": "保護肥沃的可耕地對長期糧食安全至關重要。",
+      "antonyms": [
+        "barren"
+      ]
+    },
+    {
+      "id": "aca-035",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "deforestation",
+      "syllables": "de·for·est·a·tion",
+      "phonetic": "/diˌfɔrəˈsteʃən/",
+      "phoneticUk": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "濫伐森林；毀林",
+      "definitionEn": "The clearing or cutting down of large areas of trees.",
+      "collocations": [
+        "halt deforestation",
+        "tropical deforestation"
+      ],
+      "synonyms": [
+        "clearing"
+      ],
+      "etymology": "由 de-（去除）+ forest（森林）構成，反義詞為 reforestation（重新造林）。",
+      "example": "Satellite monitoring helps countries detect illegal deforestation quickly.",
+      "exampleZh": "衛星監測協助各國迅速偵測非法毀林行為。",
+      "antonyms": [
+        "reforestation"
+      ]
+    },
+    {
+      "id": "aca-036",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C2",
+      "word": "estuary",
+      "syllables": "es·tu·ar·y",
+      "phonetic": "/ˈɛstʃuˌɛrɪ/",
+      "phoneticUk": "/ˈes.tʃu.ə.ri/",
+      "pos": "n.",
+      "meaning": "河口灣；入海口",
+      "definitionEn": "The wide tidal mouth where a freshwater river meets the salty sea.",
+      "collocations": [
+        "coastal estuary",
+        "river estuary"
+      ],
+      "synonyms": [
+        "river mouth",
+        "delta"
+      ],
+      "etymology": "源自拉丁文 aestus（潮汐湧動），淡水與海水交會的河口灣往往孕育極豐富的紅樹林生態。",
+      "example": "Migratory birds stop each autumn to feed along the sheltered estuary.",
+      "exampleZh": "候鳥每年秋天都會停留在避風的河口灣覓食。"
+    },
+    {
+      "id": "aca-037",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "geothermal",
+      "syllables": "ge·o·ther·mal",
+      "phonetic": "/ˌdʒioˈθɝməl/",
+      "phoneticUk": "/ˌdʒiː.əʊˈθɜː.məl/",
+      "pos": "adj.",
+      "meaning": "地熱的",
+      "definitionEn": "Relating to natural heat produced deep beneath the Earth's surface.",
+      "collocations": [
+        "geothermal energy",
+        "geothermal spring"
+      ],
+      "synonyms": [],
+      "etymology": "由希臘文 geo-（地球）+ thermos（熱，同 thermometer 溫度計）合成，宜蘭清水地熱即為經典例子。",
+      "example": "Iceland generates most of its heating from clean geothermal springs.",
+      "exampleZh": "冰島絕大多數的暖氣都來自潔淨的地熱溫泉。"
+    },
+    {
+      "id": "aca-038",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C2",
+      "word": "aquifer",
+      "syllables": "aq·ui·fer",
+      "phonetic": "/ˈækwəfɚ/",
+      "phoneticUk": "/ˈæk.wɪ.fər/",
+      "pos": "n.",
+      "meaning": "含水層；地下水層",
+      "definitionEn": "An underground layer of porous rock or gravel that stores groundwater.",
+      "collocations": [
+        "underground aquifer",
+        "deplete an aquifer"
+      ],
+      "synonyms": [
+        "water table"
+      ],
+      "etymology": "由拉丁文 aqua（水）+ ferre（承載）組成，字面意思是「地下蓄水載體」。",
+      "example": "Rainwater gardens help recharge the city's underground aquifer.",
+      "exampleZh": "雨水花園有助於補充城市的地下含水層。"
+    },
+    {
+      "id": "aca-039",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "erosion",
+      "syllables": "e·ro·sion",
+      "phonetic": "/ɪˈroʒən/",
+      "phoneticUk": "/ɪˈrəʊ.ʒən/",
+      "pos": "n.",
+      "meaning": "侵蝕；水土流失",
+      "definitionEn": "The gradual wearing away of rock or soil by wind, rain, or ocean waves.",
+      "collocations": [
+        "soil erosion",
+        "coastal erosion"
+      ],
+      "synonyms": [
+        "wearing away"
+      ],
+      "etymology": "源自拉丁文 e-（向外）+ rodere（啃咬，同 rodent 囓齒動物），形容風雨日復一日「啃蝕」岩石！",
+      "example": "Deep tree roots anchor hillside soil and slow down rain erosion.",
+      "exampleZh": "深植的樹根能穩固山坡土壤並減緩雨水侵蝕。"
+    },
+    {
+      "id": "aca-040",
+      "unit": "Unit 4：地球科學與自然生態",
+      "cefr": "C1",
+      "word": "botanical",
+      "syllables": "bo·tan·i·cal",
+      "phonetic": "/bəˈtænɪkəl/",
+      "phoneticUk": "/bəˈtæn.ɪ.kəl/",
+      "pos": "adj.",
+      "meaning": "植物學的",
+      "definitionEn": "Relating to plants and the scientific study of plant life.",
+      "collocations": [
+        "botanical garden",
+        "botanical specimen"
+      ],
+      "synonyms": [
+        "floral",
+        "plant"
+      ],
+      "etymology": "源自希臘文 botanē（草木植物），台北植物園的英文就是 Taipei Botanical Garden。",
+      "example": "Researchers catalog rare alpine orchids inside the botanical garden.",
+      "exampleZh": "研究人員在植物園裡為珍稀高山蘭花建檔。"
+    },
+    {
+      "id": "aca-041",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "artifact",
+      "syllables": "ar·ti·fact",
+      "phonetic": "/ˈɑrtəˌfækt/",
+      "phoneticUk": "/ˈɑː.tɪ.fækt/",
+      "pos": "n.",
+      "meaning": "歷史文物；人工製品",
+      "definitionEn": "An object made by humans in the past that holds historical or cultural value.",
+      "collocations": [
+        "ancient artifact",
+        "cultural artifact"
+      ],
+      "synonyms": [
+        "relic",
+        "object"
+      ],
+      "etymology": "源自拉丁文 ars（技藝）+ factum（製造物），博物館陳列的千年陶器與玉器皆稱 artifact。",
+      "example": "Curators carefully preserved the bronze artifact inside a climate case.",
+      "exampleZh": "策展人將這件青銅文物細心保存在恆溫恆濕展櫃中。"
+    },
+    {
+      "id": "aca-042",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "dynasty",
+      "syllables": "dy·nas·ty",
+      "phonetic": "/ˈdaɪnəstɪ/",
+      "phoneticUk": "/ˈdɪn.ə.sti/",
+      "pos": "n.",
+      "meaning": "朝代；王朝",
+      "definitionEn": "A long line of rulers belonging to the same royal family.",
+      "collocations": [
+        "Tang dynasty",
+        "ruling dynasty"
+      ],
+      "synonyms": [
+        "regime",
+        "era"
+      ],
+      "etymology": "源自希臘文 dynasteia（權力、統治，同 dynamic），歷史課討論歷代王朝必備詞。",
+      "example": "Poetry and maritime trade flourished during the Tang dynasty.",
+      "exampleZh": "詩歌與海上貿易在唐朝時期蓬勃發展。"
+    },
+    {
+      "id": "aca-043",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "manuscript",
+      "syllables": "man·u·script",
+      "phonetic": "/ˈmænjəˌskrɪpt/",
+      "phoneticUk": "/ˈmæn.jə.skrɪpt/",
+      "pos": "n.",
+      "meaning": "手稿；原稿",
+      "definitionEn": "A book, letter, or paper written by hand or typed prior to publication.",
+      "collocations": [
+        "ancient manuscript",
+        "submit a manuscript"
+      ],
+      "synonyms": [
+        "draft",
+        "script"
+      ],
+      "etymology": "由拉丁文 manus（手）+ scriptus（書寫）組成，字面就是「親手寫下的手稿」！",
+      "example": "Scholars digitized the fragile sixteenth-century manuscript for public access.",
+      "exampleZh": "學者將脆弱的十六世紀手稿數位化以供大眾查閱。"
+    },
+    {
+      "id": "aca-044",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "inscription",
+      "syllables": "in·scrip·tion",
+      "phonetic": "/ɪnˈskrɪpʃən/",
+      "phoneticUk": "/ɪnˈskrɪp.ʃən/",
+      "pos": "n.",
+      "meaning": "碑文；銘文；題字",
+      "definitionEn": "Words carved or engraved onto stone, metal, coins, or monuments.",
+      "collocations": [
+        "stone inscription",
+        "ancient inscription"
+      ],
+      "synonyms": [
+        "engraving",
+        "carving"
+      ],
+      "etymology": "由 in-（刻入）+ script（書寫）構成，考古學家常靠石碑銘文還原古代歷史。",
+      "example": "The faded stone inscription recorded the exact year the bridge was built.",
+      "exampleZh": "斑駁的石碑銘文記載了這座橋建造的確切年份。"
+    },
+    {
+      "id": "aca-045",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "chronicle",
+      "syllables": "chron·i·cle",
+      "phonetic": "/ˈkrɑnɪkəl/",
+      "phoneticUk": "/ˈkrɒn.ɪ.kəl/",
+      "pos": "n.",
+      "meaning": "編年史；年代紀實",
+      "definitionEn": "A factual written record of historical events arranged in time order.",
+      "collocations": [
+        "historical chronicle",
+        "chronicle of events"
+      ],
+      "synonyms": [
+        "annals",
+        "record"
+      ],
+      "etymology": "字根 chron- 意為「時間」（同 chronic），指按時間先後忠實記載歷史的文獻。",
+      "example": "Her memoir serves as a vivid chronicle of post-war island life.",
+      "exampleZh": "她的回憶錄成為戰後海島生活生動的時代紀實。"
+    },
+    {
+      "id": "aca-046",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "B2",
+      "word": "migration",
+      "syllables": "mi·gra·tion",
+      "phonetic": "/maɪˈgreʃən/",
+      "phoneticUk": "/maɪˈɡreɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "遷徙；移民流動",
+      "definitionEn": "The movement of people or seasonal animals from one region to another.",
+      "collocations": [
+        "bird migration",
+        "human migration",
+        "seasonal migration"
+      ],
+      "synonyms": [
+        "relocation",
+        "movement"
+      ],
+      "etymology": "源自拉丁文 migrare（遷移），既用於生物學的候鳥遷徙，也用於歷史學的人口移動。",
+      "example": "Warm autumn winds guide butterflies during their southward migration.",
+      "exampleZh": "溫暖的秋風引導蝴蝶展開向南遷徙之旅。"
+    },
+    {
+      "id": "aca-047",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "renaissance",
+      "syllables": "ren·ais·sance",
+      "phonetic": "/ˈrɛnəˌsɑns/",
+      "phoneticUk": "/rɪˈneɪ.səns/",
+      "pos": "n.",
+      "meaning": "文藝復興；文化復興",
+      "definitionEn": "A vibrant revival of art, literature, and learning.",
+      "collocations": [
+        "cultural renaissance",
+        "urban renaissance"
+      ],
+      "synonyms": [
+        "revival",
+        "rebirth"
+      ],
+      "etymology": "源自法文 re-（再次）+ naissance（誕生），字面意思是「重生、復興」。",
+      "example": "Independent bookstores sparked a quiet literary renaissance downtown.",
+      "exampleZh": "獨立書店在市中心點燃了一場寧靜的文學復興。",
+      "antonyms": [
+        "decline"
+      ]
+    },
+    {
+      "id": "aca-048",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "antiquity",
+      "syllables": "an·tiq·ui·ty",
+      "phonetic": "/ænˈtɪkwətɪ/",
+      "phoneticUk": "/ænˈtɪk.wə.ti/",
+      "pos": "n.",
+      "meaning": "古代；古物",
+      "definitionEn": "The distant ancient past, especially before the Middle Ages.",
+      "collocations": [
+        "classical antiquity",
+        "relic of antiquity"
+      ],
+      "synonyms": [
+        "ancient times"
+      ],
+      "etymology": "源自拉丁文 antiquus（古老的，同 antique 古董），指遙遠的古典古代時期。",
+      "example": "Trade routes across the Mediterranean thrived throughout classical antiquity.",
+      "exampleZh": "橫跨地中海的貿易航線在古典古代時期極為興盛。",
+      "antonyms": [
+        "modernity"
+      ]
+    },
+    {
+      "id": "aca-049",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "excavation",
+      "syllables": "ex·ca·va·tion",
+      "phonetic": "/ˌɛkskəˈveʃən/",
+      "phoneticUk": "/ˌek.skəˈveɪ.ʃən/",
+      "pos": "n.",
+      "meaning": "考古挖掘；開挖",
+      "definitionEn": "The careful digging of an archaeological site to uncover buried history.",
+      "collocations": [
+        "archaeological excavation",
+        "excavation site"
+      ],
+      "synonyms": [
+        "dig"
+      ],
+      "etymology": "由 ex-（向外）+ cavus（洞穴，同 cave）構成，指考古團隊細心發掘地底遺址。",
+      "example": "The careful excavation uncovered pottery fragments over two thousand years old.",
+      "exampleZh": "細心的考古挖掘出土了超過兩千年歷史的陶器碎片。"
+    },
+    {
+      "id": "aca-050",
+      "unit": "Unit 5：歷史人文與考古研究",
+      "cefr": "C1",
+      "word": "maritime",
+      "syllables": "mar·i·time",
+      "phonetic": "/ˈmærəˌtaɪm/",
+      "phoneticUk": "/ˈmær.ɪ.taɪm/",
+      "pos": "adj.",
+      "meaning": "海事的；海洋貿易的",
+      "definitionEn": "Connected with the sea, shipping, and ocean trade.",
+      "collocations": [
+        "maritime trade",
+        "maritime history",
+        "maritime museum"
+      ],
+      "synonyms": [
+        "nautical",
+        "coastal"
+      ],
+      "etymology": "源自拉丁文 mare（大海，同 marine），歷史研究常探討東亞海洋貿易史（maritime history）。",
+      "example": "Ancient maps trace busy maritime trade routes linking Asian ports.",
+      "exampleZh": "古地圖勾勒出連結亞洲各港口的繁忙海事貿易路線。",
+      "antonyms": [
+        "inland"
+      ]
+    },
+    {
+      "id": "aca-051",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C2",
+      "word": "unequivocal",
+      "syllables": "un·e·quiv·o·cal",
+      "phonetic": "/ˌʌnɪˈkwɪvəkəl/",
+      "phoneticUk": "/ˌʌn.ɪˈkwɪv.ə.kəl/",
+      "pos": "adj.",
+      "meaning": "明確無誤的；毫不含糊的",
+      "definitionEn": "Leaving no doubt whatsoever; expressed with complete clarity.",
+      "collocations": [
+        "unequivocal support",
+        "unequivocal answer"
+      ],
+      "synonyms": [
+        "unambiguous",
+        "clear"
+      ],
+      "etymology": "由 un-（不）+ equi-（相同）+ voc（聲音）組成，沒有兩種含糊說法，即「斬釘截鐵明確的」。",
+      "example": "The committee issued an unequivocal statement backing academic freedom.",
+      "exampleZh": "委員會發表了毫不含糊的聲明支持學術自由。",
+      "antonyms": [
+        "ambiguous",
+        "vague"
+      ]
+    },
+    {
+      "id": "aca-052",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C2",
+      "word": "esoteric",
+      "syllables": "es·o·ter·ic",
+      "phonetic": "/ˌɛsəˈtɛrɪk/",
+      "phoneticUk": "/ˌes.əˈter.ɪk/",
+      "pos": "adj.",
+      "meaning": "艱深冷門的；僅少數內行懂的",
+      "definitionEn": "Intended for or understood by only a small group with specialized knowledge.",
+      "collocations": [
+        "esoteric jargon",
+        "esoteric topic"
+      ],
+      "synonyms": [
+        "obscure",
+        "arcane"
+      ],
+      "etymology": "源自希臘文 esōterikos（內部的），原指僅傳授給少數核心弟子的深奧學問。",
+      "example": "Great science communicators turn esoteric equations into clear stories.",
+      "exampleZh": "傑出的科普作家能把艱深冷門的方程式化為易懂故事。",
+      "antonyms": [
+        "mainstream",
+        "accessible"
+      ]
+    },
+    {
+      "id": "aca-053",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C1",
+      "word": "succinct",
+      "syllables": "suc·cinct",
+      "phonetic": "/səkˈsɪŋkt/",
+      "phoneticUk": "/səkˈsɪŋkt/",
+      "pos": "adj.",
+      "meaning": "簡明扼要的",
+      "definitionEn": "Expressed clearly in very few well-chosen words.",
+      "collocations": [
+        "succinct summary",
+        "be succinct"
+      ],
+      "synonyms": [
+        "concise",
+        "brief"
+      ],
+      "etymology": "源自拉丁文 sub-（從下）+ cingere（束緊腰帶），比喻把長袍束緊俐落行動，寫作精簡不拖泥帶水！",
+      "example": "Her succinct three-sentence summary captured the entire debate.",
+      "exampleZh": "她簡明扼要的三句總結精準抓住了整場辯論的核心。",
+      "antonyms": [
+        "wordy",
+        "verbose"
+      ]
+    },
+    {
+      "id": "aca-054",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C2",
+      "word": "capricious",
+      "syllables": "ca·pri·cious",
+      "phonetic": "/kəˈprɪʃəs/",
+      "phoneticUk": "/kəˈprɪʃ.əs/",
+      "pos": "adj.",
+      "meaning": "反覆無常的；多變的",
+      "definitionEn": "Changing mood, behavior, or weather suddenly and unpredictably.",
+      "collocations": [
+        "capricious weather",
+        "capricious market"
+      ],
+      "synonyms": [
+        "fickle",
+        "unpredictable"
+      ],
+      "etymology": "源自義大利文 capra（山羊），形容像山羊在山坡上突然跳來跳去般難以捉摸！",
+      "example": "Pack layers when hiking in capricious high-mountain weather.",
+      "exampleZh": "在多變的高山氣候裡健行，務必採洋蔥式穿搭。",
+      "antonyms": [
+        "steady",
+        "consistent"
+      ]
+    },
+    {
+      "id": "aca-055",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C2",
+      "word": "lucid",
+      "syllables": "lu·cid",
+      "phonetic": "/ˈlusɪd/",
+      "phoneticUk": "/ˈluː.sɪd/",
+      "pos": "adj.",
+      "meaning": "條理清晰的；頭腦明晰的",
+      "definitionEn": "Clear, logical, and effortless to understand.",
+      "collocations": [
+        "lucid explanation",
+        "lucid prose"
+      ],
+      "synonyms": [
+        "clear",
+        "coherent"
+      ],
+      "etymology": "字根 luc- 源自拉丁文 lux（光），稱讚文章或演講如透亮光線般清晰易懂。",
+      "example": "The professor gave a lucid explanation of quantum entanglement.",
+      "exampleZh": "教授對量子糾纏做出了一番極為清晰的解說。",
+      "antonyms": [
+        "muddled",
+        "obscure"
+      ]
+    },
+    {
+      "id": "aca-056",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C2",
+      "word": "salient",
+      "syllables": "sa·lient",
+      "phonetic": "/ˈseljənt/",
+      "phoneticUk": "/ˈseɪ.li.ənt/",
+      "pos": "adj.",
+      "meaning": "最顯著的；突出的",
+      "definitionEn": "Most noticeable, prominent, or important among several points.",
+      "collocations": [
+        "salient point",
+        "salient feature"
+      ],
+      "synonyms": [
+        "prominent",
+        "notable"
+      ],
+      "etymology": "源自拉丁文 salire（跳躍），形容一個關鍵重點像從頁面「躍然而出」般醒目！",
+      "example": "Highlight the three most salient points at the top of your brief.",
+      "exampleZh": "在摘要最上方標出三個最顯著的重點。",
+      "antonyms": [
+        "minor"
+      ]
+    },
+    {
+      "id": "aca-057",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C2",
+      "word": "tenuous",
+      "syllables": "ten·u·ous",
+      "phonetic": "/ˈtɛnjuəs/",
+      "phoneticUk": "/ˈten.ju.əs/",
+      "pos": "adj.",
+      "meaning": "薄弱的；站不住腳的",
+      "definitionEn": "Very weak, thin, or uncertain, especially of an argument or connection.",
+      "collocations": [
+        "tenuous link",
+        "tenuous evidence"
+      ],
+      "synonyms": [
+        "weak",
+        "flimsy"
+      ],
+      "etymology": "源自拉丁文 tenuis（纖細、稀薄），GRE 評論文章常批評證據不足的推論是 tenuous link。",
+      "example": "Critics pointed out the tenuous connection between the two variables.",
+      "exampleZh": "評論者指出了這兩個變項之間相當薄弱的關聯。",
+      "antonyms": [
+        "solid",
+        "strong"
+      ]
+    },
+    {
+      "id": "aca-058",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C1",
+      "word": "pervasive",
+      "syllables": "per·va·sive",
+      "phonetic": "/pɚˈvesɪv/",
+      "phoneticUk": "/pəˈveɪ.sɪv/",
+      "pos": "adj.",
+      "meaning": "普遍滲透的；無處不在的",
+      "definitionEn": "Spreading widely and present throughout an entire area or society.",
+      "collocations": [
+        "pervasive influence",
+        "pervasive issue"
+      ],
+      "synonyms": [
+        "widespread",
+        "ubiquitous"
+      ],
+      "etymology": "由拉丁文 per-（貫穿）+ vadere（走遍）組成，形容某種影響力深入每個角落。",
+      "example": "Short-form videos now exert a pervasive influence on daily habits.",
+      "exampleZh": "短影音如今對日常習慣產生了無所不在的滲透影響。",
+      "antonyms": [
+        "localized"
+      ]
+    },
+    {
+      "id": "aca-059",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C2",
+      "word": "astute",
+      "syllables": "as·tute",
+      "phonetic": "/əˈstut/",
+      "phoneticUk": "/əˈstjuːt/",
+      "pos": "adj.",
+      "meaning": "敏銳精明的；具洞察力的",
+      "definitionEn": "Able to quickly understand complex situations and spot smart advantages.",
+      "collocations": [
+        "astute observer",
+        "astute decision"
+      ],
+      "synonyms": [
+        "shrewd",
+        "perceptive"
+      ],
+      "etymology": "源自拉丁文 astutus（機智靈敏的），高度稱讚分析者或決策者的精準眼光。",
+      "example": "An astute reader quickly noticed the quiet clue in chapter one.",
+      "exampleZh": "敏銳的讀者迅速察覺了第一章裡埋下的伏筆。",
+      "antonyms": [
+        "naive"
+      ]
+    },
+    {
+      "id": "aca-060",
+      "unit": "Unit 6：GRE 進階思辨形容詞",
+      "cefr": "C1",
+      "word": "verifiable",
+      "syllables": "ver·i·fi·a·ble",
+      "phonetic": "/ˈvɛrəˌfaɪəbəl/",
+      "phoneticUk": "/ˈver.ɪ.faɪ.ə.bəl/",
+      "pos": "adj.",
+      "meaning": "可查證的；可核實的",
+      "definitionEn": "Able to be checked or proven true using independent facts or records.",
+      "collocations": [
+        "verifiable facts",
+        "independently verifiable"
+      ],
+      "synonyms": [
+        "provable",
+        "confirmable"
+      ],
+      "etymology": "字根 ver- 源自拉丁文 verus（真實，同 verdict），學術論文強調所有數據皆須可受獨立查證（verifiable）。",
+      "example": "Academic journals require claims to be backed by verifiable sources.",
+      "exampleZh": "學術期刊要求所有論點都必須有可查證的資料來源佐證。",
+      "antonyms": [
+        "unfounded",
+        "unproven"
+      ]
+    }
+  ]
+}

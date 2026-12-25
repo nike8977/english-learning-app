@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="樂學英文" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <title>樂學英文｜分級單字與文法學習 App</title>
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="top-bar__inner">
+        <button type="button" id="btn-home-brand" class="brand-btn" aria-label="返回首頁">
+          <span class="brand-btn__icon" aria-hidden="true">📘</span>
+          <span class="brand-btn__text">
+            <span class="brand-btn__title">樂學英文</span>
+            <span class="brand-btn__sub">分級單字 × 文法教室</span>
+          </span>
+        </button>
+
+        <div class="top-bar__actions">
+          <button type="button" id="btn-nav-search" class="pill-btn pill-btn--ghost" aria-label="雙語詞典搜尋">
+            <span aria-hidden="true">🔍</span>
+            <span>詞典</span>
+          </button>
+          <button type="button" id="btn-nav-games" class="pill-btn pill-btn--ghost" aria-label="文字挑戰館">
+            <span aria-hidden="true">🎮</span>
+            <span>挑戰</span>
+          </button>
+          <button type="button" id="btn-nav-grammar" class="pill-btn pill-btn--ghost" aria-label="文法教學">
+            <span aria-hidden="true">📖</span>
+            <span>文法</span>
+          </button>
+          <button type="button" id="btn-nav-saved" class="pill-btn pill-btn--ghost" aria-label="我的收藏單字本">
+            <span aria-hidden="true">🔖</span>
+            <span>收藏</span>
+          </button>
+          <button
+            type="button"
+            id="btn-speech-rate"
+            class="pill-btn pill-btn--rate"
+            aria-label="切換朗讀語速"
+            title="切換正常或慢速朗讀"
+          >
+            <span class="pill-btn__icon" aria-hidden="true">🔊</span>
+            <span id="speech-rate-label">正常 1.0x</span>
+          </button>
+          <button
+            type="button"
+            id="btn-theme-toggle"
+            class="pill-btn pill-btn--ghost"
+            aria-label="切換深色或淺色模式"
+            title="切換深淺色主題"
+          >
+            <span id="theme-toggle-label">🌙 深色</span>
+          </button>
+          <button type="button" id="btn-back-home" class="pill-btn pill-btn--ghost hidden">
+            ← 回首頁
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-main" class="main-container" tabindex="-1">
+      <div class="loading-state" role="status" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>正在載入題庫資料...</p>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <p>學習進度、文法紀錄與錯題本皆自動儲存於本機瀏覽器（無須登入）</p>
+    </footer>
+  </div>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

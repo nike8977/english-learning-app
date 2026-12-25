@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="樂學英文 App 圖示">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(86, 118)">
+    <path d="M170 36 C128 10, 56 8, 12 24 L12 248 C56 232, 128 234, 170 260 Z" fill="url(#page)" opacity="0.96"/>
+    <path d="M170 36 C212 10, 284 8, 328 24 L328 248 C284 232, 212 234, 170 260 Z" fill="url(#page)" opacity="0.88"/>
+    <rect x="166" y="34" width="8" height="226" rx="4" fill="#93c5fd"/>
+    <rect x="44" y="76" width="90" height="14" rx="7" fill="#2563eb" opacity="0.85"/>
+    <rect x="44" y="112" width="72" height="12" rx="6" fill="#3b82f6" opacity="0.55"/>
+    <rect x="44" y="144" width="82" height="12" rx="6" fill="#3b82f6" opacity="0.4"/>
+    <rect x="204" y="76" width="90" height="14" rx="7" fill="#1d4ed8" opacity="0.85"/>
+    <rect x="204" y="112" width="74" height="12" rx="6" fill="#3b82f6" opacity="0.55"/>
+    <rect x="204" y="144" width="84" height="12" rx="6" fill="#3b82f6" opacity="0.4"/>
+  </g>
+  <circle cx="384" cy="122" r="46" fill="#f59e0b"/>
+  <text x="384" y="137" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#0f172a">A+</text>
+</svg>
