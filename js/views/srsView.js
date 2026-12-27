@@ -3,7 +3,7 @@ import {
   startShadowingSession,
   stopShadowingSession,
 } from '../recognition.js';
-import { getRate, speakText } from '../speech.js';
+import { getRate, speakWithToast, updateRateLabelsIn } from '../speech.js';
 import { SRS_QUALITY, previewSrsIntervals } from '../srs.js';
 import {
   getDueSrsEntries,
@@ -27,20 +27,12 @@ export function mountSrsView(
     revealed: false,
     blindListening: false,
     reviewedCount: 0,
-    requeuedCount: 0,
     isListening: false,
     shadowResult: null,
   };
 
   function currentItem() {
     return localState.queue[0] || null;
-  }
-
-  function triggerSpeak(text, accent = 'US') {
-    const res = speakText(text, { accent });
-    if (!res.ok && res.reason === 'unsupported') {
-      onShowToast('此瀏覽器不支援語音朗讀功能。');
-    }
   }
 
   function gradeCurrent(quality) {
@@ -63,7 +55,6 @@ export function mountSrsView(
       // 對標 Anki 學習步驟：同一輪隔 3~4 張即再次跳出重測，避免未複習完就離開而忘光
       const insertAt = Math.min(localState.queue.length, 4);
       localState.queue.splice(insertAt, 0, { ...item, srsCard: nextCard });
-      localState.requeuedCount += 1;
       onShowToast(`「${item.word.word}」將在幾題後再次出現，趁熱強化記憶！`);
     } else {
       localState.reviewedCount += 1;
@@ -287,14 +278,16 @@ export function mountSrsView(
       localState.blindListening = !localState.blindListening;
       render();
       if (localState.blindListening && !localState.revealed) {
-        triggerSpeak(word.word, 'US');
+        speakWithToast(word.word, onShowToast, { accent: 'US' });
       }
     });
 
     container.querySelectorAll('[data-speak]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        triggerSpeak(btn.getAttribute('data-speak'), btn.getAttribute('data-accent') || 'US');
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast, {
+          accent: btn.getAttribute('data-accent') || 'US',
+        });
       });
     });
 
@@ -349,10 +342,7 @@ export function mountSrsView(
 
   return {
     refreshRateUI() {
-      const rateLabel = getRate() === 0.7 ? '慢速 0.7x' : '正常 1.0x';
-      container.querySelectorAll('[data-rate-text]').forEach((el) => {
-        el.textContent = rateLabel;
-      });
+      updateRateLabelsIn(container);
     },
     destroy() {
       stopShadowingSession();

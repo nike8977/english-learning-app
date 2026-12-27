@@ -10,7 +10,7 @@ import {
   recordStudyActivity,
   setWordStatus,
 } from '../storage.js';
-import { getRate, speakText } from '../speech.js';
+import { getRate, speakWithToast, updateRateLabelsIn } from '../speech.js';
 import {
   escapeHtml,
   getCefrBadgeHtml,
@@ -180,13 +180,6 @@ export function mountFlashcardView(
     }
 
     render();
-  }
-
-  function triggerSpeak(text, accent = 'US') {
-    const result = speakText(text, { accent });
-    if (!result.ok && result.reason === 'unsupported') {
-      onShowToast('此瀏覽器不支援語音朗讀功能。');
-    }
   }
 
   function render() {
@@ -546,14 +539,18 @@ export function mountFlashcardView(
     container.querySelectorAll('[data-speak-word]').forEach((btn) => {
       btn.addEventListener('click', (event) => {
         event.stopPropagation();
-        triggerSpeak(btn.getAttribute('data-speak-word'), btn.getAttribute('data-accent') || 'US');
+        speakWithToast(btn.getAttribute('data-speak-word'), onShowToast, {
+          accent: btn.getAttribute('data-accent') || 'US',
+        });
       });
     });
 
     container.querySelectorAll('[data-speak-example]').forEach((btn) => {
       btn.addEventListener('click', (event) => {
         event.stopPropagation();
-        triggerSpeak(btn.getAttribute('data-speak-example'), btn.getAttribute('data-accent') || 'US');
+        speakWithToast(btn.getAttribute('data-speak-example'), onShowToast, {
+          accent: btn.getAttribute('data-accent') || 'US',
+        });
       });
     });
 
@@ -562,7 +559,9 @@ export function mountFlashcardView(
       localState.hideExampleText = !localState.hideExampleText;
       render();
       if (localState.hideExampleText && localState.deck[localState.currentIndex]) {
-        triggerSpeak(localState.deck[localState.currentIndex].example, 'US');
+        speakWithToast(localState.deck[localState.currentIndex].example, onShowToast, {
+          accent: 'US',
+        });
       }
     });
 
@@ -674,10 +673,7 @@ export function mountFlashcardView(
 
   return {
     refreshRateUI() {
-      const rateLabel = getRate() === 0.7 ? '慢速 0.7x' : '正常 1.0x';
-      container.querySelectorAll('[data-rate-text]').forEach((el) => {
-        el.textContent = rateLabel;
-      });
+      updateRateLabelsIn(container);
     },
     destroy() {
       stopShadowingSession();

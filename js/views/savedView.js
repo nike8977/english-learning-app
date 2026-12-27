@@ -1,5 +1,5 @@
 import { getSavedWords, toggleSavedWord } from '../storage.js';
-import { speakText } from '../speech.js';
+import { speakWithToast } from '../speech.js';
 import { escapeHtml, getCefrBadgeHtml } from '../utils.js';
 
 export function mountSavedView(
@@ -125,12 +125,9 @@ export function mountSavedView(
     container.querySelectorAll('[data-speak]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const res = speakText(btn.getAttribute('data-speak'), {
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast, {
           accent: btn.getAttribute('data-accent') || 'US',
         });
-        if (!res.ok && res.reason === 'unsupported') {
-          onShowToast('此瀏覽器不支援語音朗讀功能。');
-        }
       });
     });
 

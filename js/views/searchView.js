@@ -1,10 +1,11 @@
 import {
   clearRecentLookups,
+  getAllProgressMap,
   getLevelProgress,
   getRecentLookups,
   setWordStatus,
 } from '../storage.js';
-import { speakText } from '../speech.js';
+import { speakWithToast } from '../speech.js';
 import {
   escapeHtml,
   getCefrBadgeHtml,
@@ -12,6 +13,7 @@ import {
 } from '../utils.js';
 
 const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const SEARCH_PAGE_SIZE = 36;
 
 export function mountSearchView(
   container,
@@ -28,46 +30,58 @@ export function mountSearchView(
     query: initialQuery,
     levelFilter: 'ALL',
     cefrFilter: 'ALL',
+    visibleLimit: SEARCH_PAGE_SIZE,
   };
 
-  const entryLookupMap = new Map(
-    allEntries.map((e) => [`${e.levelMeta.id}::${e.word.id}`, e])
-  );
+  const entryLookupMap = new Map();
+  const levelCountMap = new Map();
+  const cefrCountMap = new Map();
+  const indexedEntries = allEntries.map((entry) => {
+    const { levelMeta, word } = entry;
+    const levelId = levelMeta.id;
+    const cefr = String(word.cefr || '').toUpperCase();
+    entryLookupMap.set(`${levelId}::${word.id}`, entry);
+    levelCountMap.set(levelId, (levelCountMap.get(levelId) || 0) + 1);
+    if (cefr) cefrCountMap.set(cefr, (cefrCountMap.get(cefr) || 0) + 1);
+
+    const haystack = [
+      word.word,
+      word.meaning,
+      word.definitionEn || '',
+      word.etymology || '',
+      word.phonetic,
+      word.pos,
+      word.unit,
+      word.example,
+      word.exampleZh,
+      ...(Array.isArray(word.collocations) ? word.collocations : []),
+      ...(Array.isArray(word.synonyms) ? word.synonyms : []),
+      ...(Array.isArray(word.antonyms) ? word.antonyms : []),
+    ]
+      .join('\n')
+      .toLowerCase();
+
+    return { entry, levelId, cefr, haystack };
+  });
+
+  let lastShownEntries = [];
 
   function getFilteredEntries() {
     const q = localState.query.trim().toLowerCase();
-    return allEntries.filter(({ levelMeta, word }) => {
-      if (localState.levelFilter !== 'ALL' && levelMeta.id !== localState.levelFilter) {
-        return false;
+    const results = [];
+    for (const item of indexedEntries) {
+      if (localState.levelFilter !== 'ALL' && item.levelId !== localState.levelFilter) {
+        continue;
       }
-      if (localState.cefrFilter !== 'ALL' && String(word.cefr || '').toUpperCase() !== localState.cefrFilter) {
-        return false;
+      if (localState.cefrFilter !== 'ALL' && item.cefr !== localState.cefrFilter) {
+        continue;
       }
-      if (!q) return true;
-      const inCollocations = Array.isArray(word.collocations)
-        ? word.collocations.some((c) => c.toLowerCase().includes(q))
-        : false;
-      const inSynonyms = Array.isArray(word.synonyms)
-        ? word.synonyms.some((s) => s.toLowerCase().includes(q))
-        : false;
-      const inAntonyms = Array.isArray(word.antonyms)
-        ? word.antonyms.some((a) => a.toLowerCase().includes(q))
-        : false;
-      return (
-        word.word.toLowerCase().includes(q) ||
-        word.meaning.toLowerCase().includes(q) ||
-        String(word.definitionEn || '').toLowerCase().includes(q) ||
-        String(word.etymology || '').toLowerCase().includes(q) ||
-        word.phonetic.toLowerCase().includes(q) ||
-        word.pos.toLowerCase().includes(q) ||
-        word.unit.toLowerCase().includes(q) ||
-        word.example.toLowerCase().includes(q) ||
-        word.exampleZh.toLowerCase().includes(q) ||
-        inCollocations ||
-        inSynonyms ||
-        inAntonyms
-      );
-    });
+      if (q && !item.haystack.includes(q)) {
+        continue;
+      }
+      results.push(item.entry);
+    }
+    return results;
   }
 
   function renderRecentBar() {
@@ -136,17 +150,17 @@ export function mountSearchView(
     }
 
     const filtered = getFilteredEntries();
-    const displayLimit =
-      localState.query.trim() || localState.cefrFilter !== 'ALL'
-        ? filtered.length
-        : Math.min(filtered.length, 40);
-    const shown = filtered.slice(0, displayLimit);
+    const shown = filtered.slice(0, localState.visibleLimit);
+    lastShownEntries = shown;
 
     if (countLabel) {
-      countLabel.textContent =
-        localState.query.trim() || localState.cefrFilter !== 'ALL' || localState.levelFilter !== 'ALL'
-          ? `找到 ${filtered.length} 筆符合的單字`
-          : `全站共收錄 ${filtered.length} 字（預設顯示前 ${shown.length} 筆，輸入關鍵字或選 CEFR 即時篩選）`;
+      const hasFilter =
+        localState.query.trim() ||
+        localState.cefrFilter !== 'ALL' ||
+        localState.levelFilter !== 'ALL';
+      countLabel.textContent = hasFilter
+        ? `找到 ${filtered.length} 筆符合的單字`
+        : `全站共收錄 ${filtered.length} 字（預設顯示前 ${shown.length} 筆，輸入關鍵字或選 CEFR 即時篩選）`;
     }
 
     if (shown.length === 0) {
@@ -178,12 +192,27 @@ export function mountSearchView(
       return;
     }
 
+    const allProgress = getAllProgressMap();
+    const paginationHtml =
+      shown.length < filtered.length
+        ? `
+          <div class="hub-pagination-wrap">
+            <button type="button" id="btn-search-load-more" class="btn btn--soft">
+              展開更多結果（已顯示 ${shown.length} / ${filtered.length} 筆）
+            </button>
+            <button type="button" id="btn-search-show-all" class="pill-btn pill-btn--ghost">
+              顯示全部
+            </button>
+          </div>
+        `
+        : '';
+
     resultsWrap.innerHTML = `
       <div class="word-preview-grid">
         ${shown
           .map(({ levelMeta, word }, idx) => {
-            const progress = getLevelProgress(levelMeta.id);
-            const status = progress[word.id] || null;
+            const levelMap = allProgress[levelMeta.id];
+            const status = levelMap && typeof levelMap === 'object' ? levelMap[word.id] || null : null;
 
             return `
               <article class="word-card">
@@ -265,52 +294,8 @@ export function mountSearchView(
           })
           .join('')}
       </div>
+      ${paginationHtml}
     `;
-
-    resultsWrap.querySelectorAll('[data-speak]').forEach((btn) => {
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const res = speakText(btn.getAttribute('data-speak'), {
-          accent: btn.getAttribute('data-accent') || 'US',
-        });
-        if (!res.ok && res.reason === 'unsupported') {
-          onShowToast('此瀏覽器不支援語音朗讀功能。');
-        }
-      });
-    });
-
-    resultsWrap.querySelectorAll('[data-detail-idx]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const idx = Number(btn.getAttribute('data-detail-idx'));
-        const entry = shown[idx];
-        if (entry) {
-          onOpenWordDetail?.(entry.levelMeta, entry.word, () => {
-            renderResultsOnly();
-            renderRecentBar();
-          });
-        }
-      });
-    });
-
-    resultsWrap.querySelectorAll('[data-mark-id]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const levelId = btn.getAttribute('data-mark-level');
-        const wordId = btn.getAttribute('data-mark-id');
-        const wordText = btn.getAttribute('data-mark-word');
-        const target = btn.getAttribute('data-mark-status');
-        const current = getLevelProgress(levelId)[wordId] || null;
-        const next = current === target ? null : target;
-        setWordStatus(levelId, wordId, next);
-        onShowToast(
-          next === 'mastered'
-            ? `已將「${wordText}」標記為已熟記`
-            : next === 'review'
-              ? `已將「${wordText}」標記為需加強`
-              : `已取消「${wordText}」的標記`
-        );
-        renderResultsOnly();
-      });
-    });
   }
 
   function renderShell() {
@@ -319,7 +304,7 @@ export function mountSearchView(
       ...levels
         .filter((l) => l.enabled)
         .map((l) => {
-          const count = allEntries.filter((e) => e.levelMeta.id === l.id).length;
+          const count = levelCountMap.get(l.id) || 0;
           const isActive = localState.levelFilter === l.id;
           return `<button type="button" class="chip-btn ${isActive ? 'is-active' : ''}" data-level-filter="${escapeHtml(l.id)}" aria-pressed="${isActive ? 'true' : 'false'}">${escapeHtml(l.icon || '')} ${escapeHtml(l.name)}（${count}）</button>`;
         }),
@@ -328,7 +313,7 @@ export function mountSearchView(
     const cefrChipsHtml = [
       `<button type="button" class="filter-pill ${localState.cefrFilter === 'ALL' ? 'is-active' : ''}" data-cefr-filter="ALL" aria-pressed="${localState.cefrFilter === 'ALL' ? 'true' : 'false'}">全部 CEFR</button>`,
       ...CEFR_LEVELS.map((code) => {
-        const count = allEntries.filter((e) => String(e.word.cefr || '').toUpperCase() === code).length;
+        const count = cefrCountMap.get(code) || 0;
         const isActive = localState.cefrFilter === code;
         return `<button type="button" class="filter-pill ${isActive ? 'is-active' : ''}" data-cefr-filter="${code}" aria-pressed="${isActive ? 'true' : 'false'}">${code}（${count}）</button>`;
       }),
@@ -384,10 +369,67 @@ export function mountSearchView(
 
     container.querySelector('#btn-search-back')?.addEventListener('click', onBackHome);
 
+    const resultsWrap = container.querySelector('#search-results-region');
+    resultsWrap?.addEventListener('click', (e) => {
+      const speakBtn = e.target.closest('[data-speak]');
+      if (speakBtn) {
+        e.stopPropagation();
+        speakWithToast(speakBtn.getAttribute('data-speak'), onShowToast, {
+          accent: speakBtn.getAttribute('data-accent') || 'US',
+        });
+        return;
+      }
+
+      const detailBtn = e.target.closest('[data-detail-idx]');
+      if (detailBtn) {
+        const idx = Number(detailBtn.getAttribute('data-detail-idx'));
+        const entry = lastShownEntries[idx];
+        if (entry) {
+          onOpenWordDetail?.(entry.levelMeta, entry.word, () => {
+            renderResultsOnly();
+            renderRecentBar();
+          });
+        }
+        return;
+      }
+
+      const markBtn = e.target.closest('[data-mark-id]');
+      if (markBtn) {
+        const levelId = markBtn.getAttribute('data-mark-level');
+        const wordId = markBtn.getAttribute('data-mark-id');
+        const wordText = markBtn.getAttribute('data-mark-word');
+        const target = markBtn.getAttribute('data-mark-status');
+        const current = getLevelProgress(levelId)[wordId] || null;
+        const next = current === target ? null : target;
+        setWordStatus(levelId, wordId, next);
+        onShowToast(
+          next === 'mastered'
+            ? `已將「${wordText}」標記為已熟記`
+            : next === 'review'
+              ? `已將「${wordText}」標記為需加強`
+              : `已取消「${wordText}」的標記`
+        );
+        renderResultsOnly();
+        return;
+      }
+
+      if (e.target.closest('#btn-search-load-more')) {
+        localState.visibleLimit += SEARCH_PAGE_SIZE;
+        renderResultsOnly();
+        return;
+      }
+
+      if (e.target.closest('#btn-search-show-all')) {
+        localState.visibleLimit = getFilteredEntries().length;
+        renderResultsOnly();
+      }
+    });
+
     const inputEl = container.querySelector('#global-search-input');
     if (inputEl) {
       inputEl.addEventListener('input', (e) => {
         localState.query = e.target.value;
+        localState.visibleLimit = SEARCH_PAGE_SIZE;
         renderResultsOnly();
       });
       if (window.matchMedia('(pointer: fine)').matches) {
@@ -397,6 +439,7 @@ export function mountSearchView(
 
     container.querySelector('#btn-search-clear')?.addEventListener('click', () => {
       localState.query = '';
+      localState.visibleLimit = SEARCH_PAGE_SIZE;
       if (inputEl) {
         inputEl.value = '';
         inputEl.focus();
@@ -407,6 +450,7 @@ export function mountSearchView(
     container.querySelectorAll('[data-level-filter]').forEach((btn) => {
       btn.addEventListener('click', () => {
         localState.levelFilter = btn.getAttribute('data-level-filter');
+        localState.visibleLimit = SEARCH_PAGE_SIZE;
         container.querySelectorAll('[data-level-filter]').forEach((b) => {
           const active = b.getAttribute('data-level-filter') === localState.levelFilter;
           b.classList.toggle('is-active', active);
@@ -419,6 +463,7 @@ export function mountSearchView(
     container.querySelectorAll('[data-cefr-filter]').forEach((btn) => {
       btn.addEventListener('click', () => {
         localState.cefrFilter = btn.getAttribute('data-cefr-filter');
+        localState.visibleLimit = SEARCH_PAGE_SIZE;
         container.querySelectorAll('[data-cefr-filter]').forEach((b) => {
           const active = b.getAttribute('data-cefr-filter') === localState.cefrFilter;
           b.classList.toggle('is-active', active);

@@ -440,7 +440,7 @@ function speakViaSystemSpeech(cleanText, rate, accent, token, options = {}, allo
  * 同步觸發發音，支援 UK（英式）與 US（美式）雙口音，並兼顧手機 App / WebView 與離線系統語音。
  * 請務必在使用者點擊事件（click）中同步呼叫本函式。
  */
-export function speakText(text, options = {}) {
+function speakText(text, options = {}) {
   const cleanText = String(text || '').trim();
   if (!cleanText) return { ok: false, reason: 'empty' };
 
@@ -460,4 +460,20 @@ export function speakText(text, options = {}) {
     return speakViaOnlineAudio(cleanText, rate, accent, token, options, true);
   }
   return speakViaSystemSpeech(cleanText, rate, accent, token, options, true);
+}
+
+export function speakWithToast(text, onShowToast, options = {}) {
+  const result = speakText(text, options);
+  if (!result.ok && result.reason === 'unsupported') {
+    onShowToast?.('此瀏覽器不支援語音朗讀功能。');
+  }
+  return result;
+}
+
+export function updateRateLabelsIn(container, { short = false } = {}) {
+  const rateLabel =
+    currentRate === 0.7 ? (short ? '0.7x' : '慢速 0.7x') : short ? '1.0x' : '正常 1.0x';
+  container.querySelectorAll('[data-rate-text]').forEach((el) => {
+    el.textContent = rateLabel;
+  });
 }

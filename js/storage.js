@@ -87,6 +87,10 @@ export function setSpeechEngine(engine) {
   return normalized;
 }
 
+export function getAllProgressMap() {
+  return readJSON(KEYS.PROGRESS, {});
+}
+
 export function getLevelProgress(levelId) {
   const all = readJSON(KEYS.PROGRESS, {});
   return isPlainObject(all[levelId]) ? { ...all[levelId] } : {};
@@ -608,6 +612,14 @@ export function deleteCustomWord(wordId) {
 export function clearCustomWords() {
   writeJSON(KEYS.CUSTOM_WORDS, []);
   resetLevelData('custom');
+  writeJSON(
+    KEYS.SAVED,
+    getSavedWords().filter((item) => item.levelId !== 'custom')
+  );
+  writeJSON(
+    KEYS.RECENT,
+    getRecentLookups().filter((item) => item.levelId !== 'custom')
+  );
 }
 
 /* =========================================================

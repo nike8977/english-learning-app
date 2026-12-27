@@ -209,3 +209,21 @@ export function openConfirmDialog({
   activeConfirmEl = backdrop;
   backdrop.querySelector('#btn-confirm-cancel')?.focus({ preventScroll: true });
 }
+
+const CHOICE_KEY_MAP = {
+  '1': 0,
+  '2': 1,
+  '3': 2,
+  '4': 3,
+  a: 0,
+  b: 1,
+  c: 2,
+  d: 3,
+};
+
+export function getChoiceIndexFromKey(key) {
+  const normalized = String(key || '').toLowerCase();
+  return Object.prototype.hasOwnProperty.call(CHOICE_KEY_MAP, normalized)
+    ? CHOICE_KEY_MAP[normalized]
+    : null;
+}

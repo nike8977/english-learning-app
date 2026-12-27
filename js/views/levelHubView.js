@@ -2,8 +2,9 @@ import { getLevelProgress, getLevelSummary } from '../storage.js';
 import {
   getEffectiveEngine,
   getRate,
-  speakText,
+  speakWithToast,
   toggleEngine,
+  updateRateLabelsIn,
 } from '../speech.js';
 import {
   escapeHtml,
@@ -32,7 +33,34 @@ export function renderLevelHubView(
 ) {
   const words = levelData.words;
   const units = levelData.units;
-  const validWordIds = new Set(words.map((w) => w.id));
+  const validWordIds = new Set();
+  const wordById = new Map();
+  const wordsByUnit = new Map();
+  const wordSearchIndex = new Map();
+
+  for (const w of words) {
+    validWordIds.add(w.id);
+    wordById.set(w.id, w);
+    if (!wordsByUnit.has(w.unit)) {
+      wordsByUnit.set(w.unit, []);
+    }
+    wordsByUnit.get(w.unit).push(w);
+    wordSearchIndex.set(
+      w.id,
+      [
+        w.word,
+        w.meaning,
+        w.definitionEn || '',
+        w.etymology || '',
+        w.pos,
+        w.example,
+        w.exampleZh,
+      ]
+        .join('\n')
+        .toLowerCase()
+    );
+  }
+
   const activeUnit = selectedUnit && units.includes(selectedUnit) ? selectedUnit : 'ALL';
   let currentQuery = searchQuery;
   let visibleLimit = PAGE_SIZE;
@@ -44,28 +72,18 @@ export function renderLevelHubView(
   const engineLabel =
     effectiveEngine === 'online' ? '線上發音（手機推薦）' : '系統內建語音（離線可用）';
 
-  const unitWords =
-    activeUnit === 'ALL' ? words : words.filter((item) => item.unit === activeUnit);
+  const unitWords = activeUnit === 'ALL' ? words : wordsByUnit.get(activeUnit) || [];
 
   function filterWordList(rawQuery) {
     const q = rawQuery.trim().toLowerCase();
     if (!q) return unitWords;
-    return unitWords.filter(
-      (item) =>
-        item.word.toLowerCase().includes(q) ||
-        item.meaning.toLowerCase().includes(q) ||
-        String(item.definitionEn || '').toLowerCase().includes(q) ||
-        String(item.etymology || '').toLowerCase().includes(q) ||
-        item.pos.toLowerCase().includes(q) ||
-        item.example.toLowerCase().includes(q) ||
-        item.exampleZh.toLowerCase().includes(q)
-    );
+    return unitWords.filter((item) => wordSearchIndex.get(item.id).includes(q));
   }
 
   // 主題單元視覺化總覽卡片（含各單元熟練度進度條與一鍵字卡／測驗）
   const unitCardsHtml = units
     .map((unit) => {
-      const list = words.filter((w) => w.unit === unit);
+      const list = wordsByUnit.get(unit) || [];
       const masteredInUnit = list.filter((w) => progress[w.id] === 'mastered').length;
       const pct = list.length > 0 ? Math.round((masteredInUnit / list.length) * 100) : 0;
       const isSelected = activeUnit === unit;
@@ -335,8 +353,6 @@ export function renderLevelHubView(
     </div>
   `;
 
-  const wordById = new Map(words.map((w) => [w.id, w]));
-
   function refreshHubProgressUI() {
     const freshProgress = getLevelProgress(levelMeta.id);
     const freshSummary = getLevelSummary(levelMeta.id, words.length, validWordIds);
@@ -357,7 +373,7 @@ export function renderLevelHubView(
 
     container.querySelectorAll('[data-unit-card]').forEach((cardEl) => {
       const unitName = cardEl.getAttribute('data-unit-card');
-      const list = words.filter((w) => w.unit === unitName);
+      const list = wordsByUnit.get(unitName) || [];
       const masteredInUnit = list.filter((w) => freshProgress[w.id] === 'mastered').length;
       const pct = list.length > 0 ? Math.round((masteredInUnit / list.length) * 100) : 0;
 
@@ -373,29 +389,6 @@ export function renderLevelHubView(
     });
 
     renderWordListArea();
-  }
-
-  function bindCardInteractions(rootEl) {
-    rootEl.querySelectorAll('[data-speak]').forEach((btn) => {
-      btn.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const result = speakText(btn.getAttribute('data-speak'), {
-          accent: btn.getAttribute('data-accent') || 'US',
-        });
-        if (!result.ok && result.reason === 'unsupported') {
-          onShowToast('此瀏覽器不支援語音朗讀功能。');
-        }
-      });
-    });
-
-    rootEl.querySelectorAll('[data-detail-id]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const w = wordById.get(btn.getAttribute('data-detail-id'));
-        if (w) {
-          onOpenWordDetail?.(levelMeta, w, refreshHubProgressUI);
-        }
-      });
-    });
   }
 
   function renderWordListArea() {
@@ -417,7 +410,6 @@ export function renderLevelHubView(
     const gridEl = container.querySelector('#hub-word-grid');
     if (gridEl) {
       gridEl.innerHTML = buildWordCardsHtml(shown, currentQuery);
-      bindCardInteractions(gridEl);
     }
 
     const pageWrap = container.querySelector('#hub-pagination-wrap');
@@ -445,6 +437,25 @@ export function renderLevelHubView(
     }
   }
 
+  container.querySelector('#hub-word-grid')?.addEventListener('click', (event) => {
+    const speakBtn = event.target.closest('[data-speak]');
+    if (speakBtn) {
+      event.stopPropagation();
+      speakWithToast(speakBtn.getAttribute('data-speak'), onShowToast, {
+        accent: speakBtn.getAttribute('data-accent') || 'US',
+      });
+      return;
+    }
+
+    const detailBtn = event.target.closest('[data-detail-id]');
+    if (detailBtn) {
+      const w = wordById.get(detailBtn.getAttribute('data-detail-id'));
+      if (w) {
+        onOpenWordDetail?.(levelMeta, w, refreshHubProgressUI);
+      }
+    }
+  });
+
   renderWordListArea();
 
   container.querySelector('#btn-switch-engine')?.addEventListener('click', (e) => {
@@ -463,17 +474,15 @@ export function renderLevelHubView(
   });
 
   container.querySelector('#btn-test-speech-uk')?.addEventListener('click', () => {
-    const result = speakText('Welcome! Let us learn British English pronunciation.', { accent: 'UK' });
-    if (!result.ok && result.reason === 'unsupported') {
-      onShowToast('此瀏覽器不支援語音朗讀功能。');
-    }
+    speakWithToast('Welcome! Let us learn British English pronunciation.', onShowToast, {
+      accent: 'UK',
+    });
   });
 
   container.querySelector('#btn-test-speech-us')?.addEventListener('click', () => {
-    const result = speakText('Welcome! Let us learn American English pronunciation.', { accent: 'US' });
-    if (!result.ok && result.reason === 'unsupported') {
-      onShowToast('此瀏覽器不支援語音朗讀功能。');
-    }
+    speakWithToast('Welcome! Let us learn American English pronunciation.', onShowToast, {
+      accent: 'US',
+    });
   });
 
   const searchInput = container.querySelector('#hub-word-search');
@@ -543,10 +552,7 @@ export function renderLevelHubView(
 
   return {
     refreshRateUI() {
-      const rateLabel = getRate() === 0.7 ? '慢速 0.7x' : '正常 1.0x';
-      container.querySelectorAll('[data-rate-text]').forEach((el) => {
-        el.textContent = rateLabel;
-      });
+      updateRateLabelsIn(container);
     },
     destroy() {},
   };

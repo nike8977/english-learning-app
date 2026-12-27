@@ -216,6 +216,35 @@ class TestCodeHygieneAndDeadCode(unittest.TestCase):
         dups = {k: v for k, v in defs.items() if len(v) > 1}
         self.assertEqual(dups, {}, f"Duplicated top-level functions: {dups}")
 
+    def test_zero_unused_internal_functions_and_write_only_state(self):
+        internal_fn_re = re.compile(r"(?<!export )(?<!export async )\bfunction\s+([A-Za-z0-9_$]+)\s*\(")
+        local_state_re = re.compile(r"const\s+localState\s*=\s*\{(.*?)\n\s*\};", re.S)
+        state_key_re = re.compile(r"^\s*([a-zA-Z0-9_$]+)\s*:", re.M)
+
+        unused_fns = []
+        write_only_keys = []
+
+        for jf in self.js_files:
+            text = jf.read_text(encoding="utf-8")
+            code_only = re.sub(r"//.*", "", re.sub(r"/\*.*?\*/", "", text, flags=re.S))
+
+            for fn_name in internal_fn_re.findall(code_only):
+                refs = len(re.findall(rf"\b{re.escape(fn_name)}\b", code_only))
+                if refs < 2:
+                    unused_fns.append(f"{jf.relative_to(ROOT)} -> {fn_name}")
+
+            m = local_state_re.search(code_only)
+            if m:
+                body = m.group(1)
+                for key in state_key_re.findall(body):
+                    total_refs = len(re.findall(rf"\blocalState\.{re.escape(key)}\b", code_only))
+                    writes = len(re.findall(rf"\blocalState\.{re.escape(key)}\s*(?:=(?!=)|\+=|-=)", code_only))
+                    if total_refs == 0 or total_refs <= writes:
+                        write_only_keys.append(f"{jf.relative_to(ROOT)} -> localState.{key} (reads={total_refs - writes}, writes={writes})")
+
+        self.assertEqual(unused_fns, [], f"Unused internal functions: {unused_fns}")
+        self.assertEqual(write_only_keys, [], f"Write-only localState keys: {write_only_keys}")
+
     def test_zero_cross_view_imports(self):
         view_files = sorted((JS_DIR / "views").glob("*.js"))
         sibling_import_re = re.compile(r"""from\s+['"]\.\/[^'"]+['"]""")
@@ -240,6 +269,31 @@ class TestCodeHygieneAndDeadCode(unittest.TestCase):
 
         undefined_vars = sorted(used_vars - defined_vars)
         self.assertEqual(undefined_vars, [], f"Undefined CSS variables: {undefined_vars}")
+
+        unused_vars = sorted(defined_vars - used_vars)
+        self.assertEqual(unused_vars, [], f"Unused CSS variables: {unused_vars}")
+
+        # Ensure zero duplicate top-level selector blocks across css/*.css
+        top_level_selectors = {}
+        for cf in self.css_files:
+            raw = strip_css_comments(cf.read_text(encoding="utf-8"))
+            depth = 0
+            buf = []
+            for ch in raw:
+                if ch == "{":
+                    if depth == 0:
+                        sel = re.sub(r"\s+", " ", "".join(buf)).strip()
+                        if sel and not sel.startswith("@"):
+                            top_level_selectors.setdefault(sel, []).append(cf.name)
+                    buf = []
+                    depth += 1
+                elif ch == "}":
+                    depth = max(0, depth - 1)
+                    buf = []
+                elif depth == 0:
+                    buf.append(ch)
+        dup_selectors = {k: v for k, v in top_level_selectors.items() if len(v) > 1}
+        self.assertEqual(dup_selectors, {}, f"Duplicate top-level CSS selectors: {dup_selectors}")
 
         all_code = self.html + "\n" + "\n".join(jf.read_text(encoding="utf-8") for jf in self.js_files)
         # Extract selectors before '{'
@@ -568,6 +622,23 @@ class TestCriticalRegressions(unittest.TestCase):
             text = fp.read_text(encoding="utf-8")
             self.assertNotIn("真人例句", text, f"Found misleading copy in {fp.relative_to(ROOT)}")
             self.assertNotIn("真人發音", text, f"Found misleading copy in {fp.relative_to(ROOT)}")
+
+    def test_search_and_storage_performance_and_cleanup_guards(self):
+        search_js = (JS_DIR / "views/searchView.js").read_text(encoding="utf-8")
+        self.assertIn("getAllProgressMap", search_js)
+        self.assertIn("SEARCH_PAGE_SIZE", search_js)
+        rm = re.search(r"function renderResultsOnly\(\)\s*\{(.*?)\n  \}", search_js, re.S)
+        self.assertIsNotNone(rm, "Missing renderResultsOnly() in searchView.js")
+        self.assertNotIn("getLevelProgress(", rm.group(1))
+        self.assertIn("getAllProgressMap()", rm.group(1))
+
+        storage_js = (JS_DIR / "storage.js").read_text(encoding="utf-8")
+        m = re.search(r"export function clearCustomWords\(\)\s*\{(.*?)\n\}", storage_js, re.S)
+        self.assertIsNotNone(m, "Missing clearCustomWords() in storage.js")
+        clear_body = m.group(1)
+        self.assertIn("KEYS.SAVED", clear_body)
+        self.assertIn("KEYS.RECENT", clear_body)
+        self.assertIn("levelId !== 'custom'", clear_body)
 
 
 if __name__ == "__main__":

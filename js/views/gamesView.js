@@ -6,11 +6,12 @@ import {
   recordStudyActivity,
   saveGameHighScore,
 } from '../storage.js';
-import { getRate, speakText } from '../speech.js';
+import { getRate, speakWithToast, updateRateLabelsIn } from '../speech.js';
 import {
   buildWordHint,
   escapeHtml,
   getCefrBadgeHtml,
+  getChoiceIndexFromKey,
   shuffleArray,
 } from '../utils.js';
 
@@ -55,13 +56,6 @@ export function mountGamesView(
   function getScopeEntries() {
     if (localState.levelScope === 'ALL') return allEntries;
     return allEntries.filter((e) => e.levelMeta.id === localState.levelScope);
-  }
-
-  function triggerSpeak(text, accent = 'US') {
-    const res = speakText(text, { accent });
-    if (!res.ok && res.reason === 'unsupported') {
-      onShowToast('此瀏覽器不支援語音朗讀功能。');
-    }
   }
 
   function setupScrambleForCurrent() {
@@ -168,7 +162,7 @@ export function mountGamesView(
 
     // Spell It：於同步點擊事件內立即播放第一題發音（相容手機與 iOS Safari）
     if (gameType === 'spell-it' && localState.questions[0]) {
-      triggerSpeak(localState.questions[0].entry.word.word, 'US');
+      speakWithToast(localState.questions[0].entry.word.word, onShowToast, { accent: 'US' });
     }
 
     render();
@@ -223,7 +217,9 @@ export function mountGamesView(
     }
 
     if (localState.gameType === 'spell-it' && localState.questions[localState.currentIndex]) {
-      triggerSpeak(localState.questions[localState.currentIndex].entry.word.word, 'US');
+      speakWithToast(localState.questions[localState.currentIndex].entry.word.word, onShowToast, {
+        accent: 'US',
+      });
     }
 
     render();
@@ -232,10 +228,15 @@ export function mountGamesView(
   function renderHub() {
     const scores = getGameHighScores();
     const enabledLevels = levels.filter((l) => l.enabled);
+    const levelCountMap = {};
+    for (const e of allEntries) {
+      const id = e.levelMeta.id;
+      levelCountMap[id] = (levelCountMap[id] || 0) + 1;
+    }
     const scopeOptionsHtml = [
       `<option value="ALL" ${localState.levelScope === 'ALL' ? 'selected' : ''}>全站 ${enabledLevels.length} 級混合（A1–C2・${allEntries.length} 字）</option>`,
       ...enabledLevels.map((l) => {
-          const count = allEntries.filter((e) => e.levelMeta.id === l.id).length;
+          const count = levelCountMap[l.id] || 0;
           return `<option value="${escapeHtml(l.id)}" ${localState.levelScope === l.id ? 'selected' : ''}>${escapeHtml(l.icon || '')} ${escapeHtml(l.name)}（${count} 字）</option>`;
         }),
     ].join('');
@@ -546,7 +547,9 @@ export function mountGamesView(
     container.querySelectorAll('[data-speak]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        triggerSpeak(btn.getAttribute('data-speak'), btn.getAttribute('data-accent') || 'US');
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast, {
+          accent: btn.getAttribute('data-accent') || 'US',
+        });
       });
     });
 
@@ -751,7 +754,9 @@ export function mountGamesView(
     `;
 
     container.querySelectorAll('[data-speak]').forEach((btn) => {
-      btn.addEventListener('click', () => triggerSpeak(btn.getAttribute('data-speak'), 'US'));
+      btn.addEventListener('click', () =>
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast, { accent: 'US' })
+      );
     });
 
     container.querySelector('#btn-replay-game')?.addEventListener('click', () => startGame(localState.gameType));
@@ -787,9 +792,8 @@ export function mountGamesView(
     if (['INPUT', 'TEXTAREA', 'SELECT'].includes(activeTag)) return;
 
     if (localState.gameType === 'vocab-test') {
-      const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
-      const idx = keyMap[String(e.key).toLowerCase()];
-      if (typeof idx === 'number' && q.choices?.[idx]) {
+      const idx = getChoiceIndexFromKey(e.key);
+      if (idx !== null && q.choices?.[idx]) {
         e.preventDefault();
         const picked = q.choices[idx].wordId;
         localState.selectedChoiceId = picked;
@@ -836,10 +840,7 @@ export function mountGamesView(
   return {
     refreshRateUI() {
       if (localState.phase === 'playing') {
-        const rateLabel = getRate() === 0.7 ? '0.7x' : '1.0x';
-        container.querySelectorAll('[data-rate-text]').forEach((el) => {
-          el.textContent = rateLabel;
-        });
+        updateRateLabelsIn(container, { short: true });
       }
     },
     destroy() {

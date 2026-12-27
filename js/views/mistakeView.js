@@ -6,13 +6,14 @@ import {
   recordStudyActivity,
   removeMistake,
 } from '../storage.js';
-import { getRate, speakText } from '../speech.js';
+import { getRate, speakWithToast, updateRateLabelsIn } from '../speech.js';
 import {
   buildBlankedSentenceHtml,
   buildChoices,
   buildWordHint,
   escapeHtml,
   getCefrBadgeHtml,
+  getChoiceIndexFromKey,
   shuffleArray,
 } from '../utils.js';
 
@@ -57,13 +58,6 @@ export function mountMistakeView(
     return entries;
   }
 
-  function triggerSpeak(text) {
-    const result = speakText(text);
-    if (!result.ok && result.reason === 'unsupported') {
-      onShowToast('此瀏覽器不支援語音朗讀功能。');
-    }
-  }
-
   function startReview() {
     const entries = getMistakeEntries();
     if (entries.length === 0) {
@@ -91,7 +85,7 @@ export function mountMistakeView(
 
     // 聽發音模式於同步點擊事件內朗讀第 1 題（相容 iOS Safari）
     if (localState.mode === 'mc-listen' && localState.questions[0]) {
-      triggerSpeak(localState.questions[0].word.word);
+      speakWithToast(localState.questions[0].word.word, onShowToast);
     }
 
     render();
@@ -169,7 +163,7 @@ export function mountMistakeView(
 
     const nextQ = localState.questions[localState.currentIndex];
     if (localState.mode === 'mc-listen' && nextQ) {
-      triggerSpeak(nextQ.word.word);
+      speakWithToast(nextQ.word.word, onShowToast);
     }
 
     render();
@@ -337,7 +331,7 @@ export function mountMistakeView(
     container.querySelectorAll('[data-speak]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        triggerSpeak(btn.getAttribute('data-speak'));
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast);
       });
     });
 
@@ -571,7 +565,7 @@ export function mountMistakeView(
     container.querySelectorAll('[data-speak]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        triggerSpeak(btn.getAttribute('data-speak'));
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast);
       });
     });
 
@@ -682,10 +676,9 @@ export function mountMistakeView(
     }
 
     if (localState.mode !== 'fill' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(activeTag)) {
-      const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
-      const idx = keyMap[String(e.key).toLowerCase()];
+      const idx = getChoiceIndexFromKey(e.key);
       const currentQ = localState.questions[localState.currentIndex];
-      if (typeof idx === 'number' && currentQ?.choices?.[idx]) {
+      if (idx !== null && currentQ?.choices?.[idx]) {
         e.preventDefault();
         handleSelectChoice(currentQ.choices[idx].wordId);
       }
@@ -699,10 +692,7 @@ export function mountMistakeView(
   return {
     refreshRateUI() {
       if (localState.phase === 'reviewing') {
-        const rateLabel = getRate() === 0.7 ? '慢速 0.7x' : '正常 1.0x';
-        container.querySelectorAll('[data-rate-text]').forEach((el) => {
-          el.textContent = rateLabel;
-        });
+        updateRateLabelsIn(container);
       }
     },
     destroy() {

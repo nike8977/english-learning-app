@@ -4,7 +4,7 @@ import {
   getLastSession,
   getLevelSummary,
 } from '../storage.js';
-import { speakText } from '../speech.js';
+import { speakWithToast } from '../speech.js';
 import { escapeHtml, getCefrBadgeHtml } from '../utils.js';
 
 function getDailySeedIndex(length, offset = 0) {
@@ -57,24 +57,20 @@ export function renderHomeView(
     validIdsByLevel.get(lid).add(wid);
   }
 
+  const summaryByLevel = new Map();
   let hasAnyProgress = Boolean(lastSession) || activity.activeDays > 0;
-  if (!hasAnyProgress) {
-    for (const lvl of levels) {
-      const s = getLevelSummary(lvl.id, wordCounts[lvl.id] || 0, validIdsByLevel.get(lvl.id) || null);
-      if (s.mastered > 0 || s.review > 0 || s.mistakes > 0) {
-        hasAnyProgress = true;
-        break;
-      }
+  for (const lvl of levels) {
+    const s = getLevelSummary(lvl.id, wordCounts[lvl.id] || 0, validIdsByLevel.get(lvl.id) || null);
+    summaryByLevel.set(lvl.id, s);
+    if (!hasAnyProgress && (s.mastered > 0 || s.review > 0 || s.mistakes > 0)) {
+      hasAnyProgress = true;
     }
   }
 
   const goalPct = Math.min(100, Math.round((activity.todayCount / activity.dailyGoal) * 100));
 
-  // 優先從具有完整釋義（英英定義＋搭配詞）的詞條中挑選每日一詞
-  const richPool = allEntries.filter((e) => e.word.definitionEn);
-  const wotdPool = richPool.length > 0 ? richPool : allEntries;
   const wotdEntry =
-    wotdPool.length > 0 ? wotdPool[getDailySeedIndex(wotdPool.length, wotdOffset)] : null;
+    allEntries.length > 0 ? allEntries[getDailySeedIndex(allEntries.length, wotdOffset)] : null;
 
   const modeNameMap = {
     level: '課程總覽',
@@ -264,12 +260,12 @@ export function renderHomeView(
     return list
       .map((level) => {
         const isEnabled = Boolean(level.enabled);
-        const totalWords = wordCounts[level.id] || 0;
-        const summary = getLevelSummary(
-          level.id,
-          totalWords,
-          validIdsByLevel.get(level.id) || null
-        );
+        const summary = summaryByLevel.get(level.id) || {
+          total: wordCounts[level.id] || 0,
+          mastered: 0,
+          review: 0,
+          mistakes: 0,
+        };
         const levelDue = dueCountByLevel.get(level.id) || 0;
 
         if (isEnabled) {
@@ -419,12 +415,9 @@ export function renderHomeView(
   container.querySelectorAll('[data-speak]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      const res = speakText(btn.getAttribute('data-speak'), {
+      speakWithToast(btn.getAttribute('data-speak'), onShowToast, {
         accent: btn.getAttribute('data-accent') || 'US',
       });
-      if (!res.ok && res.reason === 'unsupported') {
-        onShowToast?.('此瀏覽器不支援語音朗讀功能。');
-      }
     });
   });
 

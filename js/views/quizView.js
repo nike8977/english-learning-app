@@ -5,12 +5,13 @@ import {
   recordSrsOutcome,
   recordStudyActivity,
 } from '../storage.js';
-import { getRate, speakText } from '../speech.js';
+import { getRate, speakWithToast, updateRateLabelsIn } from '../speech.js';
 import {
   buildBlankedSentenceHtml,
   buildChoices,
   buildWordHint,
   escapeHtml,
+  getChoiceIndexFromKey,
   shuffleArray,
 } from '../utils.js';
 
@@ -45,13 +46,6 @@ export function mountQuizView(
       : allWords.filter((w) => w.unit === localState.unit);
   }
 
-  function triggerSpeak(text) {
-    const result = speakText(text);
-    if (!result.ok && result.reason === 'unsupported') {
-      onShowToast('此瀏覽器不支援語音朗讀功能。');
-    }
-  }
-
   function startQuiz() {
     const scopeWords = getScopeWords();
     if (scopeWords.length === 0) {
@@ -82,7 +76,7 @@ export function mountQuizView(
 
     // 聽發音模式：在「開始測驗」的同步點擊事件內立即播放第 1 題發音（相容 iOS Safari）
     if (localState.mode === 'mc-listen' && localState.questions[0]) {
-      triggerSpeak(localState.questions[0].word.word);
+      speakWithToast(localState.questions[0].word.word, onShowToast);
     }
 
     render();
@@ -162,7 +156,7 @@ export function mountQuizView(
     // 聽發音模式：在點擊「下一題」的同步事件內播放下一題單字發音
     const nextQ = localState.questions[localState.currentIndex];
     if (localState.mode === 'mc-listen' && nextQ) {
-      triggerSpeak(nextQ.word.word);
+      speakWithToast(nextQ.word.word, onShowToast);
     }
 
     render();
@@ -492,7 +486,7 @@ export function mountQuizView(
     container.querySelectorAll('[data-speak]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        triggerSpeak(btn.getAttribute('data-speak'));
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast);
       });
     });
 
@@ -616,7 +610,10 @@ export function mountQuizView(
     `;
 
     container.querySelectorAll('[data-speak]').forEach((btn) => {
-      btn.addEventListener('click', () => triggerSpeak(btn.getAttribute('data-speak')));
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast);
+      });
     });
 
     container.querySelector('#btn-retry-same')?.addEventListener('click', startQuiz);
@@ -648,10 +645,9 @@ export function mountQuizView(
     }
 
     if (localState.mode !== 'fill' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(activeTag)) {
-      const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
-      const idx = keyMap[String(e.key).toLowerCase()];
+      const idx = getChoiceIndexFromKey(e.key);
       const currentQ = localState.questions[localState.currentIndex];
-      if (typeof idx === 'number' && currentQ?.choices?.[idx]) {
+      if (idx !== null && currentQ?.choices?.[idx]) {
         e.preventDefault();
         handleSelectChoice(currentQ.choices[idx].wordId);
       }
@@ -665,10 +661,7 @@ export function mountQuizView(
   return {
     refreshRateUI() {
       if (localState.phase === 'playing') {
-        const rateLabel = getRate() === 0.7 ? '慢速 0.7x' : '正常 1.0x';
-        container.querySelectorAll('[data-rate-text]').forEach((el) => {
-          el.textContent = rateLabel;
-        });
+        updateRateLabelsIn(container);
       }
     },
     destroy() {

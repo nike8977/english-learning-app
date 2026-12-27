@@ -1,5 +1,5 @@
 import { getGrammarProgress, setGrammarCompleted } from '../storage.js';
-import { speakText } from '../speech.js';
+import { speakWithToast } from '../speech.js';
 import { escapeHtml } from '../utils.js';
 
 function getTierBadgeClass(tier) {
@@ -309,13 +309,11 @@ export function mountGrammarView(
     });
 
     container.querySelectorAll('[data-speak]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const res = speakText(btn.getAttribute('data-speak'), {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast, {
           accent: btn.getAttribute('data-accent') || 'US',
         });
-        if (!res.ok && res.reason === 'unsupported') {
-          onShowToast('此瀏覽器不支援語音朗讀功能。');
-        }
       });
     });
 

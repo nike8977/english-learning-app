@@ -13,7 +13,7 @@ import {
   setWordStatus,
   toggleSavedWord,
 } from '../storage.js';
-import { getRate, speakText } from '../speech.js';
+import { getRate, speakWithToast } from '../speech.js';
 import {
   escapeHtml,
   getCefrBadgeHtml,
@@ -348,7 +348,7 @@ export function openWordDetailModal({
       hideExampleText = !hideExampleText;
       renderModalContent();
       if (hideExampleText) {
-        speakText(word.example, { accent: 'US' });
+        speakWithToast(word.example, onShowToast, { accent: 'US' });
       }
     });
 
@@ -395,13 +395,11 @@ export function openWordDetailModal({
     });
 
     modalEl.querySelectorAll('[data-speak]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const text = btn.getAttribute('data-speak');
-        const accent = btn.getAttribute('data-accent') || 'US';
-        const res = speakText(text, { accent });
-        if (!res.ok && res.reason === 'unsupported') {
-          onShowToast?.('此瀏覽器不支援語音朗讀功能。');
-        }
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        speakWithToast(btn.getAttribute('data-speak'), onShowToast, {
+          accent: btn.getAttribute('data-accent') || 'US',
+        });
       });
     });
 
